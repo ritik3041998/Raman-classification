@@ -1,0 +1,4 @@
+Test_No,true_label,predicted,confidence,centroid_similarity
+36,Paracetamol,Unknown,0.32,0.683
+56,TNT,Unknown,0.367,0.743
+57,TNT,Unknown,0.38,0.694
