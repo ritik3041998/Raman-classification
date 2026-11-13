@@ -1,50 +1,44 @@
-"""Classify spectra with the trained model.
+"""Classify spectra with the trained ONNX model.
 
 Usage:
   python predict.py <spectra.csv> [output.csv]     every row of a CSV
-  python predict.py --test-no 13                   one row of intensity.csv by Test_No
-  python predict.py --test-no 13 --file data/test.csv
+  python predict.py --test-no 13                   one row by Test_No (newest session)
+  python predict.py --test-no 13 --file raw_data/2026-11-05/intensity.csv
   python predict.py --row-file one_row.txt         one pasted row of values
 
-A spectra CSV needs a Test_No column and Intensity_1..Intensity_3594 columns,
-in the same format as intensity.csv (on the raman_shift.csv axis). A row file
-holds the 3594 intensity values separated by commas, tabs or spaces; a leading
-Test_No value (3595 values in total) is ignored.
+A spectra CSV needs Intensity_1..Intensity_3594 columns, in the same format as
+intensity.csv (on the instrument's Raman shift axis); Test_No, session and
+label columns are used when present. A row file holds the 3594 intensity values
+separated by commas, tabs or spaces; a leading Test_No value is ignored.
+
+To classify an array already in memory (e.g. a `spec` variable in another
+program), use raman_predictor.RamanPredictor directly.
 """
 import argparse
 import re
 
-import joblib
 import numpy as np
 import pandas as pd
 
-N_POINTS = 3594
+from preprocess import INTENSITY_COLS, N_POINTS, RAW_DIR, sessions
+from raman_predictor import RamanPredictor
 
 parser = argparse.ArgumentParser(description="Raman chemical classifier")
 parser.add_argument("csv", nargs="?", help="CSV of spectra to classify")
 parser.add_argument("output", nargs="?", default="results/predictions.csv")
 parser.add_argument("--test-no", type=int, help="classify one row by Test_No")
-parser.add_argument("--file", default="intensity.csv", help="CSV used with --test-no")
+parser.add_argument("--file", help="CSV used with --test-no (default: newest session's intensity.csv)")
 parser.add_argument("--row-file", help="text file with one pasted row of intensities")
+parser.add_argument("--model", default="models/raman_model.onnx")
 args = parser.parse_args()
 
-bundle = joblib.load("models/raman_model.joblib")
-prep = bundle["pipeline"].named_steps["prep"]
-model = bundle["pipeline"].named_steps["model"]
+predictor = RamanPredictor(args.model)
 
 
-def classify(X):
-    Xp = prep.transform(X)
-    pred = model.predict(Xp)
-    proba = model.predict_proba(Xp).max(axis=1)
-    sim = (Xp @ bundle["centroids"].T).max(axis=1)
-    return np.where(sim < bundle["sim_threshold"], "Unknown", pred), proba, sim
-
-
-def print_single(pred, proba, sim):
-    print(f"Predicted chemical : {pred[0]}")
-    print(f"Confidence         : {proba[0]:.3f}")
-    print(f"Centroid similarity: {sim[0]:.3f}  (Unknown below {bundle['sim_threshold']:.3f})")
+def print_single(r):
+    print(f"Predicted chemical : {r['label']}")
+    print(f"Confidence         : {r['confidence']:.3f}")
+    print(f"Similarity         : {r['similarity']:.3f}")
 
 
 if args.row_file:
@@ -54,30 +48,36 @@ if args.row_file:
         values = values[1:]
     if len(values) != N_POINTS:
         parser.error(f"row file has {len(values)} values, expected {N_POINTS}")
-    print_single(*classify(np.array([values])))
+    print_single(predictor.predict(values))
 
 elif args.test_no is not None:
-    df = pd.read_csv(args.file, index_col="Test_No")
-    if args.test_no not in df.index:
-        parser.error(f"Test_No {args.test_no} not found in {args.file}")
-    row = df.loc[[args.test_no]]
-    X = row[[c for c in df.columns if c.startswith("Intensity_")]].to_numpy(dtype=float)
-    print(f"Test_No {args.test_no} from {args.file}")
-    if "label" in row.columns:
-        print(f"True label         : {row['label'].iloc[0]}")
-    print_single(*classify(X))
+    path = args.file or f"{RAW_DIR}/{sessions()[-1]}/intensity.csv"
+    df = pd.read_csv(path)
+    rows = df[df["Test_No"] == args.test_no]
+    if rows.empty:
+        parser.error(f"Test_No {args.test_no} not found in {path}")
+    for _, row in rows.iterrows():
+        where = f", session {row['session']}" if "session" in row else ""
+        print(f"Test_No {args.test_no} from {path}{where}")
+        if "label" in row:
+            print(f"True label         : {row['label']}")
+        print_single(predictor.predict(row[INTENSITY_COLS].to_numpy(dtype=float)))
+        print()
 
 elif args.csv:
-    df = pd.read_csv(args.csv, index_col="Test_No")
-    X = df[[c for c in df.columns if c.startswith("Intensity_")]].to_numpy(dtype=float)
-    pred, proba, sim = classify(X)
-    result = pd.DataFrame({"Test_No": df.index, "predicted": pred,
-                           "confidence": proba.round(3), "centroid_similarity": sim.round(3)})
-    if "label" in df.columns:
-        result.insert(1, "true_label", df["label"].to_numpy())
-    result.to_csv(args.output, index=False)
-    print(result.to_string(index=False))
-    print(f"\nSaved {args.output}")
+    df = pd.read_csv(args.csv)
+    results = predictor.predict(df[INTENSITY_COLS].to_numpy(dtype=float))
+    out = pd.DataFrame({"predicted": [r["label"] for r in results],
+                        "confidence": [round(r["confidence"], 3) for r in results],
+                        "similarity": [round(r["similarity"], 3) for r in results]})
+    for col in ["label", "Test_No", "session"]:
+        if col in df.columns:
+            out.insert(0, "true_label" if col == "label" else col, df[col].to_numpy())
+    out.to_csv(args.output, index=False)
+    print(out.to_string(index=False))
+    if "true_label" in out:
+        print(f"\nAccuracy: {np.mean(out.true_label == out.predicted):.3f}")
+    print(f"Saved {args.output}")
 
 else:
     parser.print_help()

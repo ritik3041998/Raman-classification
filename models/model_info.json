@@ -1,0 +1,36 @@
+{
+  "input_name": "spec",
+  "input_shape": [
+    "N",
+    3594
+  ],
+  "input_description": "corrected intensity (sample - ambient), float32, on the instrument's Raman shift axis",
+  "n_points": 3594,
+  "raman_shift_first": -2787.74888122531,
+  "raman_shift_last": 3799.74712792797,
+  "classes": [
+    "Napthalene",
+    "PNBA",
+    "Paracetamol",
+    "RDX",
+    "Sodium Nitrate",
+    "TNT"
+  ],
+  "unknown_label": "Unknown",
+  "unknown_class_index": -1,
+  "similarity_thresholds": {
+    "Napthalene": 0.915561855417671,
+    "PNBA": 0.8855502970583033,
+    "Paracetamol": 0.8981869153354466,
+    "RDX": 0.9037511907049692,
+    "Sodium Nitrate": 0.7157591707176967,
+    "TNT": 0.82736949696592
+  },
+  "outputs": [
+    "label",
+    "class_index",
+    "confidence",
+    "similarity",
+    "probabilities"
+  ]
+}
