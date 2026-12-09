@@ -26,8 +26,8 @@ for row in rows:
     result = predictor.predict(spec)
     ok = result["label"] == row["expected"]
     failed += not ok
-    print(f"{'OK  ' if ok else 'FAIL'} {row['name']:22s} expected {row['expected']:15s} "
-          f"got {result['label']:15s} confidence {result['confidence']:.3f}")
+    print(f"{'OK  ' if ok else 'FAIL'} {row['name']:24s} expected {row['expected']:15s} "
+          f"got {result['label']:15s} top 3: {RamanPredictor.top3_text(result)}")
 
 start = time.perf_counter()
 for _ in range(100):

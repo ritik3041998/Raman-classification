@@ -15,7 +15,9 @@ data = pd.read_csv("raw_data/2026-11-12/intensity.csv", index_col="Test_No")
 spec = data.loc[100].tolist()  # a Napthalene scan
 
 result = predictor.predict(spec)
-print(result["label"])          # e.g. "PNBA", or "Unknown"
+print(result["label"])          # e.g. "PNBA", "Unknown" or "No signal"
 print(result["confidence"])     # model probability for that chemical (0-1)
 print(result["similarity"])     # match to that chemical's reference spectrum
-print(result["probabilities"])  # probability for every chemical
+print(result["probabilities"])  # probability for every class
+for guess in result["top3"]:    # the 3 most likely, also when the label is Unknown
+    print(f"  {guess['chemical']:15s} {guess['percent']:5.1f} %")

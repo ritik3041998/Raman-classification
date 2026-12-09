@@ -39,6 +39,8 @@ def print_single(r):
     print(f"Predicted chemical : {r['label']}")
     print(f"Confidence         : {r['confidence']:.3f}")
     print(f"Similarity         : {r['similarity']:.3f}")
+    print(f"Noise fraction     : {r['noise_fraction']:.3f}")
+    print("Top 3              : " + RamanPredictor.top3_text(r))
 
 
 if args.row_file:
@@ -69,7 +71,8 @@ elif args.csv:
     results = predictor.predict(df[INTENSITY_COLS].to_numpy(dtype=float))
     out = pd.DataFrame({"predicted": [r["label"] for r in results],
                         "confidence": [round(r["confidence"], 3) for r in results],
-                        "similarity": [round(r["similarity"], 3) for r in results]})
+                        "similarity": [round(r["similarity"], 3) for r in results],
+                        "top3": [RamanPredictor.top3_text(r) for r in results]})
     for col in ["label", "Test_No", "session"]:
         if col in df.columns:
             out.insert(0, "true_label" if col == "label" else col, df[col].to_numpy())

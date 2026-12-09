@@ -7,6 +7,8 @@ A scan is rejected when any of these holds:
     (cosine similarity < MIN_SIMILARITY), or matches another chemical better.
 References are the median baseline-corrected spectrum of each chemical,
 recomputed from the accepted scans a few times so bad scans don't skew them.
+Scans in KEEP_SCANS were checked by eye and are always kept. Scans labelled
+"No signal" (empty measurements) skip the checks, since they have no peaks.
 
 Outputs data/train.csv, data/test.csv and data/rejected.csv (with reasons).
 """
@@ -15,14 +17,21 @@ import os
 import numpy as np
 import pandas as pd
 
-from preprocess import INTENSITY_COLS, baseline_corrected, load_all, signal_to_noise
+from preprocess import (INTENSITY_COLS, NO_SIGNAL, baseline_corrected, load_all,
+                        signal_to_noise)
 
 N_TEST_PER_BATCH = 5
 MIN_SNR = 5
-MIN_SIMILARITY = 0.85
+# 0.75 rather than stricter: weaker but genuine scans (like the device produces)
+# must stay in training, or the model calls such scans Unknown.
+MIN_SIMILARITY = 0.75
 MARGIN = 0.03
 # (session, Test_No) of scans marked "x" in main.csv (near-empty measurements).
 BAD_SCANS = {("2026-11-05", 56), ("2026-11-05", 57)}
+# Checked by eye and kept despite the similarity check. PNBA 2026-11-12 tests
+# 1-15 show all PNBA peaks (628, 862, 1108, 1353, 1599 cm-1) but weaker and
+# on extra broad background, which fools the check.
+KEEP_SCANS = {("2026-11-12", t) for t in range(1, 16)}
 
 df, shift = load_all()
 X = df[INTENSITY_COLS].to_numpy(dtype=float)
@@ -32,20 +41,26 @@ corrected, raw, smooth = baseline_corrected(X, shift)
 snr = signal_to_noise(corrected, raw, smooth)
 corrected /= np.linalg.norm(corrected, axis=1, keepdims=True)
 manual = np.array([(s, t) in BAD_SCANS for s, t in zip(df.session, df.Test_No)])
+forced = np.array([(s, t) in KEEP_SCANS for s, t in zip(df.session, df.Test_No)])
+blank = y == NO_SIGNAL
 
-classes = np.unique(y)
-own_col = np.searchsorted(classes, y)
+classes = np.unique(y[~blank])
+own_col = np.searchsorted(classes, y).clip(0, len(classes) - 1)
 keep = (snr >= MIN_SNR) & ~manual
 for _ in range(3):
     refs = np.array([np.median(corrected[keep & (y == c)], axis=0) for c in classes])
     refs /= np.linalg.norm(refs, axis=1, keepdims=True)
     sim = corrected @ refs.T
-    own = sim[np.arange(len(y)), own_col]
-    keep = (snr >= MIN_SNR) & ~manual & (own >= MIN_SIMILARITY) & (own >= sim.max(axis=1) - MARGIN)
+    own = np.where(blank, np.nan, sim[np.arange(len(y)), own_col])
+    keep = ((snr >= MIN_SNR) & (own >= MIN_SIMILARITY) & (own >= sim.max(axis=1) - MARGIN)
+            | forced | blank) & ~manual
 
 reasons = []
 for i in range(len(df)):
     r = []
+    if keep[i]:
+        reasons.append("")
+        continue
     if manual[i]:
         r.append("marked bad")
     if snr[i] < MIN_SNR:

@@ -14,23 +14,32 @@
     "Paracetamol",
     "RDX",
     "Sodium Nitrate",
-    "TNT"
+    "TNT",
+    "No signal"
   ],
+  "no_signal_label": "No signal",
+  "no_signal_class_index": 6,
   "unknown_label": "Unknown",
   "unknown_class_index": -1,
   "similarity_thresholds": {
-    "Napthalene": 0.915561855417671,
-    "PNBA": 0.8855502970583033,
-    "Paracetamol": 0.8981869153354466,
-    "RDX": 0.9037511907049692,
-    "Sodium Nitrate": 0.7157591707176967,
-    "TNT": 0.82736949696592
+    "Napthalene": 0.8400347425497925,
+    "PNBA": 0.7656225902464842,
+    "Paracetamol": 0.7558080450658891,
+    "RDX": 0.65,
+    "Sodium Nitrate": 0.65,
+    "TNT": 0.8217782545235813
   },
+  "max_noise_fraction": 0.92,
+  "no_signal_min_noise_fraction": 0.5,
   "outputs": [
     "label",
     "class_index",
     "confidence",
     "similarity",
-    "probabilities"
+    "probabilities",
+    "top3_labels",
+    "top3_percent",
+    "top3_index",
+    "noise_fraction"
   ]
 }
