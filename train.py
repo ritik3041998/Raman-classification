@@ -16,10 +16,15 @@ Robustness measures (see README "How the model works"):
     still recognised (and not mistaken for the weakest class, Sodium Nitrate);
   - "No signal" class trained on detector noise, so an empty measurement gets
     its own answer instead of a high probability for some chemical;
+  - real empty scans (empty holder: its own background peaks + noise) added
+    again at 30-1000 % strength, so an empty holder is not called a chemical;
   - Unknown check against several reference spectra per chemical (one per
-    measurement batch), corrected for the scan's noise level.
+    measurement batch), corrected for the scan's noise level, and a minimum
+    top probability (MIN_CONFIDENCE).
 """
+import json
 import os
+import warnings
 
 import matplotlib
 import numpy as np
@@ -44,11 +49,15 @@ MODEL_PATH = "models/raman_model.onnx"
 WEAK_COPIES = 3                  # weakened copies of each training scan
 WEAK_MIN, WEAK_MAX = 0.08, 0.6   # their strength relative to the original
 N_BLANK = 400                    # synthetic empty scans for the "No signal" class
+REAL_BLANK_COPIES = 30           # augmented copies of each real empty scan
+REAL_BLANK_MIN, REAL_BLANK_MAX = 0.3, 10.0  # their strength (holder background + noise)
 MIN_BATCH_SCANS = 3              # scans needed for a batch's own reference spectrum
 THRESHOLD_MARGIN = 0.15          # below the 1st percentile of training scans
 THRESHOLD_MIN, THRESHOLD_MAX = 0.65, 0.85
 MAX_NOISE = 0.92                 # noisier than this: too weak to confirm -> Unknown
 MIN_BLANK_NOISE = 0.5            # "No signal" needs at least this much noise, else Unknown
+MIN_CONFIDENCE = 0.95            # a chemical needs this top probability, else Unknown
+MIN_CLASS_SCANS = 30             # chemicals with fewer training scans get varied copies
 
 _, shift = load_all()
 ambient = load_ambient()
@@ -93,35 +102,80 @@ good = pd.concat([train, test], ignore_index=True)
 good = good[good.label != NO_SIGNAL]
 F_good, y_good = features(good[INTENSITY_COLS].to_numpy(), shift), good["label"].to_numpy()
 sessions = sorted(good["session"].unique())
-shared = set.intersection(*(set(good.loc[good.session == s, "label"]) for s in sessions))
-cv = StratifiedKFold(n_splits=5, shuffle=True, random_state=SEED)
+labels_in = {s: set(good.loc[good.session == s, "label"]) for s in sessions}
+# For each session: the chemicals also measured in some other session.
+shared = {s: labels_in[s] & set().union(*(labels_in[o] for o in sessions if o != s))
+          for s in sessions}
 chem_tr, chem_te = y_train != NO_SIGNAL, y_test != NO_SIGNAL
+min_count = pd.Series(y_train[chem_tr]).value_counts().min()
+cv = StratifiedKFold(n_splits=int(np.clip(min_count, 2, 5)), shuffle=True, random_state=SEED)
 rows = {}
-for name, make in candidates.items():
-    row = {"cv_mean": cross_val_score(make(), F_train[chem_tr], y_train[chem_tr], cv=cv).mean(),
-           "test_acc": accuracy_score(y_test[chem_te], make().fit(F_train[chem_tr], y_train[chem_tr])
-                                      .predict(F_test[chem_te]))}
-    for s in sessions:
-        tr = (good.session != s).to_numpy() & np.isin(y_good, list(shared))
-        te = (good.session == s).to_numpy() & np.isin(y_good, list(shared))
-        if len(set(y_good[tr])) < 2 or not te.any():
-            continue   # needs 2+ chemicals measured in this and another session
-        row[f"test_on_{s}"] = accuracy_score(y_good[te], make().fit(F_good[tr], y_good[tr]).predict(F_good[te]))
-    rows[name] = row
+with warnings.catch_warnings():
+    warnings.simplefilter("ignore")   # tiny classes: sklearn warns about folds
+    for name, make in candidates.items():
+        row = {"cv_mean": cross_val_score(make(), F_train[chem_tr], y_train[chem_tr], cv=cv).mean(),
+               "test_acc": accuracy_score(y_test[chem_te], make().fit(F_train[chem_tr], y_train[chem_tr])
+                                          .predict(F_test[chem_te])) if chem_te.any() else np.nan}
+        for s in sessions:
+            both = list(shared[s])
+            tr = (good.session != s).to_numpy() & np.isin(y_good, both)
+            te = (good.session == s).to_numpy() & np.isin(y_good, both)
+            if len(set(y_good[tr])) < 2 or not te.any():
+                continue   # needs 2+ chemicals measured in this and another session
+            row[f"test_on_{s}"] = accuracy_score(y_good[te], make().fit(F_good[tr], y_good[tr])
+                                                 .predict(F_good[te]))
+        rows[name] = row
 comparison = pd.DataFrame(rows).T
-if len(shared) < 2:
-    print(f"Cross-session test skipped: chemicals measured in every session: {sorted(shared)} "
-          "(need at least 2). Check the Chemical_Name column of each main.csv.")
-print("Model comparison (cross-session columns: trained on the other session, "
-      f"shared chemicals {sorted(shared)}):")
+print("Model comparison (test_on_<day>: trained on the other days, tested on that day, "
+      "using the chemicals measured on that day and on another day):")
+for s in sessions:
+    if len(shared[s]) < 2:
+        print(f"  {s}: no cross-day test (chemicals also measured on another day: "
+              f"{sorted(shared[s]) or 'none'}; need 2)")
 print(comparison.round(3).to_string())
 
-# Final model: real scans + weakened copies + empty scans.
+# Final model: real scans + weakened copies + empty scans. Real empty scans
+# (empty holder) show the holder's own background peaks, so they are added
+# again at random strength with fresh detector noise; synthetic empty scans
+# (pure detector noise) cover a fully blocked laser.
 X_chem, y_chem = X_train[chem_tr], y_train[chem_tr]
 strength = np.exp(rng.uniform(np.log(WEAK_MIN), np.log(WEAK_MAX), WEAK_COPIES * len(X_chem)))
 X_weak = weakened(np.tile(X_chem, (WEAK_COPIES, 1)), strength)
-X_fit = np.vstack([X_train, X_weak, detector_noise(N_BLANK)])
-y_fit = np.concatenate([y_train, np.tile(y_chem, WEAK_COPIES), [NO_SIGNAL] * N_BLANK])
+X_real_blank = X_train[~chem_tr]
+blank_strength = np.exp(rng.uniform(np.log(REAL_BLANK_MIN), np.log(REAL_BLANK_MAX),
+                                    REAL_BLANK_COPIES * len(X_real_blank)))
+X_blank_aug = weakened(np.tile(X_real_blank, (REAL_BLANK_COPIES, 1)), blank_strength)
+
+def varied_copies(Xc, n, gen=rng):
+    """n new versions of the scans Xc: 0.5-2x strength, peaks moved by up to
+    1 pixel (small calibration drift), part of a real empty-holder scan added
+    (holder background varies), fresh detector noise."""
+    pick = Xc[gen.integers(0, len(Xc), n)]
+    moved = np.array([np.roll(x, k) for x, k in zip(pick, gen.integers(-1, 2, n))])
+    out = moved * np.exp(gen.uniform(np.log(0.5), np.log(2.0), n))[:, None]
+    if len(X_real_blank):
+        out += X_real_blank[gen.integers(0, len(X_real_blank), n)] * gen.uniform(0, 1, n)[:, None]
+    return out + detector_noise(n, gen)
+
+
+# Chemicals with few training scans (e.g. a new chemical added with 2 scans)
+# get varied copies up to MIN_CLASS_SCANS, so the model learns them properly
+# instead of treating them as rare.
+X_rare, y_rare = [], []
+for c in chemicals:
+    n_real = int((y_chem == c).sum())
+    if n_real < MIN_CLASS_SCANS:
+        X_rare.append(varied_copies(X_chem[y_chem == c], MIN_CLASS_SCANS - n_real))
+        y_rare += [c] * (MIN_CLASS_SCANS - n_real)
+X_rare = np.vstack(X_rare) if X_rare else np.zeros((0, X_train.shape[1]))
+few = {c: int((y_chem == c).sum()) for c in chemicals if (y_chem == c).sum() < MIN_CLASS_SCANS}
+if few:
+    print("\nChemicals with few training scans (varied copies added up to "
+          f"{MIN_CLASS_SCANS}): " + ", ".join(f"{c} ({n})" for c, n in few.items()))
+
+X_fit = np.vstack([X_train, X_weak, X_rare, X_blank_aug, detector_noise(N_BLANK)])
+y_fit = np.concatenate([y_train, np.tile(y_chem, WEAK_COPIES), y_rare,
+                        [NO_SIGNAL] * (len(X_blank_aug) + N_BLANK)])
 model = final_model().fit(features(X_fit, shift), y_fit)
 order = [list(model.classes_).index(c) for c in classes]
 coef, intercept = model.coef_[order], model.intercept_[order]
@@ -164,16 +218,25 @@ def reference_predict(X):
     F, noise = features(X, shift), noise_fraction(X, shift)
     best = (F @ coef.T + intercept).argmax(axis=1)
     sim = corrected_similarity(F, noise, best)
-    unknown = (((sim < thresholds[best]) | (noise > MAX_NOISE)) & (best != NS)
+    logits = F @ coef.T + intercept
+    prob = np.exp(logits - logits.max(axis=1, keepdims=True))
+    conf = (prob / prob.sum(axis=1, keepdims=True)).max(axis=1)
+    unknown = (((sim < thresholds[best]) | (noise > MAX_NOISE) | (conf < MIN_CONFIDENCE))
+               & (best != NS)
                | ((best == NS) & (noise <= MIN_BLANK_NOISE)))
     return np.where(unknown, "Unknown", classes[best])
 
 
 os.makedirs("models", exist_ok=True)
 os.makedirs("results", exist_ok=True)
+previous_classes = []
+if os.path.exists("models/model_info.json"):
+    with open("models/model_info.json") as f:
+        previous_classes = json.load(f).get("classes", [])
 start, stop, M, H, noise_ratio = feature_operators(shift)
 build_onnx(shift, start, stop, M, H, noise_ratio, coef, intercept, list(classes), NS,
-           prototypes, prototype_class, thresholds, MAX_NOISE, MIN_BLANK_NOISE, MODEL_PATH,
+           prototypes, prototype_class, thresholds, MAX_NOISE, MIN_BLANK_NOISE, MIN_CONFIDENCE,
+           MODEL_PATH,
            "models/model_info.json")
 
 # Evaluate through the exported ONNX model: exactly what the device will run.
@@ -189,9 +252,14 @@ for X_chk, r_chk in [(X_test, onnx_test), (rejected[INTENSITY_COLS].to_numpy(), 
 print("\nReference spectra per chemical:",
       dict(zip(chemicals, np.bincount(prototype_class).tolist())))
 print("Unknown thresholds:", dict(zip(chemicals, thresholds[:NS].round(3).tolist())),
-      f"max noise fraction {MAX_NOISE}, 'No signal' min noise fraction {MIN_BLANK_NOISE}")
-print(f"Test accuracy (ONNX): {accuracy_score(y_test, pred):.3f} ({len(y_test)} scans)")
-print(classification_report(y_test, pred, zero_division=0))
+      f"max noise fraction {MAX_NOISE}, 'No signal' min noise fraction {MIN_BLANK_NOISE}, "
+      f"min confidence {MIN_CONFIDENCE}")
+if len(y_test):
+    print(f"Test accuracy (ONNX): {accuracy_score(y_test, pred):.3f} ({len(y_test)} scans)")
+    print(classification_report(y_test, pred, zero_division=0))
+else:
+    print("No test scans (every chemical has too few scans to keep some for testing): "
+          "the model is trained but its accuracy can't be measured yet.")
 
 pd.DataFrame({"session": test.session, "Test_No": test.Test_No, "true_label": y_test,
               "predicted": pred,
@@ -216,7 +284,7 @@ print(rej.predicted.value_counts().to_string())
 eval_rng = np.random.default_rng(SEED + 1)
 rob = []
 X_tc, y_tc = X_test[chem_te], y_test[chem_te]
-for a in [1.0, 0.5, 0.3, 0.15]:
+for a in [1.0, 0.5, 0.3, 0.15] if len(X_tc) else []:
     reps = 1 if a == 1.0 else 4
     Xw = np.vstack([X_tc if a == 1.0 else weakened(X_tc, a, eval_rng) for _ in range(reps)])
     yw = np.tile(y_tc, reps)
@@ -236,15 +304,34 @@ rob.append({"strength": 0.0, "scans": len(res), "correct": np.mean(lab == NO_SIG
             "wrong_chemical": np.mean(~np.isin(lab, ["Unknown", NO_SIGNAL])),
             "top1_correct": np.mean([r["top3"][0]["chemical"] == NO_SIGNAL for r in res]),
             "in_top3": np.nan, "max_chemical_probability_mean": chem_prob.mean()})
+# Real empty-holder test scans (not used in training), as measured and at
+# other strengths: must never be named as a chemical.
+X_tb = X_test[~chem_te]
+for a in [0.5, 1.0, 2.0, 4.0, 8.0] if len(X_tb) else []:
+    Xb = X_tb if a == 1.0 else np.vstack([weakened(X_tb, a, eval_rng) for _ in range(10)])
+    lab = np.array([r["label"] for r in predictor.predict(Xb)])
+    rob.append({"strength": f"empty holder x{a:g}", "scans": len(lab),
+                "correct": np.mean(lab == NO_SIGNAL),
+                "unknown_or_no_signal": np.mean(np.isin(lab, ["Unknown", NO_SIGNAL])),
+                "wrong_chemical": np.mean(~np.isin(lab, ["Unknown", NO_SIGNAL]))})
 rob = pd.DataFrame(rob)
 rob.to_csv("results/robustness.csv", index=False)
-print("\nRobustness (strength 0 = empty scan, 'correct' there means 'No signal'):")
+print("\nRobustness (strength 0 = synthetic empty scan, 'empty holder' = real empty test "
+      "scans; 'correct' there means 'No signal', 'wrong_chemical' = a chemical was named):")
 print(rob.round(3).to_string(index=False))
 
 # Spectra for check_install.py: one test scan per chemical, one scan the model
 # calls Unknown, one empty scan. "expected" is this PC's ONNX answer.
-samples = [(f"{test.session[i]} Test {test.Test_No[i]}", X_test[i])
-           for i in [np.where(y_test == c)[0][0] for c in chemicals]]
+samples = []
+for c in chemicals:   # a test scan of each chemical, preferably one it gets right
+    if (y_test == c).any():
+        idx = np.where(y_test == c)[0]
+        right = idx[pred[idx] == c]
+        i = right[0] if len(right) else idx[0]
+        samples.append((f"{test.session[i]} Test {test.Test_No[i]}", X_test[i]))
+    else:              # no test scan: use a training scan
+        i = np.where(y_train == c)[0][0]
+        samples.append((f"{train.session[i]} Test {train.Test_No[i]}", X_train[i]))
 unk = [i for i, r in enumerate(onnx_rej) if r["label"] == "Unknown"]
 if unk:
     samples.append((f"{rejected.session[unk[0]]} Test {rejected.Test_No[unk[0]]}",
@@ -256,11 +343,21 @@ pd.concat([pd.DataFrame({"name": [n for n, _ in samples],
            pd.DataFrame(np.array([x for _, x in samples]), columns=INTENSITY_COLS)],
           axis=1).to_csv("models/sample_spectra.csv", index=False)
 
-fig, ax = plt.subplots(figsize=(7, 6))
-ConfusionMatrixDisplay.from_predictions(y_test, pred, ax=ax, colorbar=False, cmap="Blues")
-ax.set_title("Test set (ONNX model)")
-plt.xticks(rotation=30, ha="right")
-plt.tight_layout()
-plt.savefig("results/confusion_matrix.png", dpi=120)
+if len(y_test):
+    fig, ax = plt.subplots(figsize=(7, 6))
+    ConfusionMatrixDisplay.from_predictions(y_test, pred, ax=ax, colorbar=False, cmap="Blues")
+    ax.set_title("Test set (ONNX model)")
+    plt.xticks(rotation=30, ha="right")
+    plt.tight_layout()
+    plt.savefig("results/confusion_matrix.png", dpi=120)
 print(f"\nSaved {MODEL_PATH} ({os.path.getsize(MODEL_PATH) / 1e6:.1f} MB), "
       "models/model_info.json, models/sample_spectra.csv")
+print(f"Classes ({len(classes)}): {', '.join(classes)}")
+added = [c for c in classes if c not in previous_classes]
+removed = [c for c in previous_classes if c not in classes]
+if previous_classes and added:
+    print(f"NEW compared with the previous model: {', '.join(added)}")
+if previous_classes and removed:
+    print(f"NO LONGER in the model (not enough good scans now?): {', '.join(removed)}")
+if previous_classes and (added or removed):
+    print("C++ apps: update CLASSES from models/model_info.json. Python apps: nothing to change.")

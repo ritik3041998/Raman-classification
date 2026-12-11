@@ -9,8 +9,9 @@ Graph (all standard ONNX ops, opset 17):
     -> noise estimate (MatMul with high-pass operator)             -> noise_fraction
     -> best cosine similarity to the predicted class's reference spectra,
        corrected for noise: sim / sqrt(1 - noise_fraction)         -> similarity
-    -> "Unknown" when similarity < that class's threshold or the
-       signal is too weak to confirm (noise_fraction > max)        -> label, class_index
+    -> "Unknown" when similarity < that class's threshold, the
+       signal is too weak to confirm (noise_fraction > max), or the
+       top probability is below min_confidence                     -> label, class_index
 The last class is "No signal" (empty measurement). It is reported only when the
 scan is mostly noise (noise_fraction > min_blank_noise); otherwise Unknown.
 """
@@ -26,7 +27,7 @@ TOP_K = 3
 
 def build_onnx(shift, start, stop, feat_op, noise_op, noise_ratio, coef, intercept, classes,
                no_signal_index, prototypes, prototype_class, thresholds, max_noise,
-               min_blank_noise, path, info_path):
+               min_blank_noise, min_confidence, path, info_path):
     """classes: all class names, model order; thresholds: one per class (ignored for
     no_signal_index); prototypes: [P, n_features] unit vectors, prototype_class: [P]."""
     n_points = len(shift)
@@ -51,6 +52,7 @@ def build_onnx(shift, start, stop, feat_op, noise_op, noise_ratio, coef, interce
         numpy_helper.from_array(f32([-2.0]), "no_match"),
         numpy_helper.from_array(f32([max_noise]), "max_noise"),
         numpy_helper.from_array(f32([min_blank_noise]), "min_blank_noise"),
+        numpy_helper.from_array(f32([min_confidence]), "min_confidence"),
         numpy_helper.from_array(f32(coef.T), "coef"),
         numpy_helper.from_array(f32(intercept), "intercept"),
         numpy_helper.from_array(f32(np.asarray(prototypes).T), "prototypes_t"),
@@ -108,7 +110,9 @@ def build_onnx(shift, start, stop, feat_op, noise_op, noise_ratio, coef, interce
         node("Gather", ["thresholds", "best_index"], ["threshold"], axis=0),
         node("Less", ["corrected_similarity", "threshold"], ["too_different"]),
         node("Greater", ["noise_fraction", "max_noise"], ["too_weak"]),
-        node("Or", ["too_different", "too_weak"], ["not_confirmed"]),
+        node("Less", ["confidence", "min_confidence"], ["unsure"]),
+        node("Or", ["too_different", "too_weak"], ["not_confirmed_shape"]),
+        node("Or", ["not_confirmed_shape", "unsure"], ["not_confirmed"]),
         node("Equal", ["best_index", "no_signal_index"], ["is_no_signal"]),
         node("Not", ["is_no_signal"], ["is_chemical"]),
         node("And", ["not_confirmed", "is_chemical"], ["chemical_unknown"]),
@@ -163,6 +167,7 @@ def build_onnx(shift, start, stop, feat_op, noise_op, noise_ratio, coef, interce
                                   if c in chemicals},
         "max_noise_fraction": float(max_noise),
         "no_signal_min_noise_fraction": float(min_blank_noise),
+        "min_confidence": float(min_confidence),
         "outputs": [n for n, _, _ in outputs],
     }
     for k, v in info.items():

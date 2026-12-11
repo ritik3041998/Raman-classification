@@ -1,31 +1,54 @@
 session,Test_No,batch_label,predicted,similarity,top3,reject_reason
-2026-11-05,11,RDX,Unknown,0.385,"RDX 97.8%, Sodium Nitrate 1.0%, Paracetamol 0.5%",does not match RDX reference (similarity 0.36)
-2026-11-05,12,RDX,Unknown,0.384,"RDX 96.3%, Sodium Nitrate 2.4%, No signal 0.6%",does not match RDX reference (similarity 0.36)
-2026-11-05,13,RDX,Unknown,0.399,"RDX 98.0%, Sodium Nitrate 1.2%, Paracetamol 0.3%",does not match RDX reference (similarity 0.36)
-2026-11-05,14,RDX,Unknown,0.362,"RDX 97.6%, Sodium Nitrate 1.2%, No signal 0.5%",does not match RDX reference (similarity 0.36)
-2026-11-05,15,RDX,Unknown,0.375,"RDX 98.4%, Sodium Nitrate 0.8%, No signal 0.3%",does not match RDX reference (similarity 0.36)
-2026-11-05,16,RDX,Unknown,0.38,"RDX 97.2%, Sodium Nitrate 1.3%, No signal 1.0%",does not match RDX reference (similarity 0.36)
-2026-11-05,17,RDX,Unknown,0.381,"RDX 97.9%, Sodium Nitrate 0.9%, No signal 0.8%",does not match RDX reference (similarity 0.36)
-2026-11-05,18,RDX,Unknown,0.339,"RDX 96.5%, No signal 1.5%, Sodium Nitrate 1.0%",does not match RDX reference (similarity 0.35)
-2026-11-05,19,RDX,Unknown,0.314,"RDX 95.6%, No signal 2.2%, Sodium Nitrate 1.2%",does not match RDX reference (similarity 0.35)
-2026-11-05,20,RDX,Unknown,0.328,"RDX 94.5%, Sodium Nitrate 2.5%, No signal 1.9%",does not match RDX reference (similarity 0.35)
-2026-11-05,21,RDX,Unknown,0.377,"RDX 97.7%, Sodium Nitrate 1.4%, No signal 0.3%",does not match RDX reference (similarity 0.37)
-2026-11-05,22,RDX,Unknown,0.359,"RDX 96.3%, Sodium Nitrate 2.0%, No signal 0.9%",does not match RDX reference (similarity 0.36)
-2026-11-05,23,RDX,Unknown,0.38,"RDX 97.4%, Sodium Nitrate 1.5%, No signal 0.6%",does not match RDX reference (similarity 0.36)
-2026-11-05,24,RDX,Unknown,0.369,"RDX 96.0%, Sodium Nitrate 2.1%, No signal 0.9%",does not match RDX reference (similarity 0.36)
-2026-11-05,36,Paracetamol,No signal,0.0,"No signal 52.7%, Sodium Nitrate 38.7%, RDX 4.1%",low signal (SNR 3.7); does not match Paracetamol reference (similarity 0.57)
-2026-11-05,56,TNT,Unknown,1.0,"RDX 42.8%, No signal 24.8%, Sodium Nitrate 23.4%",marked bad; low signal (SNR 3.2); does not match TNT reference (similarity 0.71)
-2026-11-05,57,TNT,No signal,0.0,"No signal 44.4%, Napthalene 24.1%, TNT 19.0%",marked bad; does not match TNT reference (similarity 0.61)
-2026-11-12,36,TNT,Unknown,0.348,"TNT 68.3%, RDX 22.6%, No signal 3.5%",does not match TNT reference (similarity 0.71)
-2026-11-12,37,TNT,Unknown,0.346,"TNT 59.4%, RDX 30.4%, No signal 5.8%",does not match TNT reference (similarity 0.71)
-2026-11-12,44,Paracetamol,Unknown,0.625,"Sodium Nitrate 57.8%, Paracetamol 40.3%, TNT 1.0%",matches Sodium Nitrate better than Paracetamol
-2026-11-12,71,Paracetamol,RDX,1.0,"RDX 99.8%, Sodium Nitrate 0.1%, TNT 0.0%",matches RDX better than Paracetamol
-2026-11-12,74,RDX,RDX,0.991,"RDX 99.5%, Sodium Nitrate 0.5%, TNT 0.0%",matches Sodium Nitrate better than RDX
-2026-11-12,156,Sodium Nitrate,Unknown,1.0,"Sodium Nitrate 98.5%, RDX 0.8%, TNT 0.3%",low signal (SNR 4.8)
-2026-11-12,157,Sodium Nitrate,Unknown,0.518,"Sodium Nitrate 96.8%, RDX 2.2%, Paracetamol 0.3%",low signal (SNR 4.5)
-2026-11-12,159,Sodium Nitrate,Sodium Nitrate,0.935,"Sodium Nitrate 89.0%, Paracetamol 5.9%, Napthalene 2.1%",low signal (SNR 4.9)
-2026-11-12,160,Sodium Nitrate,Sodium Nitrate,0.65,"Sodium Nitrate 86.8%, RDX 6.3%, TNT 4.5%",low signal (SNR 4.7)
-2026-11-12,166,Sodium Nitrate,Unknown,0.614,"Sodium Nitrate 54.0%, RDX 30.4%, TNT 7.9%",low signal (SNR 4.3)
-2026-11-12,168,Sodium Nitrate,Sodium Nitrate,0.838,"Sodium Nitrate 95.0%, RDX 3.5%, PNBA 1.0%",low signal (SNR 4.5)
-2026-11-12,173,Sodium Nitrate,Sodium Nitrate,0.727,"Sodium Nitrate 89.8%, RDX 5.3%, Paracetamol 3.3%",low signal (SNR 4.0)
-2026-11-12,174,Sodium Nitrate,Sodium Nitrate,0.902,"Sodium Nitrate 99.6%, RDX 0.3%, TNT 0.1%",low signal (SNR 4.5)
+2026-11-05,8,RDX,Unknown,0.539,"RDX 99.6%, No signal 0.3%, Ammonium Nitrate 0.0%",matches Paracetamol better than RDX
+2026-11-05,11,RDX,Unknown,0.385,"RDX 73.2%, No signal 21.0%, TNT 3.0%",does not match RDX reference (similarity 0.41)
+2026-11-05,12,RDX,Unknown,0.381,"RDX 69.2%, No signal 25.3%, TNT 1.5%",does not match RDX reference (similarity 0.42)
+2026-11-05,13,RDX,Unknown,0.397,"RDX 69.6%, No signal 24.7%, Ammonium Nitrate 2.1%",does not match RDX reference (similarity 0.41)
+2026-11-05,14,RDX,Unknown,0.359,"RDX 60.0%, No signal 33.2%, TNT 2.3%",does not match RDX reference (similarity 0.41)
+2026-11-05,15,RDX,Unknown,0.373,"RDX 49.7%, No signal 42.1%, Ammonium Nitrate 2.8%",does not match RDX reference (similarity 0.41)
+2026-11-05,16,RDX,Unknown,0.378,"RDX 77.9%, No signal 18.5%, TNT 1.3%",does not match RDX reference (similarity 0.41)
+2026-11-05,17,RDX,Unknown,0.382,"RDX 64.8%, No signal 30.6%, TNT 1.7%",does not match RDX reference (similarity 0.41)
+2026-11-05,18,RDX,Unknown,0.341,"RDX 51.2%, No signal 40.0%, TNT 2.7%",does not match RDX reference (similarity 0.40)
+2026-11-05,19,RDX,Unknown,0.0,"No signal 52.0%, RDX 42.1%, TNT 2.4%",does not match RDX reference (similarity 0.40)
+2026-11-05,20,RDX,Unknown,0.0,"No signal 64.5%, RDX 29.5%, Sodium Nitrate 1.8%",does not match RDX reference (similarity 0.40)
+2026-11-05,21,RDX,Unknown,0.379,"RDX 53.9%, No signal 37.4%, DMSO 2.5%",does not match RDX reference (similarity 0.42)
+2026-11-05,22,RDX,Unknown,0.0,"No signal 53.5%, RDX 39.1%, DMSO 2.5%",does not match RDX reference (similarity 0.42)
+2026-11-05,23,RDX,Unknown,0.384,"RDX 53.2%, No signal 36.0%, DMSO 3.3%",does not match RDX reference (similarity 0.42)
+2026-11-05,24,RDX,Unknown,0.372,"RDX 47.9%, No signal 42.5%, TNT 3.6%",does not match RDX reference (similarity 0.41)
+2026-11-05,36,Paracetamol,No signal,0.0,"No signal 44.5%, Sodium Nitrate 11.6%, TNB 11.3%",low signal (SNR 3.7); does not match Paracetamol reference (similarity 0.57)
+2026-11-05,56,TNT,No signal,0.0,"No signal 54.0%, Urea 18.5%, DMSO 14.9%",marked x in main.csv (near-empty); low signal (SNR 3.2); does not match TNT reference (similarity 0.70)
+2026-11-05,57,TNT,No signal,0.0,"No signal 81.5%, Ammonium Nitrate 7.2%, DMSO 2.8%",marked x in main.csv (near-empty); does not match TNT reference (similarity 0.61)
+2026-11-12,36,TNT,Unknown,0.0,"No signal 50.8%, TNT 31.4%, Sodium Nitrate 10.2%",does not match TNT reference (similarity 0.69)
+2026-11-12,37,TNT,Unknown,0.0,"No signal 53.3%, TNT 35.4%, Sodium Nitrate 7.6%",does not match TNT reference (similarity 0.69)
+2026-11-12,44,Paracetamol,Unknown,0.657,"Paracetamol 45.7%, No signal 30.1%, Sodium Nitrate 6.7%",matches Sodium Nitrate better than Paracetamol
+2026-11-12,71,Paracetamol,RDX,1.0,"RDX 100.0%, Ammonium Nitrate 0.0%, No signal 0.0%",matches RDX better than Paracetamol
+2026-11-12,73,RDX,RDX,0.909,"RDX 97.3%, TNT 1.9%, No signal 0.4%",matches Paracetamol better than RDX
+2026-11-12,77,RDX,Unknown,0.0,"No signal 59.8%, Sodium Nitrate 27.5%, RDX 7.3%",matches Paracetamol better than RDX
+2026-11-12,78,RDX,Unknown,0.0,"No signal 76.3%, Sodium Nitrate 16.8%, RDX 3.7%",matches Paracetamol better than RDX
+2026-11-12,156,Sodium Nitrate,Unknown,1.0,"Sodium Nitrate 90.0%, No signal 5.2%, RDX 3.4%",low signal (SNR 4.8)
+2026-11-12,157,Sodium Nitrate,Unknown,0.518,"Sodium Nitrate 61.5%, No signal 22.6%, RDX 8.9%",low signal (SNR 4.5)
+2026-11-12,159,Sodium Nitrate,Unknown,0.935,"Sodium Nitrate 49.3%, No signal 14.9%, RDX 12.5%",low signal (SNR 4.9)
+2026-11-12,160,Sodium Nitrate,Unknown,0.736,"Urea 86.2%, RDX 5.4%, Sodium Nitrate 4.0%",low signal (SNR 4.7)
+2026-11-12,166,Sodium Nitrate,No signal,0.0,"No signal 41.4%, Sodium Nitrate 31.7%, RDX 11.0%",low signal (SNR 4.3)
+2026-11-12,168,Sodium Nitrate,Unknown,0.838,"Sodium Nitrate 70.2%, Urea 13.0%, No signal 5.8%",low signal (SNR 4.5)
+2026-11-12,173,Sodium Nitrate,Unknown,0.781,"RDX 26.0%, No signal 24.9%, Urea 18.2%",low signal (SNR 4.0)
+2026-11-12,174,Sodium Nitrate,Sodium Nitrate,0.902,"Sodium Nitrate 98.4%, No signal 0.7%, Urea 0.4%",low signal (SNR 4.5)
+2026-12-10,45,PNBA,PNBA,0.952,"PNBA 99.7%, TNB 0.1%, Urea 0.1%",matches TNB better than PNBA
+2026-12-10,57,Napthalene,Unknown,0.856,"Urea 54.9%, RDX 30.1%, Napthalene 5.4%",does not match Napthalene reference (similarity 0.56)
+2026-12-10,58,Napthalene,Napthalene,0.855,"Napthalene 99.4%, Urea 0.4%, RDX 0.1%",matches DMSO better than Napthalene
+2026-12-10,61,Sodium Nitrate,Unknown,0.865,"Urea 60.3%, RDX 23.5%, Sodium Nitrate 8.2%","Sodium Nitrate without the 1068 cm-1 nitrate peak, looks like holder background; check the sample; matches Urea better than Sodium Nitrate"
+2026-12-10,62,Sodium Nitrate,Unknown,0.93,"Urea 87.2%, Sodium Nitrate 6.6%, RDX 2.5%","Sodium Nitrate without the 1068 cm-1 nitrate peak, looks like holder background; check the sample"
+2026-12-10,63,Sodium Nitrate,Unknown,0.902,"Urea 60.6%, Sodium Nitrate 22.3%, RDX 10.7%","Sodium Nitrate without the 1068 cm-1 nitrate peak, looks like holder background; check the sample"
+2026-12-10,64,Sodium Nitrate,Unknown,0.819,"Sodium Nitrate 59.8%, Urea 21.2%, RDX 13.2%","Sodium Nitrate without the 1068 cm-1 nitrate peak, looks like holder background; check the sample"
+2026-12-10,65,Sodium Nitrate,Unknown,0.944,"Urea 86.0%, Ammonium Nitrate 4.8%, Sodium Nitrate 4.4%","Sodium Nitrate without the 1068 cm-1 nitrate peak, looks like holder background; check the sample; matches Urea better than Sodium Nitrate"
+2026-12-10,66,Sodium Nitrate,Unknown,0.805,"Sodium Nitrate 38.1%, Urea 31.5%, Ammonium Nitrate 20.1%","Sodium Nitrate without the 1068 cm-1 nitrate peak, looks like holder background; check the sample"
+2026-12-10,67,Sodium Nitrate,Unknown,0.687,"Ammonium Nitrate 38.9%, Sodium Nitrate 28.8%, Urea 15.2%","Sodium Nitrate without the 1068 cm-1 nitrate peak, looks like holder background; check the sample"
+2026-12-10,68,Sodium Nitrate,Unknown,0.886,"Urea 50.6%, Ammonium Nitrate 19.0%, Sodium Nitrate 17.1%","Sodium Nitrate without the 1068 cm-1 nitrate peak, looks like holder background; check the sample; matches Urea better than Sodium Nitrate"
+2026-12-10,69,Sodium Nitrate,Unknown,0.882,"RDX 28.3%, Ammonium Nitrate 24.9%, Urea 17.2%","Sodium Nitrate without the 1068 cm-1 nitrate peak, looks like holder background; check the sample"
+2026-12-10,70,Sodium Nitrate,Unknown,0.888,"Urea 66.5%, Sodium Nitrate 17.3%, RDX 6.8%","Sodium Nitrate without the 1068 cm-1 nitrate peak, looks like holder background; check the sample"
+2026-12-10,71,Sodium Nitrate,Unknown,0.687,"Ammonium Nitrate 51.2%, RDX 18.1%, Urea 17.8%","Sodium Nitrate without the 1068 cm-1 nitrate peak, looks like holder background; check the sample"
+2026-12-10,72,Sodium Nitrate,Unknown,0.682,"Ammonium Nitrate 32.4%, Urea 30.1%, RDX 24.2%","Sodium Nitrate without the 1068 cm-1 nitrate peak, looks like holder background; check the sample"
+2026-12-10,73,Sodium Nitrate,Unknown,0.965,"Urea 82.7%, Ammonium Nitrate 5.7%, RDX 5.2%","Sodium Nitrate without the 1068 cm-1 nitrate peak, looks like holder background; check the sample; matches Urea better than Sodium Nitrate"
+2026-12-10,74,Sodium Nitrate,Unknown,0.877,"Urea 41.6%, Sodium Nitrate 27.9%, RDX 17.0%","Sodium Nitrate without the 1068 cm-1 nitrate peak, looks like holder background; check the sample; matches Ammonium Nitrate better than Sodium Nitrate"
+2026-12-10,75,Sodium Nitrate,Unknown,0.807,"Urea 41.6%, Ammonium Nitrate 40.5%, Sodium Nitrate 8.4%","Sodium Nitrate without the 1068 cm-1 nitrate peak, looks like holder background; check the sample"
+2026-12-10,156,Sodium Nitrate,Unknown,0.907,"Urea 64.7%, Sodium Nitrate 24.4%, Ammonium Nitrate 4.5%","Sodium Nitrate without the 1068 cm-1 nitrate peak, looks like holder background; check the sample; matches Urea better than Sodium Nitrate"
+2026-12-10,355,Potassium Dichromate,Unknown,0.847,"Potassium Dichromate 93.3%, Urea 3.5%, Ammonium Nitrate 1.8%",does not match Potassium Dichromate reference (similarity 0.75)

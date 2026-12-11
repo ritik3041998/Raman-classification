@@ -15,9 +15,12 @@ the Unknown check uses it so weak-but-genuine scans are not rejected.
 ALS baseline removal is only used by the quality check (make_split.py).
 """
 import csv
+import difflib
 import glob
 import os
 import re
+import warnings
+from datetime import datetime
 
 import numpy as np
 import pandas as pd
@@ -25,7 +28,7 @@ from scipy import sparse
 from scipy.signal import savgol_filter
 from scipy.sparse.linalg import spsolve
 
-RAW_DIR = "raw_data"
+RAW_DIR = os.environ.get("RAMAN_RAW_DIR", "raw_data")
 N_POINTS = 3594
 # Quality-check window. Below ~450 cm-1 the laser-rejection filter edge
 # dominates every spectrum; above ~1750 there is no signal for these chemicals.
@@ -40,6 +43,10 @@ NOISE_SMOOTH = 7           # window of the smoother used to estimate pixel noise
 
 # Label of the "nothing measured" class (empty holder, laser blocked, ...).
 NO_SIGNAL = "No signal"
+# Other ways of writing "nothing in the holder" in main.csv (compared lower-case,
+# without spaces, dashes or underscores).
+NO_SIGNAL_ALIASES = {"nosignal", "nochemical", "nochemicals", "nochem", "empty", "emptyholder",
+                     "blank", "none", "nothing", "nosample"}
 
 INTENSITY_COLS = [f"Intensity_{i}" for i in range(1, N_POINTS + 1)]
 
@@ -47,13 +54,31 @@ INTENSITY_COLS = [f"Intensity_{i}" for i in range(1, N_POINTS + 1)]
 LABEL_COLUMN = "Chemical_Name"
 
 
+def clean_label(label):
+    """Tidy a chemical name: trim and single spaces; any "no chemical" spelling -> NO_SIGNAL."""
+    label = " ".join(label.replace("\u00a0", " ").split())
+    if re.sub(r"[\s_\-]", "", label.lower()) in NO_SIGNAL_ALIASES:
+        return NO_SIGNAL
+    return " ".join(_tidy_word(w) for w in label.split())
+
+
+def _tidy_word(word):
+    """'urea' -> 'Urea', 'NITRATE' -> 'Nitrate'; abbreviations up to 5 capitals
+    (TNT, DMSO, PNBA), mixed-case words and words with digits or symbols
+    (p-Nitrobenzoic, 2,4-DNT) stay as typed."""
+    if word.isalpha() and (word.islower() or (word.isupper() and len(word) > 5)):
+        return word[0].upper() + word[1:].lower()
+    return word
+
+
 def load_labels(path):
     """Return DataFrame indexed by Test_No with columns label, batch.
 
     Columns are found by their header names (Test_No, Chemical_Name), so extra
-    or reordered columns are fine. Blank rows separate batches.
+    or reordered columns are fine. A new batch starts at every blank row and
+    wherever the chemical changes. Labels are tidied with clean_label().
     """
-    rows, batch = [], 1
+    rows, batch, prev, seen = [], 1, None, set()
     with open(path, newline="", encoding="utf-8-sig") as f:
         reader = csv.reader(f)
         header = [h.strip() for h in next(reader)]
@@ -64,12 +89,20 @@ def load_labels(path):
         for row in reader:
             if len(row) <= i_test or not row[i_test].strip():
                 batch += 1
+                prev = None
                 continue
-            label = row[i_label].strip() if i_label < len(row) else ""
+            label = clean_label(row[i_label]) if i_label < len(row) else ""
             if not label or re.fullmatch(r"\d{1,4}[-/.]\d{1,2}[-/.]\d{1,4}", label):
                 raise ValueError(f"{path}: Test_No {row[i_test]} has label '{label}' in "
                                  f"'{LABEL_COLUMN}'; it must be the chemical name")
-            rows.append((int(float(row[i_test])), label, batch))
+            test_no = int(float(row[i_test]))
+            if test_no in seen:
+                raise ValueError(f"{path}: Test_No {test_no} appears twice")
+            seen.add(test_no)
+            if prev is not None and label != prev:
+                batch += 1
+            prev = label
+            rows.append((test_no, label, batch))
     return pd.DataFrame(rows, columns=["Test_No", "label", "batch"]).set_index("Test_No")
 
 
@@ -80,10 +113,22 @@ def load_spectra(intensity_path, shift_path):
     return intensity, shift
 
 
+def session_date(name):
+    """Date of a session folder named YYYY-MM-DD or DD-MM-YYYY (also with _ or .), else None."""
+    for fmt in ("%Y-%m-%d", "%d-%m-%Y"):
+        try:
+            return datetime.strptime(re.sub(r"[_.]", "-", name), fmt)
+        except ValueError:
+            pass
+    return None
+
+
 def sessions():
-    """Measurement session folders in raw_data/, oldest first."""
-    return sorted(os.path.basename(os.path.dirname(p))
-                  for p in glob.glob(os.path.join(RAW_DIR, "*", "main.csv")))
+    """Session folders in raw_data/ that have main.csv, oldest first (by the date
+    in the folder name; folders without a date come last, by name)."""
+    names = [os.path.basename(os.path.dirname(p))
+             for p in glob.glob(os.path.join(RAW_DIR, "*", "main.csv"))]
+    return sorted(names, key=lambda n: (session_date(n) is None, session_date(n) or datetime.min, n))
 
 
 def load_all():
@@ -92,20 +137,65 @@ def load_all():
     Columns: session, Test_No, label, batch, Intensity_1..N. Returns (df, shift).
     All sessions must share the same Raman shift axis.
     """
-    parts, shift = [], None
+    parts, shift, shift_from = [], None, None
     for ses in sessions():
         d = os.path.join(RAW_DIR, ses)
+        missing = [f for f in ("intensity.csv", "raman_shift.csv")
+                   if not os.path.exists(os.path.join(d, f))]
+        if missing:
+            warnings.warn(f"session {ses} skipped: missing {', '.join(missing)}")
+            continue
         labels = load_labels(os.path.join(d, "main.csv"))
         intensity, ax = load_spectra(os.path.join(d, "intensity.csv"),
                                      os.path.join(d, "raman_shift.csv"))
+        if intensity.shape[1] != N_POINTS or len(ax) != N_POINTS:
+            raise ValueError(f"session {ses}: expected {N_POINTS} intensity values per scan, "
+                             f"found {intensity.shape[1]} (raman_shift.csv: {len(ax)})")
         if shift is None:
-            shift = ax
-        elif not np.allclose(ax, shift):
-            raise ValueError(f"session {ses} has a different Raman shift axis")
+            shift, shift_from = ax, ses
+        elif not np.allclose(ax, shift, atol=0.5):
+            raise ValueError(
+                f"session {ses} has a different Raman shift axis than {shift_from} (largest "
+                f"difference {np.abs(ax - shift).max():.2f} cm-1): the instrument was "
+                "recalibrated. The model needs one axis; ask for the spectra to be resampled.")
+        no_spec = sorted(set(labels.index) - set(intensity.index))
+        no_label = sorted(set(intensity.index) - set(labels.index))
+        if no_spec:
+            warnings.warn(f"session {ses}: {len(no_spec)} Test_No in main.csv have no spectrum "
+                          f"in intensity.csv (e.g. {no_spec[:5]}); ignored")
+        if no_label:
+            warnings.warn(f"session {ses}: {len(no_label)} spectra have no label in main.csv "
+                          f"(e.g. {no_label[:5]}); ignored")
         df = labels.join(intensity, how="inner").reset_index()
+        if df[INTENSITY_COLS].isna().any().any():
+            bad = df.Test_No[df[INTENSITY_COLS].isna().any(axis=1)].tolist()
+            warnings.warn(f"session {ses}: Test_No {bad[:10]} have empty/invalid values; ignored")
+            df = df[~df[INTENSITY_COLS].isna().any(axis=1)]
         df.insert(0, "session", ses)
         parts.append(df)
-    return pd.concat(parts, ignore_index=True), shift
+    if not parts:
+        raise ValueError(f"no usable session folders in {RAW_DIR}/ (each needs main.csv, "
+                         "intensity.csv and raman_shift.csv)")
+    df = pd.concat(parts, ignore_index=True)
+    df["label"] = unify_spellings(df["label"])
+    return df, shift
+
+
+def unify_spellings(labels):
+    """Same chemical written with different upper/lower case -> one name (the
+    first spelling seen, oldest session first). Warns about names that are
+    nearly the same (possible typos), which are NOT merged automatically."""
+    first = {}
+    for lab in labels:
+        first.setdefault(lab.lower(), lab)
+    labels = labels.map(lambda lab: first[lab.lower()])
+    names = sorted(set(labels) - {NO_SIGNAL})
+    for i, a in enumerate(names):
+        for b in names[i + 1:]:
+            if difflib.SequenceMatcher(None, a.lower(), b.lower()).ratio() >= 0.85:
+                warnings.warn(f"chemical names '{a}' and '{b}' are very similar: if they are "
+                              "the same chemical, use one spelling in every main.csv")
+    return labels
 
 
 def load_ambient():

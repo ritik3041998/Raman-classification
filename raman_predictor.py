@@ -41,6 +41,8 @@ class RamanPredictor:
                              f"got shape {np.shape(spec)}")
         if not np.isfinite(X).all():
             raise ValueError("spectrum contains NaN or infinite values")
+        if len(X) == 0:
+            return []
         label, index, conf, sim, proba, top_labels, top_percent, noise = \
             self.session.run(OUTPUTS, {"spec": X})
         results = [{"label": str(label[i]),

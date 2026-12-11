@@ -1,0 +1,6 @@
+session,first_test,last_test,action,reason
+2026-11-05,56,57,exclude,marked x in main.csv (near-empty)
+2026-12-10,61,75,exclude,"Sodium Nitrate without the 1068 cm-1 nitrate peak, looks like holder background; check the sample"
+2026-12-10,156,156,exclude,"Sodium Nitrate without the 1068 cm-1 nitrate peak, looks like holder background; check the sample"
+2026-11-12,1,15,keep,"PNBA: all PNBA peaks present but weaker, on extra broad background (checked by eye)"
+2026-12-10,1,15,keep,"RDX 885 cm-1 peak on strong holder background, how the device sees RDX (checked by eye)"

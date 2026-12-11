@@ -1,7 +1,8 @@
 # Raman Chemical Classification
 
-Classifies Raman spectra (785 nm instrument) into six chemicals:
-**Napthalene, PNBA, Paracetamol, RDX, Sodium Nitrate, TNT**. Spectra that
+Classifies Raman spectra (785 nm instrument) into eleven chemicals:
+**Ammonium Nitrate, DMSO, Napthalene, PNBA, Paracetamol, Potassium Dichromate,
+RDX, Sodium Nitrate, TNB, TNT, Urea**. Spectra that
 match none of them, or are too weak to confirm, are reported as **Unknown**;
 empty measurements (nothing under the laser) as **No signal**. Every result
 also gives the **top 3** most likely classes with their probability in percent,
@@ -11,30 +12,190 @@ The trained model is a single ONNX file, `models/raman_model.onnx`. It takes a
 raw spectrum (3594 intensity values) and returns the chemical name. All
 preprocessing is inside the model, so the device software only passes the array.
 
-## Requirements
+## Step by step: from new data to prediction
+
+All commands are run in a terminal (PowerShell or Command Prompt) from the
+project folder. Previous data stays in `raw_data/` and is reused every time:
+you only add the new measurements, never re-measure old chemicals.
+
+### Step 0 (once): install
 
 Python 3.10+:
 
 ```
+cd "C:\Users\Ritik Madhasia\OneDrive\Desktop\Raman_classification"
 pip install -r requirements.txt
 ```
 
-On the Raspberry Pi (prediction only) you need just `numpy` and `onnxruntime` (1.14 or newer).
+### Step 1: put the new measurements in `raw_data/`
 
-Run every command from the project folder:
+Make one folder per measurement day, named by its date (`2027-01-15`;
+`15-01-2027` also works), and copy the instrument's files into it:
 
 ```
-cd "C:\Users\Ritik Madhasia\OneDrive\Desktop\Raman_classification"
+raw_data/
+  2026-11-05/   (existing sessions: leave them)
+  2026-11-12/
+  2026-12-10/
+  2027-01-15/   <- new
+      main.csv  intensity.csv  raman_shift.csv  spectrum.csv  (peaks.csv optional)
 ```
+
+The new folder may contain only new chemicals (even just 1-2 scans each).
+**Never delete or move the old folders**: the model is trained only on what
+is in `raw_data/`, so chemicals whose folders are removed are forgotten (they
+come out as Unknown). Without the old folders a model with just the new
+chemicals is trained, without errors, but it knows nothing else.
+
+### Step 2: write the true chemical names in `main.csv`
+
+Keep the instrument's file as `main_original.csv`, then open `main.csv` and
+write the true chemical in the `Chemical_Name` column for every scan:
+
+```
+Test_No,Date,Time,Chemical_Name
+1,2027-01-15,10:02:11,Potassium Nitrate
+2,2027-01-15,10:02:30,Potassium Nitrate
+3,2027-01-15,10:05:12,No signal
+4,2027-01-15,10:05:20,No signal
+```
+
+- **A new chemical can be added with just 1-2 scans.** It becomes a new class
+  automatically. More scans make it more reliable (see "How many scans" below).
+- Use exactly the same name for a chemical in every session. Upper/lower case
+  and extra spaces don't matter (`urea`, `UREA ` and `Urea` are all `Urea`).
+  Names that are nearly the same (`Napthalene` / `Naphthalene`) are NOT
+  merged; a warning is printed.
+- Empty-holder scans: `No signal` (also accepted: `No chemical`, `Empty`,
+  `Blank`, `None`). Record 10-15 in every session if you can.
+- Batches (one sample placement) start automatically wherever the chemical
+  changes; a blank row in `main.csv` marks an extra break (e.g. after
+  re-placing the same sample).
+
+### Step 3: retrain
+
+```
+python retrain.py
+```
+
+This trains on all sessions (old + new) and takes a few minutes. It:
+
+1. backs up the current model to `models/previous/`;
+2. `make_split.py`: quality-checks every scan, splits into train/test;
+3. `train.py`: trains, checks the ONNX export against the Python model, writes
+   `models/raman_model.onnx`, `models/model_info.json`, `models/sample_spectra.csv`;
+4. `signal_quality.py`: signal report per chemical and session;
+5. `check_install.py`: loads the new model and checks it on known spectra.
+
+If anything fails, the previous model is put back, so `models/` always holds a
+working model. The steps can also be run one by one in that order:
+`python make_split.py`, `python train.py`, `python signal_quality.py`,
+`python check_install.py`.
+
+### Step 4: read the output
+
+Look for these lines:
+
+| Output line | Meaning |
+|---|---|
+| `train ..., test ..., rejected ...` | scans used for training / testing / rejected |
+| `NOTE: few scans, all used for training and not tested: X (2)` | X was added from few scans: it works, but measure more later |
+| `WARNING: not trained, too few good scans: X (0)` | every scan of X failed the quality check (too weak, or doesn't look like the name); see `data/rejected.csv` |
+| `WARNING: chemical names 'A' and 'B' are very similar` | probably a typo: use one spelling |
+| `Test accuracy (ONNX): ...` | accuracy on the test scans |
+| `Classes (N): ...` and `NEW compared with the previous model: ...` | the model's chemicals, and which were just added |
+| `PASS` then `DONE` | the new model works |
+
+Details: `data/rejected.csv` (each rejected scan and why),
+`results/test_predictions.csv`, `results/confusion_matrix.png`,
+`results/signal_quality.csv` / `.png` (weak or noisy chemicals: re-measure
+those not marked "good").
+
+### Step 5: predict
+
+On this PC, any CSV with columns `Intensity_1` ... `Intensity_3594` (for
+example a session's `intensity.csv`):
+
+```
+python predict.py raw_data/2027-01-15/intensity.csv results/new_predictions.csv
+```
+
+One scan by its Test_No (default: the newest session's `intensity.csv`):
+
+```
+python predict.py --test-no 13
+python predict.py --test-no 13 --file raw_data/2026-12-10/intensity.csv
+```
+
+Each result shows the chemical (or `Unknown` / `No signal`), the top 3 with
+percentages, and the noise level. In Python, see "From a `spec` array" below
+and `python example_spec.py`.
+
+### Step 6: update the device
+
+Copy the three files from `models/` (`raman_model.onnx`, `model_info.json`,
+`sample_spectra.csv`) to the device, replacing the old ones, and run there:
+
+```
+python check_install.py
+```
+
+It must print `PASS`. Python apps pick up new chemicals automatically; a C++
+app must update its `CLASSES` list from `model_info.json` (the `train.py`
+output reminds you when the chemicals changed). Full device setup:
+[Integrating with another system](#integrating-with-another-system-raspberry-pi--qt).
+
+### How many scans per chemical
+
+| Scans | What to expect |
+|---|---|
+| 1-2 (one day) | Added and usually recognised. In a test, chemicals learned from 2 scans were named correctly for 85-88 % of their other scans, the rest Unknown, never a wrong chemical; but only on the same day and spot. |
+| 15 (one day, 3 placements) | Reliable on that day. |
+| 45-60 (3 days, 3 placements each) | Reliable on new days. Recommended. |
+| More, for look-alikes | Nitrates (Sodium / Ammonium / Potassium Nitrate), nitro-aromatics (TNT, TNB, PNBA, DNT) |
+
+Chemicals with fewer than 30 training scans get extra varied copies
+(strength 0.5-2x, peaks moved by up to 1 pixel, holder background, detector
+noise) so the model learns them instead of treating them as rare. With fewer
+than 6 scans all of them are used for training, so the chemical is not in the
+test results.
+
+### Quality check and manual overrides
+
+The quality check rejects a scan if its signal-to-noise ratio is below 5, if
+its spectrum doesn't match the reference spectrum of its chemical (similarity
+< 0.75), or if it matches another chemical better. Every rejected scan and its
+reason is listed in `data/rejected.csv`.
+
+To exclude scans by hand, or keep scans the check rejects, add a row to
+`scan_overrides.csv` (no code change):
+
+```
+session,first_test,last_test,action,reason
+2026-12-10,61,75,exclude,"no nitrate peak, check the sample"
+2026-12-10,1,15,keep,"RDX peak visible on holder background (checked by eye)"
+```
+
+The session can be written as `2026-12-10` or `10-12-2026`.
+
+Other checks: Test_No in `main.csv` but not in `intensity.csv` (or the other
+way round) and invalid values are skipped with a warning; a folder missing
+`intensity.csv` or `raman_shift.csv` is skipped with a warning; a date or empty
+cell in `Chemical_Name` stops with an error naming the file and Test_No; a
+different Raman shift axis (instrument recalibrated) stops with an error,
+since the model needs one axis.
 
 ## Project files
 
 | File / folder | Purpose |
 |---|---|
 | `raw_data/<date>/` | One folder per measurement session: `main.csv` (labels), `main_original.csv` (instrument's own labels), `intensity.csv`, `raman_shift.csv`, `spectrum.csv`, `peaks.csv` |
-| `preprocess.py` | Data loading, preprocessing, quality-check helpers |
+| `retrain.py` | One command: back up, quality check, train, export, check |
 | `make_split.py` | Quality check of all sessions, then train/test split |
+| `scan_overrides.csv` | Scans excluded or kept by hand (session, Test_No range, reason) |
 | `train.py` | Trains, evaluates and exports the ONNX model |
+| `signal_quality.py` | Signal quality per chemical and session (`results/signal_quality.csv`, `.png`) |
+| `preprocess.py` | Data loading, preprocessing, quality-check helpers |
 | `export_onnx.py` | Builds the ONNX graph (used by `train.py`) |
 | `raman_predictor.py` | `RamanPredictor` class: run the ONNX model on an array (copy to the device) |
 | `predict.py` | Command-line prediction from CSV, Test_No or pasted row |
@@ -43,37 +204,11 @@ cd "C:\Users\Ritik Madhasia\OneDrive\Desktop\Raman_classification"
 | `data/` | `train.csv`, `test.csv`, `rejected.csv` (rejected scans with the reason) |
 | `models/raman_model.onnx` | Trained model |
 | `models/model_info.json` | Input/output description, class list, Unknown thresholds |
-| `models/sample_spectra.csv` | 8 known spectra for checking an installation (written by `train.py`) |
-| `results/` | Test predictions, model comparison, confusion matrix, model output on rejected scans, robustness to weak/empty scans |
+| `models/sample_spectra.csv` | Known spectra for checking an installation (written by `train.py`) |
+| `models/previous/` | The model before the last `retrain.py` |
+| `results/` | Test predictions, model comparison, confusion matrix, model output on rejected scans, robustness, signal quality |
 
-## Full workflow (retraining)
-
-```
-python make_split.py   # 1. quality-check all sessions, write data/train.csv, test.csv, rejected.csv
-python train.py        # 2. train, evaluate, export models/raman_model.onnx
-```
-
-### Adding a new measurement session
-
-1. Create `raw_data/<date>/` with the instrument's `main.csv`, `intensity.csv`,
-   `raman_shift.csv` (and optionally `spectrum.csv`, `peaks.csv`).
-2. Keep a copy of the instrument's labels as `main_original.csv`, then in
-   `main.csv` set `Chemical_Name` to the true chemical for every scan. Batches
-   are separated by blank rows.
-3. Re-run `make_split.py` and `train.py`. A new chemical becomes a new class
-   automatically.
-
-Empty measurements: label them `No signal` in `main.csv`. They skip the
-quality check and are used for the "No signal" class together with the
-synthetic empty scans (recommended: record 20-30 on the device, laser on and
-nothing in the holder).
-
-The quality check rejects a scan if its signal-to-noise ratio is below 5, if
-its spectrum doesn't match the reference spectrum of its chemical (similarity
-< 0.75), or if it matches another chemical better. Scans to exclude by hand go
-in `BAD_SCANS` in `make_split.py`; scans checked by eye and kept regardless go
-in `KEEP_SCANS` (currently PNBA 2026-11-12 tests 1-15). Every rejected scan and
-its reason is listed in `data/rejected.csv`.
+On the Raspberry Pi (prediction only) you need just `numpy` and `onnxruntime` (1.14 or newer).
 
 ## Predicting
 
@@ -144,10 +279,12 @@ the same Test_No can appear once per session; all matches are shown.
 
 ### Reading the output
 
-- **label**: one of the six chemicals, `Unknown` or `No signal`.
+- **label**: one of the chemicals, `Unknown` or `No signal`.
 - **top3**: the three most likely classes with their probability in percent.
   Shown for every result, so for `Unknown` the first entry is the best guess.
-- **confidence**: the model's probability for its top class.
+- **confidence**: the model's probability for its top class. A chemical is
+  reported only if this is at least 0.95; below that the result is `Unknown`
+  (the top 3 still shows the guesses).
 - **similarity**: how well the spectrum matches the predicted chemical's
   reference spectra, corrected for noise. Below that chemical's threshold (in
   `models/model_info.json`) the result is `Unknown`: a chemical not in the
@@ -308,11 +445,11 @@ class MainWindow(QMainWindow):
 | Key | Example | Meaning |
 |---|---|---|
 | `label` | `"RDX"` | Chemical name, `"Unknown"` or `"No signal"` |
-| `class_index` | `3` | Position in the class list, `-1` for Unknown (`6` = No signal) |
+| `class_index` | `6` | Position in the class list, `-1` for Unknown (`11` = No signal) |
 | `confidence` | `0.92` | Model probability for the top class (0–1) |
 | `similarity` | `0.97` | Noise-corrected match to that chemical's reference spectra |
 | `noise_fraction` | `0.25` | Share of the signal that is detector noise (0–1) |
-| `probabilities` | `{"RDX": 0.92, ...}` | Probability for each class (six chemicals + No signal) |
+| `probabilities` | `{"RDX": 0.92, ...}` | Probability for each class (the chemicals + No signal) |
 | `top3` | `[{"chemical": "RDX", "percent": 92.0}, ...]` | Three most likely classes, highest first |
 
 Suggested display rule: show the chemical when `label` is a chemical; always
@@ -352,8 +489,9 @@ returns a list of dictionaries.
    #include <onnxruntime_cxx_api.h>
 
    // Same order as "classes" in models/model_info.json.
-   static const char* CLASSES[] = {"Napthalene", "PNBA", "Paracetamol",
-                                   "RDX", "Sodium Nitrate", "TNT", "No signal"};
+   static const char* CLASSES[] = {"Ammonium Nitrate", "DMSO", "Napthalene", "PNBA",
+                                   "Paracetamol", "Potassium Dichromate", "RDX",
+                                   "Sodium Nitrate", "TNB", "TNT", "Urea", "No signal"};
 
    // Once, at start-up (keep env and session alive for the app's lifetime):
    Ort::Env env(ORT_LOGGING_LEVEL_WARNING, "raman");
@@ -395,20 +533,21 @@ Any ONNX Runtime binding (Python, C++, C#, Java, ...) can use the model directly
 | Output | `class_index` | int64 `[N]` | Index into `classes`, `-1` = Unknown |
 | Output | `confidence` | float32 `[N]` | Probability of the top class |
 | Output | `similarity` | float32 `[N]` | Noise-corrected similarity to the predicted class |
-| Output | `probabilities` | float32 `[N, 7]` | Probability per class, in `classes` order |
+| Output | `probabilities` | float32 `[N, 12]` | Probability per class, in `classes` order |
 | Output | `top3_labels` | string `[N, 3]` | Three most likely classes, highest first |
 | Output | `top3_percent` | float32 `[N, 3]` | Their probabilities in percent (0–100) |
 | Output | `top3_index` | int64 `[N, 3]` | Their indices into `classes` |
 | Output | `noise_fraction` | float32 `[N]` | Share of the signal that is detector noise (0–1) |
 
-`classes`: `["Napthalene", "PNBA", "Paracetamol", "RDX", "Sodium Nitrate", "TNT", "No signal"]`.
+`classes`: `["Ammonium Nitrate", "DMSO", "Napthalene", "PNBA", "Paracetamol",
+"Potassium Dichromate", "RDX", "Sodium Nitrate", "TNB", "TNT", "Urea", "No signal"]`.
 The model file also stores this information as metadata (`classes`,
 `n_points`, `similarity_thresholds`, ...). Request outputs by name; the list
 may grow in later versions.
 
 ### Step 6: Updating the model later
 
-1. On the PC: add the new session to `raw_data/`, run `make_split.py` and `train.py`.
+1. On the PC: add the new session to `raw_data/`, run `python retrain.py`.
 2. Copy the new `models/raman_model.onnx`, `model_info.json` and
    `sample_spectra.csv` to the Pi, replacing the old ones.
 3. Run `check_install.py` on the Pi.
@@ -439,6 +578,8 @@ may grow in later versions.
 | Everything comes out `Unknown` | Raw sample reading passed instead of sample − ambient; different calibration; saturated scan |
 | `No signal` with a sample present | Sample not in focus / laser not on it; check alignment and laser power |
 | `Unknown` but the top-3 guess is right | Weak scan (`noise_fraction` high: re-measure, longer exposure) or a presentation not in training (container, fluorescence): add such scans to training |
+| A newly added chemical is often `Unknown` | It was added from 1-2 scans on one day. Add a few scans from another day (new folder, retrain); check `results/signal_quality.csv` for a weak signal |
+| An old chemical became `Unknown` after retraining | Its session folder was removed or renamed out of `raw_data/`, or its name is spelled differently now. Put the folder back / fix the name and retrain; the previous model is in `models/previous/` |
 | Wrong chemical with high confidence | Pixel order reversed or shifted; check `spec[0]` corresponds to 644 nm / −2787.75 cm⁻¹ |
 | `check_install.py` passes but real scans fail | Acquisition settings or sample presentation (container, fluorescence) differ from training; measure a few known samples and add them to training |
 | C++: `libonnxruntime.so: cannot open shared object file` | Set the rpath as in Step 5b, or `export LD_LIBRARY_PATH=/home/pi/onnxruntime/lib` |
@@ -454,11 +595,14 @@ may grow in later versions.
    steep background, and without removing it weak scans of different
    chemicals (and empty scans) look alike.
 2. **Classifier:** logistic regression (linear, so the whole pipeline exports to
-   standard ONNX operations). Classes: the six chemicals plus **No signal**.
+   standard ONNX operations). Classes: the chemicals plus **No signal**.
    Training data: the real scans, plus 3 weakened copies of each (8–60 % of
    the original strength plus real detector noise, taken as the difference of
-   two ambient readings from `spectrum.csv`), plus 400 synthetic empty scans
-   (detector noise only). `results/model_comparison.csv` compares it with
+   two ambient readings from `spectrum.csv`), plus 30 copies of each real
+   empty scan (30–1000 % strength plus detector noise: the holder's own peaks
+   at 692, 664 and ~1057 cm⁻¹), plus 400 synthetic empty scans (detector
+   noise only), plus varied copies of any chemical with fewer than 30
+   training scans (see "How many scans per chemical"). `results/model_comparison.csv` compares it with
    linear SVM, kNN and random forest.
 3. **Noise estimate:** the high-frequency residual of the spectrum gives the
    detector noise level, converted to `noise_fraction`, the share of the
@@ -470,7 +614,10 @@ may grow in later versions.
    so weak-but-genuine scans pass while other chemicals don't. Per-chemical
    threshold: 1st percentile of training scans minus 0.15, kept within
    0.65–0.85. If `noise_fraction` > 0.92 the scan is too weak to confirm
-   (Unknown). "No signal" is reported only for scans with
+   (Unknown). A chemical also needs a top probability of at least 0.95:
+   empty-holder scans can give one chemical up to ~90 %; real scans almost
+   always give > 95 %. Together with the empty-scan training this means an
+   empty holder is answered `No signal` or `Unknown`, never a chemical. "No signal" is reported only for scans with
    `noise_fraction` > 0.5.
 
 ### Why the old model confused RDX with Sodium Nitrate
@@ -488,36 +635,52 @@ Sodium Nitrate probability with label No signal.
 
 ## Current results
 
-Data: 2 sessions (2026-11-05, 2026-11-12), 291 scans. After the quality check
-261 are used: 208 train, 53 test (up to 5 per batch); 30 rejected.
+Data: 3 sessions (2026-11-05, 2026-11-12, 2026-12-10), 715 scans. After the
+quality check 662 are used: 528 train, 134 test (up to 5 per batch); 53 rejected.
 
 | Check | Result |
 |---|---|
-| Held-out test set (53 scans, ONNX model) | 51 / 53 correct, 2 Unknown (heavily fluorescent RDX, top-3 guess RDX), 0 wrong |
-| Top-3 guess correct on the test set | 53 / 53 first place |
-| Test scans weakened to 50 % / 30 % / 15 % strength | correct 76 % / 63 % / 35 %, rest Unknown; wrong chemical 0 % / 0.9 % / 0 %; right answer in top 3: 100 % / 99.5 % / 96 % |
-| Empty scans (500, detector noise) | 94 % No signal, 6 % Unknown, never a chemical |
-| Chemical left out of training (each in turn) | reported as Unknown / No signal 95–100 % of the time |
+| Held-out test set, chemicals (122 scans, 11 chemicals, ONNX model) | 121 / 122 correct, 1 Unknown (Sodium Nitrate, top-3 guess Sodium Nitrate), 0 wrong |
+| Held-out test set, real empty scans (12) | 6 No signal, 6 Unknown, never a chemical |
+| Same empty scans at 0.5× / 2× / 4× / 8× strength (120 each) | never a chemical (51–71 % No signal, rest Unknown) |
+| Empty groups left out of training in turn (3 groups, 39 scans, 1–8× strength) | chemical named for 0–0.3 % of scans |
+| Test scans weakened to 50 % / 30 % / 15 % strength | correct 75 % / 57 % / 24 %, rest Unknown; wrong chemical 0 %; right answer in top 3: 99.4 % / 99 % / 93 % |
+| Synthetic empty scans (500, detector noise) | 83 % No signal, 17 % Unknown, never a chemical |
+| New chemical learned from only 2 scans (test: Urea, TNB, Ammonium Nitrate kept to 2 scans each, checked on their other 58–73 scans) | 85–88 % correct, rest Unknown, never a wrong chemical; right answer first in the top 3 every time |
+| New session folder with only 2 new chemicals (2 scans each), old folders kept (test: Urea, TNB) | new chemicals 84 % / 98 % correct, old chemicals still 86 % correct (rest Unknown), never a wrong chemical |
+| Cross-session (train on two days, test on the third; Napthalene, PNBA, RDX, TNT) | 100 % for every day |
+| Previous model (trained before 2026-12-10) on the 2026-12-10 scans | RDX, TNT, PNBA 15 / 15 each, Napthalene 13 / 15 |
 
 Full table: `results/robustness.csv`. The model comparison (CV and
 cross-session) is in `results/model_comparison.csv`.
 
 Notes and limitations:
 
-- **Sodium Nitrate** was measured in one session only, and its spectra are
-  weak. Its accuracy across days is not yet tested; measure it again on
-  another day.
+- **Sodium Nitrate 2026-12-10** (tests 61–75 and 156) has no 1068 cm⁻¹ nitrate
+  peak: it looks like the empty-holder background (as no-chemical test 148)
+  plus a small peak at ~1327 cm⁻¹ (the main peak of sodium nitrite, NaNO₂).
+  These scans are left out (`scan_overrides.csv`); the model calls them Unknown. Check
+  the sample, then remove them from `scan_overrides.csv` if they are really Sodium
+  Nitrate. Sodium Nitrate training data is therefore still one session only.
+- **Ammonium Nitrate, DMSO, Potassium Dichromate, TNB, Urea** were measured in
+  one session only; their accuracy on another day is not yet tested. DMSO
+  scans are weak (SNR ~7).
+- **Urea 2026-12-10 tests 301–315** are weaker than tests 221–280 (Urea peak at
+  1011 cm⁻¹ smaller than the holder peak at 692 cm⁻¹).
+- **No-chemical test 148** has a strong holder signal (noise fraction 0.06)
+  and is reported Unknown, not No signal.
 - **PNBA** 2026-11-12 tests 1–15 look different from other PNBA (weaker peaks
   on extra broad background, possibly measured through a container). They are
-  now kept for training (`KEEP_SCANS`) and recognised as PNBA.
+  kept for training (`scan_overrides.csv`) and recognised as PNBA.
 - **RDX** scans with very strong fluorescence (2026-11-05 tests 8, 11–24;
-  2026-11-12 test 77) are reported Unknown with RDX as the top-3 guess
-  (91–99 %). If the device often gives such scans for RDX, add more of them to
-  training.
-- **Paracetamol 2026-11-12 test 71** looks like RDX (model: RDX 99.8 %; the
+  2026-11-12 test 77) are reported Unknown, with RDX in the top 3.
+- **Paracetamol 2026-11-12 test 71** looks like RDX (model: RDX 100 %; the
   RDX batch starts at test 72). Check whether it is mislabelled in `main.csv`.
-- The "No signal" class is trained on detector noise. Record 20–30 real empty
-  scans on the device (laser on, empty holder), label them `No signal` and
-  retrain to cover anything the holder itself contributes.
+- **Signal quality** (`python signal_quality.py`, `results/signal_quality.csv`):
+  weakest are Sodium Nitrate (2026-11-12: SNR 6.7, peak ~50 counts), DMSO
+  (SNR 7; its peaks at 667/698 cm⁻¹ overlap the holder peaks at 664/692 cm⁻¹)
+  and RDX (fluorescence on 2026-11-05; on 2026-12-10 the holder peak is 1.8x
+  the RDX peak). Best: Potassium Dichromate, Napthalene, PNBA. Re-measure the
+  weak ones with longer exposure / better focus.
 - More sessions (different days, sample preparations, spots) will make the
   model more robust. Add them to `raw_data/` and retrain.
