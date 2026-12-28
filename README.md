@@ -25,6 +25,7 @@ Run in a terminal from the project folder (`cd "C:\Users\Ritik Madhasia\OneDrive
 | Task | Command |
 |---|---|
 | Predict every scan of a session | `python predict.py raw_data/08-12-2026/intensity.csv results/predictions.csv` |
+| Predict a CSV file (columns `Intensity_1` … `Intensity_3594`; a `label` column is shown as `true_label`) | `python predict.py data/test.csv results/csv_test_predictions.csv` |
 | Predict one scan | `python predict.py --test-no 13 --file raw_data/08-12-2026/intensity.csv` |
 | Predict on every scan, compared with the previous model | `python prediction_report.py` |
 | Retrain after adding a session folder | `python retrain.py` |
@@ -37,6 +38,7 @@ Run in a terminal from the project folder (`cd "C:\Users\Ritik Madhasia\OneDrive
 | Train (once, and after adding public data) | `cd public_model` then `python train_public.py` |
 | Predict every scan of a session | `python predict_public.py ../raw_data/08-12-2026` |
 | Predict some scans | `python predict_public.py ../raw_data/08-12-2026 --test-no 13 14` |
+| Predict a CSV file (our `Intensity_` layout, wavenumber headers, or 2 columns shift/intensity; prints accuracy if it has a `label` column) | `python predict_public.py ../data/test.csv` |
 | Test on all our labelled scans | `python test_on_own_data.py` |
 
 The main model is the one to use for our chemicals (91 % correct on held-out

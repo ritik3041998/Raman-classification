@@ -26,11 +26,26 @@ fresh clone run `python train_public.py` once before predicting; it needs the
 cd public_model
 python predict_public.py ../raw_data/08-12-2026                 # all scans of a session folder
 python predict_public.py ../raw_data/08-12-2026 --test-no 13    # one scan
+python predict_public.py ../data/test.csv                       # a CSV file
+python predict_public.py my_scans.csv --shift my_raman_shift.csv
 ```
+
+A CSV can have any of these layouts:
+
+| Layout | Example | Raman-shift axis from |
+|---|---|---|
+| `Intensity_1` … `Intensity_3594` columns, one scan per row (other columns such as `Test_No`, `session`, `label` are kept) | a session's `intensity.csv`, `../data/test.csv` | `--shift`, else our instrument's `raw_data/*/raman_shift.csv` |
+| Wavenumbers as column headers (`150.0, 151.0, …`), one spectrum per row | spectra from other instruments or public data | the headers |
+| One spectrum in two columns: Raman shift, intensity | an exported single spectrum | the first column |
 
 Each line shows the answer (a chemical, `Unknown` or `No signal`), the top 3
 with percentages and the library-search matches; the table is saved as
-`results/predictions_<folder>.csv`.
+`results/predictions_<name>.csv`. If the CSV has a true-label column
+(`label`, `Chemical_Name`, `truth`, `true_label` or `chemical`), the true
+chemical is shown too, with a correct / Unknown / wrong summary at the end.
+Example, `python predict_public.py ../data/test.csv` (200 held-out scans):
+chemicals in the public data 41 % correct, 59 % Unknown, 0 % wrong; chemicals
+not in the public data 94 % Unknown (right), 6 % wrongly named.
 
 All commands:
 

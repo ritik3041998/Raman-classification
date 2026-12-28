@@ -1,0 +1,3 @@
+Test_No,true_label,prediction,confidence,similarity,library_agrees,top3,library_search_top3,note
+1,RDX,Unknown,0.4368,0.5383,False,"Powellite 43.7%, Hubnerite 28.7%, Boron trioxide 4.5%","Hubnerite (0.699), Rutherfordine (0.668), Tantalite-(Mn) (0.666)",
+30,Paracetamol,Paracetamol,0.9999,0.6826,True,"Paracetamol 100.0%, Polydymite 0.0%, Chalcocite 0.0%","Paracetamol (0.683), Erythrite (0.388), Forsterite (0.38)",
