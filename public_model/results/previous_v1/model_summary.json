@@ -1,0 +1,10304 @@
+{
+ "trained_on": "public Raman datasets + our empty-holder scans (instrument background only)",
+ "n_public_spectra": 32188,
+ "n_classes": 3258,
+ "classes_with_source": {
+  "(Na2.23 Ca0.49 Ce0.09) (Ca0.95 Ce0.69 Sr0.55 Ba0.50 Na0.44) (C O3)5": [
+   "ROD"
+  ],
+  "(Pb1.924 Ba0.018 Ca0.007) (Fe0.965 Cu0.034 Zn0.009 Al0.004) ((V1.836 Si0.085 As0.016 P0.003) O7.506 (O H)1.494)": [
+   "ROD"
+  ],
+  "(Sr0.48 Ce0.48 Ca0.02 Ba0.01) (Sr0.5 Ce0.5) (C O3)2 ((O H)0.84 F0.14) (H2 O)0.9": [
+   "ROD"
+  ],
+  "1,3-Dimethyl-2-imidazolidinone": [
+   "API_figshare"
+  ],
+  "12-methyltetradecanoic acid": [
+   "RamanBioLib"
+  ],
+  "13-methylmyristicacid": [
+   "RamanBioLib"
+  ],
+  "14-methylhexadecanoic acid": [
+   "RamanBioLib"
+  ],
+  "14-methylpentadecanoic acid": [
+   "RamanBioLib"
+  ],
+  "15-methylpalmiticacid": [
+   "RamanBioLib"
+  ],
+  "2,2-Dimethoxy Propane": [
+   "API_figshare"
+  ],
+  "2-Propanol": [
+   "API_figshare"
+  ],
+  "2-deoxy-d-ribose": [
+   "RamanBioLib"
+  ],
+  "4-Methyl-2-pentanone": [
+   "API_figshare"
+  ],
+  "A-dna": [
+   "RamanBioLib"
+  ],
+  "Abellaite": [
+   "RRUFF"
+  ],
+  "Abelsonite": [
+   "RRUFF"
+  ],
+  "Abhurite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Abramovite": [
+   "RRUFF"
+  ],
+  "Acanthite": [
+   "RRUFF"
+  ],
+  "Acetic acid": [
+   "API_figshare"
+  ],
+  "Acetildenafil": [
+   "Adulterants_MISA"
+  ],
+  "Acetoacetate": [
+   "RamanBioLib"
+  ],
+  "Acetone": [
+   "API_figshare"
+  ],
+  "Acetonitrile": [
+   "API_figshare"
+  ],
+  "Acetyl coenzyme a": [
+   "RamanBioLib"
+  ],
+  "Actinolite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Adachiite": [
+   "RRUFF"
+  ],
+  "Adamite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Adamsite-(Y)": [
+   "RRUFF"
+  ],
+  "Adanite": [
+   "RRUFF"
+  ],
+  "Adelite": [
+   "RRUFF"
+  ],
+  "Adenine": [
+   "RamanBioLib"
+  ],
+  "Aegirine": [
+   "RRUFF"
+  ],
+  "Aegirine-augite": [
+   "ROD"
+  ],
+  "Aenigmatite": [
+   "RRUFF"
+  ],
+  "Aerinite": [
+   "RRUFF"
+  ],
+  "Aeschynite-(Y)": [
+   "RRUFF"
+  ],
+  "Afghanite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Afmite": [
+   "RRUFF"
+  ],
+  "Afwillite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Ag O6 U V": [
+   "ROD"
+  ],
+  "Agaite": [
+   "RRUFF"
+  ],
+  "Agakhanovite-(Y)": [
+   "RRUFF"
+  ],
+  "Agardite-(Y)": [
+   "RRUFF"
+  ],
+  "Agrellite": [
+   "RRUFF"
+  ],
+  "Agrinierite": [
+   "RRUFF"
+  ],
+  "Aheylite": [
+   "RRUFF"
+  ],
+  "Ahlfeldite": [
+   "RRUFF"
+  ],
+  "Ahrensite": [
+   "RRUFF"
+  ],
+  "Aikinite": [
+   "RRUFF"
+  ],
+  "Ajoite": [
+   "RRUFF"
+  ],
+  "Akaganeite": [
+   "ROD"
+  ],
+  "Akatoreite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Akermanite": [
+   "RRUFF"
+  ],
+  "Akrochordite": [
+   "RRUFF"
+  ],
+  "AlPO4 moganite": [
+   "ROD"
+  ],
+  "AlSO4(OH)": [
+   "RRUFF"
+  ],
+  "Alabandite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Alacranite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Alamosite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Albite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Albumin": [
+   "RamanBioLib"
+  ],
+  "Aldermanite": [
+   "RRUFF"
+  ],
+  "Aldomarinoite": [
+   "RRUFF"
+  ],
+  "Aleksite": [
+   "RRUFF"
+  ],
+  "Alforsite": [
+   "RRUFF"
+  ],
+  "Alfredopetrovite": [
+   "RRUFF"
+  ],
+  "Alginic acid": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Allabogdanite": [
+   "RRUFF"
+  ],
+  "Allactite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Allanite-(Ce)": [
+   "RRUFF"
+  ],
+  "Allanite-(La)": [
+   "RRUFF"
+  ],
+  "Allanpringite": [
+   "RRUFF"
+  ],
+  "Allantoin": [
+   "RRUFF"
+  ],
+  "Alleghanyite": [
+   "RRUFF"
+  ],
+  "Alloclasite": [
+   "RRUFF"
+  ],
+  "Allophane": [
+   "RRUFF"
+  ],
+  "Alloriite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Alluaudite": [
+   "RRUFF"
+  ],
+  "Almandine": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Alpha propylene glycol": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Alpha-Dlactosemonohydrate": [
+   "RRUFF"
+  ],
+  "Alstonite": [
+   "RRUFF"
+  ],
+  "Altaite": [
+   "RRUFF"
+  ],
+  "Alterite": [
+   "RRUFF"
+  ],
+  "Althausite": [
+   "RRUFF"
+  ],
+  "Alum-(K)": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Alum-(Na)": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Aluminite": [
+   "RRUFF"
+  ],
+  "Aluminium": [
+   "RRUFF"
+  ],
+  "Aluminium(III) oxide": [
+   "ROD"
+  ],
+  "Aluminum carbide": [
+   "ROD"
+  ],
+  "Alumohydrocalcite": [
+   "RRUFF"
+  ],
+  "Alumoklyuchevskite": [
+   "RRUFF"
+  ],
+  "Alumolukrahnite": [
+   "RRUFF"
+  ],
+  "Alunite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Alunogen": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Amarantite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Amber": [
+   "RRUFF"
+  ],
+  "Amblygonite": [
+   "RRUFF"
+  ],
+  "Ameghinite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Amesite": [
+   "RRUFF"
+  ],
+  "Amicite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Aminoffite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Ammineite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Ammonioalunite": [
+   "RRUFF"
+  ],
+  "Ammoniojarosite": [
+   "RRUFF"
+  ],
+  "Ammonioleucite": [
+   "RRUFF"
+  ],
+  "Ammoniomathesiusite": [
+   "RRUFF"
+  ],
+  "Ammoniozippeite": [
+   "RRUFF"
+  ],
+  "Ammonium paratungstate": [
+   "ROD"
+  ],
+  "Amphibole": [
+   "RRUFF"
+  ],
+  "Amurselite": [
+   "RRUFF"
+  ],
+  "Amylopectin": [
+   "RamanBioLib"
+  ],
+  "Amylose": [
+   "RamanBioLib"
+  ],
+  "Analcime": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Anapaite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Anatase": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Ancylite-(Ce)": [
+   "RRUFF"
+  ],
+  "Andalusite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Andersonite": [
+   "RRUFF"
+  ],
+  "Andradite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Andreybulakhite": [
+   "RRUFF"
+  ],
+  "Anglesite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Anhydrite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Anhydrous sodium thiosulphate": [
+   "ROD"
+  ],
+  "Anilite": [
+   "RRUFF"
+  ],
+  "Ankerite": [
+   "RRUFF"
+  ],
+  "Ankinovichite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Annabergite": [
+   "RRUFF"
+  ],
+  "Annite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Anorpiment": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Anorthite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Anorthoroselite": [
+   "RRUFF"
+  ],
+  "Anthoinite": [
+   "RRUFF"
+  ],
+  "Anthophyllite": [
+   "RRUFF"
+  ],
+  "Anthraxolite": [
+   "RRUFF"
+  ],
+  "Antigorite": [
+   "RRUFF"
+  ],
+  "Antimony": [
+   "RRUFF"
+  ],
+  "Antipinite": [
+   "RRUFF"
+  ],
+  "Antlerite": [
+   "RRUFF"
+  ],
+  "Apachite": [
+   "RRUFF"
+  ],
+  "Aphthitalite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Apjohnite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Apuanite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Aqualite": [
+   "RRUFF"
+  ],
+  "Arachidic acid": [
+   "RamanBioLib"
+  ],
+  "Arachidonic acid": [
+   "RamanBioLib"
+  ],
+  "Aragonite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Arakiite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Aramayoite": [
+   "RRUFF"
+  ],
+  "Arapovite": [
+   "RRUFF"
+  ],
+  "Aravaipaite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Ardealite": [
+   "RRUFF"
+  ],
+  "Ardennite-(As)": [
+   "RRUFF"
+  ],
+  "Arfvedsonite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Argentobaumhauerite": [
+   "RRUFF"
+  ],
+  "Argentojarosite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Argentopyrite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Argutite": [
+   "ROD"
+  ],
+  "Argyrodite": [
+   "RRUFF"
+  ],
+  "Arhbarite": [
+   "RRUFF"
+  ],
+  "Arisite-(La)": [
+   "RRUFF"
+  ],
+  "Armalcolite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Armangite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Arrojadite-(KFe)": [
+   "RRUFF"
+  ],
+  "Arrojadite-(KNa)": [
+   "RRUFF"
+  ],
+  "Arrojadite-(NaFe)": [
+   "RRUFF"
+  ],
+  "Arsenbrackebuschite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Arsendescloizite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Arsenic": [
+   "RRUFF"
+  ],
+  "Arsenic trioxide": [
+   "ROD"
+  ],
+  "Arseniopleite": [
+   "RRUFF"
+  ],
+  "Arseniosiderite": [
+   "RRUFF"
+  ],
+  "Arsenogorceixite": [
+   "RRUFF"
+  ],
+  "Arsenohauchecornite": [
+   "RRUFF"
+  ],
+  "Arsenolamprite": [
+   "RRUFF"
+  ],
+  "Arsenolite": [
+   "RRUFF"
+  ],
+  "Arsenopyrite": [
+   "RRUFF"
+  ],
+  "Arsentsumebite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Arsenuranospathite": [
+   "RRUFF"
+  ],
+  "Artemisinin": [
+   "RRUFF"
+  ],
+  "Artesunate": [
+   "RRUFF"
+  ],
+  "Arthurite": [
+   "RRUFF"
+  ],
+  "Artinite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Artroeite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Asbecasite": [
+   "RRUFF"
+  ],
+  "Asbolane": [
+   "RRUFF"
+  ],
+  "Aschamalmite": [
+   "RRUFF"
+  ],
+  "Ascorbic acid": [
+   "RamanBioLib"
+  ],
+  "Asgruvanite-(Ce)": [
+   "RRUFF"
+  ],
+  "Ashburtonite": [
+   "RRUFF"
+  ],
+  "Ashcroftine-(Y)": [
+   "RRUFF"
+  ],
+  "Asisite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Aspedamite": [
+   "RRUFF"
+  ],
+  "Aspirin": [
+   "RRUFF"
+  ],
+  "Astrophyllite": [
+   "RRUFF"
+  ],
+  "Atacamite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Atelestite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Atelisite-(Y)": [
+   "RRUFF"
+  ],
+  "Atencioite": [
+   "RRUFF"
+  ],
+  "Atenolol": [
+   "RRUFF"
+  ],
+  "Atorvastatin": [
+   "RRUFF"
+  ],
+  "Attikaite": [
+   "RRUFF"
+  ],
+  "Aubertite": [
+   "RRUFF"
+  ],
+  "Augelite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Augite": [
+   "RRUFF"
+  ],
+  "Aurichalcite": [
+   "RRUFF"
+  ],
+  "Aurostibite": [
+   "RRUFF"
+  ],
+  "Austinite": [
+   "RRUFF"
+  ],
+  "Avdoninite": [
+   "RRUFF"
+  ],
+  "Avicennite": [
+   "RRUFF"
+  ],
+  "Avogadrite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Awaruite": [
+   "RRUFF"
+  ],
+  "Axinite-(Fe)": [
+   "RRUFF"
+  ],
+  "Axinite-(Mg)": [
+   "RRUFF"
+  ],
+  "Axinite-(Mn)": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Azurite": [
+   "RRUFF"
+  ],
+  "B-dna": [
+   "RamanBioLib"
+  ],
+  "Ba H2 O2": [
+   "ROD"
+  ],
+  "BaC4O4": [
+   "ROD"
+  ],
+  "BaO2": [
+   "ROD"
+  ],
+  "Babingtonite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Baddeleyite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Bahianite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Bairdite": [
+   "RRUFF"
+  ],
+  "Bakerite": [
+   "RRUFF"
+  ],
+  "Bakhchisaraitsevite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Balangeroite": [
+   "RRUFF"
+  ],
+  "Bannisterite": [
+   "RRUFF"
+  ],
+  "Baotite": [
+   "RRUFF"
+  ],
+  "Barbosalite": [
+   "RRUFF"
+  ],
+  "Bariandite": [
+   "RRUFF"
+  ],
+  "Baricite": [
+   "RRUFF"
+  ],
+  "Bario-olgite": [
+   "RRUFF"
+  ],
+  "Barioperovskite": [
+   "RRUFF"
+  ],
+  "Bariopharmacosiderite": [
+   "RRUFF"
+  ],
+  "Barite": [
+   "ROD"
+  ],
+  "Barium titanate": [
+   "ROD"
+  ],
+  "Barlowite": [
+   "RRUFF"
+  ],
+  "Barnesite": [
+   "RRUFF"
+  ],
+  "Barrerite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Barringerite": [
+   "RRUFF"
+  ],
+  "Bartelkeite": [
+   "RRUFF"
+  ],
+  "Barylite": [
+   "RRUFF"
+  ],
+  "Barysilite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Baryte": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Barytocalcite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Barytolamprophyllite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Bassetite": [
+   "RRUFF"
+  ],
+  "Bastnasite-(Ce)": [
+   "RRUFF"
+  ],
+  "Bastnasite-(La)": [
+   "RRUFF"
+  ],
+  "Baumhauerite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Bavenite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Bavsiite": [
+   "RRUFF"
+  ],
+  "Bayldonite": [
+   "RRUFF"
+  ],
+  "Bayleyite": [
+   "RRUFF"
+  ],
+  "Bazhenovite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Beaverite-(Cu)": [
+   "RRUFF"
+  ],
+  "Behierite": [
+   "RRUFF"
+  ],
+  "Behoite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Belakovskiite": [
+   "RRUFF"
+  ],
+  "Belendorffite": [
+   "RRUFF"
+  ],
+  "Bellbergite": [
+   "RRUFF"
+  ],
+  "Bellingerite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Belovite-(Ce)": [
+   "RRUFF"
+  ],
+  "Benavidesite": [
+   "RRUFF"
+  ],
+  "Bendadaite": [
+   "RRUFF"
+  ],
+  "Benitoite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Benjaminite": [
+   "RRUFF"
+  ],
+  "Benleonardite": [
+   "RRUFF"
+  ],
+  "Benstonite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Benyacarite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Benzaldehyde": [
+   "API_figshare"
+  ],
+  "Benzyl bromide": [
+   "API_figshare"
+  ],
+  "Beraunite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Berborite": [
+   "RRUFF"
+  ],
+  "Bergslagite": [
+   "RRUFF"
+  ],
+  "Berlinite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Bermanite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Bernardevansite": [
+   "RRUFF"
+  ],
+  "Berndlehmannite": [
+   "RRUFF"
+  ],
+  "Berthierine": [
+   "RRUFF"
+  ],
+  "Berthierite": [
+   "RRUFF"
+  ],
+  "Bertossaite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Bertrandite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Beryl": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Beryllonite": [
+   "RRUFF"
+  ],
+  "Berzelianite": [
+   "RRUFF"
+  ],
+  "Berzeliite": [
+   "RRUFF"
+  ],
+  "Beta Gallium Oxide": [
+   "ROD"
+  ],
+  "Beta propylene glycol": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Betekhtinite": [
+   "RRUFF"
+  ],
+  "Betpakdalite-CaMg": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Beudantite": [
+   "RRUFF"
+  ],
+  "Beusite": [
+   "RRUFF"
+  ],
+  "Bianchite": [
+   "RRUFF"
+  ],
+  "Bieberite": [
+   "RRUFF"
+  ],
+  "Bigcreekite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Bikitaite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Bilinite": [
+   "RRUFF"
+  ],
+  "Billietite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Billingsleyite": [
+   "RRUFF"
+  ],
+  "Bindheimite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Biphosphammite": [
+   "RRUFF"
+  ],
+  "Birchite": [
+   "RRUFF"
+  ],
+  "Bisbeeite": [
+   "RRUFF"
+  ],
+  "Bismite": [
+   "RRUFF"
+  ],
+  "Bismoclite": [
+   "RRUFF"
+  ],
+  "Bismuth": [
+   "RRUFF"
+  ],
+  "Bismuth trinitrate": [
+   "ROD"
+  ],
+  "Bismuthinite": [
+   "RRUFF"
+  ],
+  "Bismutite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Bismutotantalite": [
+   "RRUFF"
+  ],
+  "Bixbyite-(Fe)": [
+   "RRUFF"
+  ],
+  "Bjarebyite": [
+   "RRUFF"
+  ],
+  "Blatonite": [
+   "RRUFF"
+  ],
+  "Blixite": [
+   "RRUFF"
+  ],
+  "Blodite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Bobdownsite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Bobfergusonite": [
+   "RRUFF"
+  ],
+  "Bobierrite": [
+   "RRUFF"
+  ],
+  "Bobjonesite": [
+   "RRUFF"
+  ],
+  "Bobkingite": [
+   "RRUFF"
+  ],
+  "Bobmeyerite": [
+   "RRUFF"
+  ],
+  "Bobtraillite": [
+   "RRUFF"
+  ],
+  "Bohmite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Bokite": [
+   "RRUFF"
+  ],
+  "Boleite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Boltwoodite": [
+   "RRUFF"
+  ],
+  "Bonattite": [
+   "RRUFF"
+  ],
+  "Bonazziite": [
+   "RRUFF"
+  ],
+  "Boojumite": [
+   "RRUFF"
+  ],
+  "Boracite": [
+   "RRUFF"
+  ],
+  "Borax": [
+   "RRUFF"
+  ],
+  "Borcarite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Boric acid": [
+   "ROD"
+  ],
+  "Bornite": [
+   "RRUFF"
+  ],
+  "Borocookeite": [
+   "RRUFF"
+  ],
+  "Boromuscovite": [
+   "RRUFF"
+  ],
+  "Boron trioxide": [
+   "ROD"
+  ],
+  "Borosilicate glass": [
+   "ROD"
+  ],
+  "Bortolanite": [
+   "RRUFF"
+  ],
+  "Botallackite": [
+   "RRUFF"
+  ],
+  "Botryogen": [
+   "RRUFF"
+  ],
+  "Bottinoite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Boulangerite": [
+   "RRUFF"
+  ],
+  "Bournonite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Bouskaite": [
+   "RRUFF"
+  ],
+  "Boussingaultite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Bowieite": [
+   "RRUFF"
+  ],
+  "Braccoite": [
+   "RRUFF"
+  ],
+  "Brackebuschite": [
+   "RRUFF"
+  ],
+  "Bradaczekite": [
+   "RRUFF"
+  ],
+  "Braggite": [
+   "RRUFF"
+  ],
+  "Braitschite-(Ce)": [
+   "RRUFF"
+  ],
+  "Brandtite": [
+   "RRUFF"
+  ],
+  "Brannerite": [
+   "RRUFF"
+  ],
+  "Brannockite": [
+   "RRUFF"
+  ],
+  "Brassite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Braunite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Brazilianite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Breithauptite": [
+   "RRUFF"
+  ],
+  "Brendelite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Brenkite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Brewsterite-Ba": [
+   "RRUFF"
+  ],
+  "Brewsterite-Sr": [
+   "RRUFF"
+  ],
+  "Brezinaite": [
+   "RRUFF"
+  ],
+  "Brianyoungite": [
+   "RRUFF"
+  ],
+  "Britholite-(Ce)": [
+   "RRUFF"
+  ],
+  "Britvinite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Brizziite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Brochantite": [
+   "RRUFF"
+  ],
+  "Bromargyrite": [
+   "RRUFF"
+  ],
+  "Bromellite": [
+   "RRUFF"
+  ],
+  "Brookite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Brownmillerite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Brucite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Brunogeierite": [
+   "RRUFF"
+  ],
+  "Brushite": [
+   "RRUFF"
+  ],
+  "Buddingtonite": [
+   "RRUFF"
+  ],
+  "Bukovskyite": [
+   "RRUFF"
+  ],
+  "Bulachite": [
+   "RRUFF"
+  ],
+  "Bultfonteinite": [
+   "RRUFF"
+  ],
+  "Bunsenite": [
+   "RRUFF"
+  ],
+  "Burangaite": [
+   "RRUFF"
+  ],
+  "Burbankite": [
+   "RRUFF"
+  ],
+  "Burkeite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Burroite": [
+   "RRUFF"
+  ],
+  "Buserite": [
+   "RRUFF"
+  ],
+  "Bussyite-(Ce)": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Bustamite": [
+   "RRUFF"
+  ],
+  "Butlerite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Buttgenbachite": [
+   "RRUFF"
+  ],
+  "Butyl Acetate": [
+   "API_figshare"
+  ],
+  "Bystrite": [
+   "RRUFF"
+  ],
+  "CSD-B Borosilicate glass": [
+   "ROD"
+  ],
+  "Ca0.94 Na6.4 ((Al5.88 Si6.12) O24) (S3)1.18 (Cl0.48 (H2 O)0.48)": [
+   "ROD"
+  ],
+  "CaLiBO3": [
+   "RRUFF"
+  ],
+  "Cabalzarite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Cabrerite": [
+   "RRUFF"
+  ],
+  "Cacoxenite": [
+   "RRUFF"
+  ],
+  "Cadmium iodide": [
+   "ROD"
+  ],
+  "Cadmoindite": [
+   "RRUFF"
+  ],
+  "Caesium carbonate": [
+   "ROD"
+  ],
+  "Caesium nitrate": [
+   "ROD"
+  ],
+  "Cafarsite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Cafetite": [
+   "RRUFF"
+  ],
+  "Caffeine": [
+   "RRUFF"
+  ],
+  "Cahnite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Cairncrossite": [
+   "RRUFF"
+  ],
+  "Calaverite": [
+   "RRUFF"
+  ],
+  "Calcioancylite-(Ce)": [
+   "RRUFF"
+  ],
+  "Calcioancylite-(La)": [
+   "RRUFF"
+  ],
+  "Calcioancylite-(Nd)": [
+   "ROD"
+  ],
+  "Calcioaravaipaite": [
+   "RRUFF"
+  ],
+  "Calcioburbankite": [
+   "RRUFF"
+  ],
+  "Calcioferrite": [
+   "RRUFF"
+  ],
+  "Calciouranoite": [
+   "RRUFF"
+  ],
+  "Calcite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Calcium carbonate calcite": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Calcium peroxide": [
+   "ROD"
+  ],
+  "Calcium sulfate dihydrate": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Calcurmolite": [
+   "RRUFF"
+  ],
+  "Calderonite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Caledonite": [
+   "RRUFF"
+  ],
+  "Callaghanite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Calomel": [
+   "RRUFF"
+  ],
+  "Calzirtite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Camanchacaite": [
+   "RRUFF"
+  ],
+  "Camaronesite": [
+   "RRUFF"
+  ],
+  "Cancrinite": [
+   "RRUFF"
+  ],
+  "Cannizzarite": [
+   "RRUFF"
+  ],
+  "Canosioite": [
+   "RRUFF"
+  ],
+  "Carboferriphoxite": [
+   "RRUFF"
+  ],
+  "Carbonatecyanotrichite": [
+   "RRUFF"
+  ],
+  "Carbonic anhydrase": [
+   "RamanBioLib"
+  ],
+  "Carboxymethyl cellulose sodium salt high viscosity": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Carboxymethyl cellulose sodium salt low viscosity": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Caresite": [
+   "RRUFF"
+  ],
+  "Carletonite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Carlosbarbosaite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Carlosturanite": [
+   "RRUFF"
+  ],
+  "Carlsonite": [
+   "RRUFF"
+  ],
+  "Carminite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Carnallite": [
+   "RRUFF"
+  ],
+  "Carnotite": [
+   "RRUFF"
+  ],
+  "Carpathite": [
+   "RRUFF"
+  ],
+  "Carpathite/Karpalite?": [
+   "ROD"
+  ],
+  "Carpholite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Carrageenan": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Carraraite": [
+   "RRUFF"
+  ],
+  "Carrollite": [
+   "RRUFF"
+  ],
+  "Caryinite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Caryochroite": [
+   "RRUFF"
+  ],
+  "Caryopilite": [
+   "RRUFF"
+  ],
+  "Cascandite": [
+   "RRUFF"
+  ],
+  "Casein sodium salt from bovine milk": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Cassiterite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Castellaroite": [
+   "RRUFF"
+  ],
+  "Catapleiite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Cattierite": [
+   "RRUFF"
+  ],
+  "Cavansite": [
+   "RRUFF"
+  ],
+  "Caysichite-(Y)": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Cebaite-(Ce)": [
+   "RRUFF"
+  ],
+  "Cechite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Celestine": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Cellulose": [
+   "RamanBioLib"
+  ],
+  "Celsian": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Celullose acetate phthalate": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Celullose acetate trimellitate": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Ceramide": [
+   "RamanBioLib"
+  ],
+  "Ceria": [
+   "ROD"
+  ],
+  "Cerianite-(Ce)": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Cerine": [
+   "ROD"
+  ],
+  "Cerite-(CeCa)": [
+   "RRUFF"
+  ],
+  "Cerium(IV) sulfate tetrahydrate": [
+   "ROD"
+  ],
+  "Cernyite": [
+   "RRUFF"
+  ],
+  "Ceruleite": [
+   "RRUFF"
+  ],
+  "Cerussite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Cervandonite-(Ce)": [
+   "RRUFF"
+  ],
+  "Cervantite": [
+   "RRUFF"
+  ],
+  "Cesbronite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Chabazite-Ca": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Chabazite-K": [
+   "RRUFF"
+  ],
+  "Chabazite-Na": [
+   "RRUFF"
+  ],
+  "Chabourneite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Chalcanthite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Chalcoalumite": [
+   "RRUFF"
+  ],
+  "Chalcocite": [
+   "RRUFF"
+  ],
+  "Chalcocyanite": [
+   "ROD"
+  ],
+  "Chalcomenite": [
+   "RRUFF"
+  ],
+  "Chalconatronite": [
+   "RRUFF"
+  ],
+  "Chalcophanite": [
+   "RRUFF"
+  ],
+  "Chalcophyllite": [
+   "RRUFF"
+  ],
+  "Chalcopyrite": [
+   "RRUFF"
+  ],
+  "Chalcosiderite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Chalcostibite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Chambersite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Chamosite": [
+   "RRUFF"
+  ],
+  "Changoite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Chapmanite": [
+   "RRUFF"
+  ],
+  "Charoite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Chayesite": [
+   "RRUFF"
+  ],
+  "Chenevixite": [
+   "RRUFF"
+  ],
+  "Chenite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Chenowethite": [
+   "RRUFF"
+  ],
+  "Chernovite-(Y)": [
+   "RRUFF"
+  ],
+  "Cherokeeite": [
+   "RRUFF"
+  ],
+  "Chervetite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Chesnokovite": [
+   "RRUFF"
+  ],
+  "Chestermanite": [
+   "RRUFF"
+  ],
+  "Chevkinite-(Ce)": [
+   "RRUFF"
+  ],
+  "Chiavennite": [
+   "RRUFF"
+  ],
+  "Childrenite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Chinchorroite": [
+   "RRUFF"
+  ],
+  "Chiolite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Chistyakovaite": [
+   "RRUFF"
+  ],
+  "Chitin": [
+   "RamanBioLib"
+  ],
+  "Chitosan": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Chkalovite": [
+   "RRUFF"
+  ],
+  "Chlorapatite": [
+   "RRUFF"
+  ],
+  "Chlorargyrite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Chlorartinite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Chlorbartonite": [
+   "RRUFF"
+  ],
+  "Chloritoid": [
+   "RRUFF"
+  ],
+  "Chlormayenite": [
+   "RRUFF"
+  ],
+  "Chloroform": [
+   "API_figshare"
+  ],
+  "Chlorophoenicite": [
+   "RRUFF"
+  ],
+  "Chloroquinediphosphate": [
+   "RRUFF"
+  ],
+  "Chloroxiphite": [
+   "RRUFF"
+  ],
+  "Cholesterol": [
+   "RamanBioLib"
+  ],
+  "Cholesteryl linoleate": [
+   "RamanBioLib"
+  ],
+  "Cholesteryl oleate": [
+   "RamanBioLib"
+  ],
+  "Cholesteryl palmitate": [
+   "RamanBioLib"
+  ],
+  "Cholesteryl stearate": [
+   "RamanBioLib"
+  ],
+  "Choloalite": [
+   "RRUFF"
+  ],
+  "Chondrodite": [
+   "RRUFF"
+  ],
+  "Christelite": [
+   "RRUFF"
+  ],
+  "Christofschaferite-(Ce)": [
+   "RRUFF"
+  ],
+  "Chromatite": [
+   "RRUFF"
+  ],
+  "Chromite": [
+   "RRUFF"
+  ],
+  "Chrysoberyl": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Chrysocolla": [
+   "RRUFF"
+  ],
+  "Chrysotile": [
+   "RRUFF"
+  ],
+  "Chukhrovite-(Ca)": [
+   "RRUFF"
+  ],
+  "Chukhrovite-(Nd)": [
+   "RRUFF"
+  ],
+  "Churchite-(Y)": [
+   "RRUFF"
+  ],
+  "Cianciulliite": [
+   "RRUFF"
+  ],
+  "Cinnabar": [
+   "RRUFF"
+  ],
+  "Citric acid": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785",
+   "RamanBioLib"
+  ],
+  "Claraite": [
+   "RRUFF"
+  ],
+  "Claringbullite": [
+   "RRUFF"
+  ],
+  "Claudetite": [
+   "RRUFF"
+  ],
+  "Clausthalite": [
+   "RRUFF"
+  ],
+  "Cleusonite": [
+   "RRUFF"
+  ],
+  "Cliffordite": [
+   "RRUFF"
+  ],
+  "Clino-ferro-suenoite": [
+   "RRUFF"
+  ],
+  "Clinoatacamite": [
+   "RRUFF"
+  ],
+  "Clinobarylite": [
+   "ROD"
+  ],
+  "Clinobisvanite": [
+   "RRUFF"
+  ],
+  "Clinocervantite": [
+   "RRUFF"
+  ],
+  "Clinochalcomenite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Clinochlore": [
+   "RRUFF"
+  ],
+  "Clinoclase": [
+   "RRUFF"
+  ],
+  "Clinoenstatite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Clinofergusonite-(Ce)": [
+   "RRUFF"
+  ],
+  "Clinofergusonite-(Y)": [
+   "RRUFF"
+  ],
+  "Clinoferroholmquistite": [
+   "RRUFF"
+  ],
+  "Clinoferrosilite": [
+   "RRUFF"
+  ],
+  "Clinohedrite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Clinohumite": [
+   "RRUFF"
+  ],
+  "Clinophosinaite": [
+   "RRUFF"
+  ],
+  "Clinoptilolite-Ca": [
+   "RRUFF"
+  ],
+  "Clinoptilolite-K": [
+   "RRUFF"
+  ],
+  "Clinoptilolite-Na": [
+   "RRUFF"
+  ],
+  "Clinosafflorite": [
+   "RRUFF"
+  ],
+  "Clinozoisite": [
+   "RRUFF"
+  ],
+  "Clintonite": [
+   "RRUFF"
+  ],
+  "Co": [
+   "ROD"
+  ],
+  "Coalingite": [
+   "RRUFF"
+  ],
+  "Cobalt (II) dicobalt (III) oxide": [
+   "ROD"
+  ],
+  "Cobalt (II) oxide": [
+   "ROD"
+  ],
+  "Cobalt ferrite": [
+   "ROD"
+  ],
+  "Cobaltarthurite": [
+   "RRUFF"
+  ],
+  "Cobaltaustinite": [
+   "RRUFF"
+  ],
+  "Cobaltite": [
+   "RRUFF"
+  ],
+  "Cobaltlotharmeyerite": [
+   "RRUFF"
+  ],
+  "Cobaltomenite": [
+   "RRUFF"
+  ],
+  "Cobaltosic oxide": [
+   "ROD"
+  ],
+  "Coconinoite": [
+   "RRUFF"
+  ],
+  "Coenzyme a": [
+   "RamanBioLib"
+  ],
+  "Coesite": [
+   "RRUFF"
+  ],
+  "Coffinite": [
+   "RRUFF"
+  ],
+  "Cohenite": [
+   "RRUFF"
+  ],
+  "Colchicine": [
+   "RRUFF"
+  ],
+  "Colemanite": [
+   "RRUFF"
+  ],
+  "Colinowensite": [
+   "RRUFF"
+  ],
+  "Collagen": [
+   "RamanBioLib"
+  ],
+  "Collinsite": [
+   "RRUFF"
+  ],
+  "Coloradoite": [
+   "RRUFF"
+  ],
+  "Colquiriite": [
+   "RRUFF"
+  ],
+  "Columbite-(Fe)": [
+   "RRUFF"
+  ],
+  "Columbite-(Mn)": [
+   "RRUFF"
+  ],
+  "Colusite": [
+   "RRUFF"
+  ],
+  "Comancheite": [
+   "RRUFF"
+  ],
+  "Congolite": [
+   "RRUFF"
+  ],
+  "Conichalcite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Connellite": [
+   "RRUFF"
+  ],
+  "Cookeite": [
+   "RRUFF"
+  ],
+  "Copiapite": [
+   "RRUFF"
+  ],
+  "Copper": [
+   "RRUFF"
+  ],
+  "Copper iron sulfide": [
+   "ROD"
+  ],
+  "Coquimbite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Corderoite": [
+   "RRUFF"
+  ],
+  "Cordierite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Cordylite-(Ce)": [
+   "RRUFF"
+  ],
+  "Corkite": [
+   "RRUFF"
+  ],
+  "Cornetite": [
+   "RRUFF"
+  ],
+  "Cornwallite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Coronadite": [
+   "RRUFF"
+  ],
+  "Correianevesite": [
+   "RRUFF"
+  ],
+  "Corundum": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Corvusite": [
+   "RRUFF"
+  ],
+  "Cosalite": [
+   "RRUFF"
+  ],
+  "Cotunnite": [
+   "RRUFF"
+  ],
+  "Covellite": [
+   "RRUFF"
+  ],
+  "Cowlesite": [
+   "RRUFF"
+  ],
+  "Coyoteite": [
+   "RRUFF"
+  ],
+  "Crandallite": [
+   "RRUFF"
+  ],
+  "Creaseyite": [
+   "RRUFF"
+  ],
+  "Crednerite": [
+   "RRUFF"
+  ],
+  "Creedite": [
+   "RRUFF"
+  ],
+  "Crichtonite": [
+   "RRUFF"
+  ],
+  "Cristobalite": [
+   "RRUFF"
+  ],
+  "Crocoite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Cronstedtite": [
+   "RRUFF"
+  ],
+  "Crookesite": [
+   "RRUFF"
+  ],
+  "Cryolite": [
+   "RRUFF"
+  ],
+  "Cryolithionite": [
+   "RRUFF"
+  ],
+  "Cu2 H3 O10 Rb S2": [
+   "ROD"
+  ],
+  "CuZnCl(OH)3": [
+   "RRUFF"
+  ],
+  "Cuatrocapaite-(NH4)": [
+   "RRUFF"
+  ],
+  "Cubanite": [
+   "RRUFF"
+  ],
+  "Cubiczirconia": [
+   "RRUFF"
+  ],
+  "Cubothioplumbite": [
+   "RRUFF"
+  ],
+  "Cumengeite": [
+   "RRUFF"
+  ],
+  "Cuprite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Cuprocherokeeite": [
+   "RRUFF"
+  ],
+  "Cuproiridsite": [
+   "RRUFF"
+  ],
+  "Cuprorhodsite": [
+   "RRUFF"
+  ],
+  "Cuprosklodowskite": [
+   "RRUFF"
+  ],
+  "Cuprostibite": [
+   "RRUFF"
+  ],
+  "Cuprozheshengite": [
+   "RRUFF"
+  ],
+  "Curienite": [
+   "RRUFF"
+  ],
+  "Curite": [
+   "RRUFF"
+  ],
+  "Cuspidine": [
+   "RRUFF"
+  ],
+  "Cuyaite": [
+   "RRUFF"
+  ],
+  "Cyanochroite": [
+   "RRUFF"
+  ],
+  "Cyanotrichite": [
+   "RRUFF"
+  ],
+  "Cyclohexane": [
+   "API_figshare"
+  ],
+  "Cylindrite": [
+   "RRUFF"
+  ],
+  "Cymrite": [
+   "RRUFF"
+  ],
+  "Cyrilovite": [
+   "RRUFF"
+  ],
+  "Cytochrome c": [
+   "RamanBioLib"
+  ],
+  "Cytosine": [
+   "RamanBioLib"
+  ],
+  "D-(+)-dextrose": [
+   "RamanBioLib"
+  ],
+  "D-(+)-fucose": [
+   "RamanBioLib"
+  ],
+  "D-(+)-galactosamine": [
+   "RamanBioLib"
+  ],
+  "D-(+)-galactose": [
+   "RamanBioLib"
+  ],
+  "D-(+)-glucose": [
+   "RamanBioLib"
+  ],
+  "D-(+)-lactose monohydrate": [
+   "RamanBioLib"
+  ],
+  "D-(+)-maltose monohydrate": [
+   "RamanBioLib"
+  ],
+  "D-(+)-mannose": [
+   "RamanBioLib"
+  ],
+  "D-(+)-raffinose pentahydrate": [
+   "RamanBioLib"
+  ],
+  "D-(+)-sucrose": [
+   "RamanBioLib"
+  ],
+  "D-(+)-trehalose": [
+   "RamanBioLib"
+  ],
+  "D-(+)-xylose": [
+   "RamanBioLib"
+  ],
+  "D-(-)-arabinose": [
+   "RamanBioLib"
+  ],
+  "D-(-)-fructose": [
+   "RamanBioLib"
+  ],
+  "D-(-)-ribose": [
+   "RamanBioLib"
+  ],
+  "D-fructose-6-phosphate": [
+   "RamanBioLib"
+  ],
+  "D-glutamic acid": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "D-sorbitol": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "DMSO": [
+   "API_figshare"
+  ],
+  "DTU organic #0": [
+   "DTU_organics"
+  ],
+  "DTU organic #1": [
+   "DTU_organics"
+  ],
+  "DTU organic #10": [
+   "DTU_organics"
+  ],
+  "DTU organic #100": [
+   "DTU_organics"
+  ],
+  "DTU organic #101": [
+   "DTU_organics"
+  ],
+  "DTU organic #102": [
+   "DTU_organics"
+  ],
+  "DTU organic #103": [
+   "DTU_organics"
+  ],
+  "DTU organic #104": [
+   "DTU_organics"
+  ],
+  "DTU organic #105": [
+   "DTU_organics"
+  ],
+  "DTU organic #106": [
+   "DTU_organics"
+  ],
+  "DTU organic #107": [
+   "DTU_organics"
+  ],
+  "DTU organic #108": [
+   "DTU_organics"
+  ],
+  "DTU organic #109": [
+   "DTU_organics"
+  ],
+  "DTU organic #11": [
+   "DTU_organics"
+  ],
+  "DTU organic #110": [
+   "DTU_organics"
+  ],
+  "DTU organic #111": [
+   "DTU_organics"
+  ],
+  "DTU organic #112": [
+   "DTU_organics"
+  ],
+  "DTU organic #113": [
+   "DTU_organics"
+  ],
+  "DTU organic #114": [
+   "DTU_organics"
+  ],
+  "DTU organic #115": [
+   "DTU_organics"
+  ],
+  "DTU organic #116": [
+   "DTU_organics"
+  ],
+  "DTU organic #117": [
+   "DTU_organics"
+  ],
+  "DTU organic #118": [
+   "DTU_organics"
+  ],
+  "DTU organic #119": [
+   "DTU_organics"
+  ],
+  "DTU organic #12": [
+   "DTU_organics"
+  ],
+  "DTU organic #120": [
+   "DTU_organics"
+  ],
+  "DTU organic #121": [
+   "DTU_organics"
+  ],
+  "DTU organic #122": [
+   "DTU_organics"
+  ],
+  "DTU organic #123": [
+   "DTU_organics"
+  ],
+  "DTU organic #124": [
+   "DTU_organics"
+  ],
+  "DTU organic #125": [
+   "DTU_organics"
+  ],
+  "DTU organic #126": [
+   "DTU_organics"
+  ],
+  "DTU organic #127": [
+   "DTU_organics"
+  ],
+  "DTU organic #128": [
+   "DTU_organics"
+  ],
+  "DTU organic #129": [
+   "DTU_organics"
+  ],
+  "DTU organic #13": [
+   "DTU_organics"
+  ],
+  "DTU organic #130": [
+   "DTU_organics"
+  ],
+  "DTU organic #131": [
+   "DTU_organics"
+  ],
+  "DTU organic #132": [
+   "DTU_organics"
+  ],
+  "DTU organic #133": [
+   "DTU_organics"
+  ],
+  "DTU organic #134": [
+   "DTU_organics"
+  ],
+  "DTU organic #135": [
+   "DTU_organics"
+  ],
+  "DTU organic #136": [
+   "DTU_organics"
+  ],
+  "DTU organic #137": [
+   "DTU_organics"
+  ],
+  "DTU organic #138": [
+   "DTU_organics"
+  ],
+  "DTU organic #139": [
+   "DTU_organics"
+  ],
+  "DTU organic #14": [
+   "DTU_organics"
+  ],
+  "DTU organic #140": [
+   "DTU_organics"
+  ],
+  "DTU organic #141": [
+   "DTU_organics"
+  ],
+  "DTU organic #142": [
+   "DTU_organics"
+  ],
+  "DTU organic #143": [
+   "DTU_organics"
+  ],
+  "DTU organic #144": [
+   "DTU_organics"
+  ],
+  "DTU organic #145": [
+   "DTU_organics"
+  ],
+  "DTU organic #146": [
+   "DTU_organics"
+  ],
+  "DTU organic #147": [
+   "DTU_organics"
+  ],
+  "DTU organic #148": [
+   "DTU_organics"
+  ],
+  "DTU organic #149": [
+   "DTU_organics"
+  ],
+  "DTU organic #15": [
+   "DTU_organics"
+  ],
+  "DTU organic #150": [
+   "DTU_organics"
+  ],
+  "DTU organic #151": [
+   "DTU_organics"
+  ],
+  "DTU organic #152": [
+   "DTU_organics"
+  ],
+  "DTU organic #153": [
+   "DTU_organics"
+  ],
+  "DTU organic #154": [
+   "DTU_organics"
+  ],
+  "DTU organic #155": [
+   "DTU_organics"
+  ],
+  "DTU organic #156": [
+   "DTU_organics"
+  ],
+  "DTU organic #157": [
+   "DTU_organics"
+  ],
+  "DTU organic #158": [
+   "DTU_organics"
+  ],
+  "DTU organic #159": [
+   "DTU_organics"
+  ],
+  "DTU organic #16": [
+   "DTU_organics"
+  ],
+  "DTU organic #160": [
+   "DTU_organics"
+  ],
+  "DTU organic #161": [
+   "DTU_organics"
+  ],
+  "DTU organic #162": [
+   "DTU_organics"
+  ],
+  "DTU organic #163": [
+   "DTU_organics"
+  ],
+  "DTU organic #164": [
+   "DTU_organics"
+  ],
+  "DTU organic #165": [
+   "DTU_organics"
+  ],
+  "DTU organic #166": [
+   "DTU_organics"
+  ],
+  "DTU organic #167": [
+   "DTU_organics"
+  ],
+  "DTU organic #168": [
+   "DTU_organics"
+  ],
+  "DTU organic #169": [
+   "DTU_organics"
+  ],
+  "DTU organic #17": [
+   "DTU_organics"
+  ],
+  "DTU organic #170": [
+   "DTU_organics"
+  ],
+  "DTU organic #171": [
+   "DTU_organics"
+  ],
+  "DTU organic #172": [
+   "DTU_organics"
+  ],
+  "DTU organic #173": [
+   "DTU_organics"
+  ],
+  "DTU organic #174": [
+   "DTU_organics"
+  ],
+  "DTU organic #175": [
+   "DTU_organics"
+  ],
+  "DTU organic #176": [
+   "DTU_organics"
+  ],
+  "DTU organic #177": [
+   "DTU_organics"
+  ],
+  "DTU organic #178": [
+   "DTU_organics"
+  ],
+  "DTU organic #179": [
+   "DTU_organics"
+  ],
+  "DTU organic #18": [
+   "DTU_organics"
+  ],
+  "DTU organic #180": [
+   "DTU_organics"
+  ],
+  "DTU organic #181": [
+   "DTU_organics"
+  ],
+  "DTU organic #182": [
+   "DTU_organics"
+  ],
+  "DTU organic #183": [
+   "DTU_organics"
+  ],
+  "DTU organic #184": [
+   "DTU_organics"
+  ],
+  "DTU organic #185": [
+   "DTU_organics"
+  ],
+  "DTU organic #186": [
+   "DTU_organics"
+  ],
+  "DTU organic #187": [
+   "DTU_organics"
+  ],
+  "DTU organic #188": [
+   "DTU_organics"
+  ],
+  "DTU organic #189": [
+   "DTU_organics"
+  ],
+  "DTU organic #19": [
+   "DTU_organics"
+  ],
+  "DTU organic #190": [
+   "DTU_organics"
+  ],
+  "DTU organic #191": [
+   "DTU_organics"
+  ],
+  "DTU organic #192": [
+   "DTU_organics"
+  ],
+  "DTU organic #193": [
+   "DTU_organics"
+  ],
+  "DTU organic #194": [
+   "DTU_organics"
+  ],
+  "DTU organic #195": [
+   "DTU_organics"
+  ],
+  "DTU organic #196": [
+   "DTU_organics"
+  ],
+  "DTU organic #197": [
+   "DTU_organics"
+  ],
+  "DTU organic #198": [
+   "DTU_organics"
+  ],
+  "DTU organic #199": [
+   "DTU_organics"
+  ],
+  "DTU organic #2": [
+   "DTU_organics"
+  ],
+  "DTU organic #20": [
+   "DTU_organics"
+  ],
+  "DTU organic #200": [
+   "DTU_organics"
+  ],
+  "DTU organic #201": [
+   "DTU_organics"
+  ],
+  "DTU organic #202": [
+   "DTU_organics"
+  ],
+  "DTU organic #203": [
+   "DTU_organics"
+  ],
+  "DTU organic #204": [
+   "DTU_organics"
+  ],
+  "DTU organic #205": [
+   "DTU_organics"
+  ],
+  "DTU organic #206": [
+   "DTU_organics"
+  ],
+  "DTU organic #207": [
+   "DTU_organics"
+  ],
+  "DTU organic #208": [
+   "DTU_organics"
+  ],
+  "DTU organic #209": [
+   "DTU_organics"
+  ],
+  "DTU organic #21": [
+   "DTU_organics"
+  ],
+  "DTU organic #210": [
+   "DTU_organics"
+  ],
+  "DTU organic #211": [
+   "DTU_organics"
+  ],
+  "DTU organic #212": [
+   "DTU_organics"
+  ],
+  "DTU organic #213": [
+   "DTU_organics"
+  ],
+  "DTU organic #214": [
+   "DTU_organics"
+  ],
+  "DTU organic #215": [
+   "DTU_organics"
+  ],
+  "DTU organic #216": [
+   "DTU_organics"
+  ],
+  "DTU organic #217": [
+   "DTU_organics"
+  ],
+  "DTU organic #218": [
+   "DTU_organics"
+  ],
+  "DTU organic #219": [
+   "DTU_organics"
+  ],
+  "DTU organic #22": [
+   "DTU_organics"
+  ],
+  "DTU organic #220": [
+   "DTU_organics"
+  ],
+  "DTU organic #221": [
+   "DTU_organics"
+  ],
+  "DTU organic #222": [
+   "DTU_organics"
+  ],
+  "DTU organic #223": [
+   "DTU_organics"
+  ],
+  "DTU organic #224": [
+   "DTU_organics"
+  ],
+  "DTU organic #225": [
+   "DTU_organics"
+  ],
+  "DTU organic #226": [
+   "DTU_organics"
+  ],
+  "DTU organic #227": [
+   "DTU_organics"
+  ],
+  "DTU organic #228": [
+   "DTU_organics"
+  ],
+  "DTU organic #229": [
+   "DTU_organics"
+  ],
+  "DTU organic #23": [
+   "DTU_organics"
+  ],
+  "DTU organic #230": [
+   "DTU_organics"
+  ],
+  "DTU organic #231": [
+   "DTU_organics"
+  ],
+  "DTU organic #232": [
+   "DTU_organics"
+  ],
+  "DTU organic #233": [
+   "DTU_organics"
+  ],
+  "DTU organic #234": [
+   "DTU_organics"
+  ],
+  "DTU organic #235": [
+   "DTU_organics"
+  ],
+  "DTU organic #236": [
+   "DTU_organics"
+  ],
+  "DTU organic #237": [
+   "DTU_organics"
+  ],
+  "DTU organic #238": [
+   "DTU_organics"
+  ],
+  "DTU organic #239": [
+   "DTU_organics"
+  ],
+  "DTU organic #24": [
+   "DTU_organics"
+  ],
+  "DTU organic #240": [
+   "DTU_organics"
+  ],
+  "DTU organic #241": [
+   "DTU_organics"
+  ],
+  "DTU organic #242": [
+   "DTU_organics"
+  ],
+  "DTU organic #243": [
+   "DTU_organics"
+  ],
+  "DTU organic #244": [
+   "DTU_organics"
+  ],
+  "DTU organic #245": [
+   "DTU_organics"
+  ],
+  "DTU organic #246": [
+   "DTU_organics"
+  ],
+  "DTU organic #247": [
+   "DTU_organics"
+  ],
+  "DTU organic #248": [
+   "DTU_organics"
+  ],
+  "DTU organic #249": [
+   "DTU_organics"
+  ],
+  "DTU organic #25": [
+   "DTU_organics"
+  ],
+  "DTU organic #250": [
+   "DTU_organics"
+  ],
+  "DTU organic #251": [
+   "DTU_organics"
+  ],
+  "DTU organic #252": [
+   "DTU_organics"
+  ],
+  "DTU organic #253": [
+   "DTU_organics"
+  ],
+  "DTU organic #254": [
+   "DTU_organics"
+  ],
+  "DTU organic #255": [
+   "DTU_organics"
+  ],
+  "DTU organic #256": [
+   "DTU_organics"
+  ],
+  "DTU organic #257": [
+   "DTU_organics"
+  ],
+  "DTU organic #258": [
+   "DTU_organics"
+  ],
+  "DTU organic #259": [
+   "DTU_organics"
+  ],
+  "DTU organic #26": [
+   "DTU_organics"
+  ],
+  "DTU organic #260": [
+   "DTU_organics"
+  ],
+  "DTU organic #261": [
+   "DTU_organics"
+  ],
+  "DTU organic #262": [
+   "DTU_organics"
+  ],
+  "DTU organic #263": [
+   "DTU_organics"
+  ],
+  "DTU organic #264": [
+   "DTU_organics"
+  ],
+  "DTU organic #265": [
+   "DTU_organics"
+  ],
+  "DTU organic #266": [
+   "DTU_organics"
+  ],
+  "DTU organic #267": [
+   "DTU_organics"
+  ],
+  "DTU organic #268": [
+   "DTU_organics"
+  ],
+  "DTU organic #269": [
+   "DTU_organics"
+  ],
+  "DTU organic #27": [
+   "DTU_organics"
+  ],
+  "DTU organic #270": [
+   "DTU_organics"
+  ],
+  "DTU organic #271": [
+   "DTU_organics"
+  ],
+  "DTU organic #272": [
+   "DTU_organics"
+  ],
+  "DTU organic #273": [
+   "DTU_organics"
+  ],
+  "DTU organic #274": [
+   "DTU_organics"
+  ],
+  "DTU organic #275": [
+   "DTU_organics"
+  ],
+  "DTU organic #276": [
+   "DTU_organics"
+  ],
+  "DTU organic #277": [
+   "DTU_organics"
+  ],
+  "DTU organic #278": [
+   "DTU_organics"
+  ],
+  "DTU organic #279": [
+   "DTU_organics"
+  ],
+  "DTU organic #28": [
+   "DTU_organics"
+  ],
+  "DTU organic #280": [
+   "DTU_organics"
+  ],
+  "DTU organic #281": [
+   "DTU_organics"
+  ],
+  "DTU organic #282": [
+   "DTU_organics"
+  ],
+  "DTU organic #283": [
+   "DTU_organics"
+  ],
+  "DTU organic #284": [
+   "DTU_organics"
+  ],
+  "DTU organic #285": [
+   "DTU_organics"
+  ],
+  "DTU organic #286": [
+   "DTU_organics"
+  ],
+  "DTU organic #287": [
+   "DTU_organics"
+  ],
+  "DTU organic #288": [
+   "DTU_organics"
+  ],
+  "DTU organic #289": [
+   "DTU_organics"
+  ],
+  "DTU organic #29": [
+   "DTU_organics"
+  ],
+  "DTU organic #290": [
+   "DTU_organics"
+  ],
+  "DTU organic #291": [
+   "DTU_organics"
+  ],
+  "DTU organic #292": [
+   "DTU_organics"
+  ],
+  "DTU organic #293": [
+   "DTU_organics"
+  ],
+  "DTU organic #294": [
+   "DTU_organics"
+  ],
+  "DTU organic #295": [
+   "DTU_organics"
+  ],
+  "DTU organic #296": [
+   "DTU_organics"
+  ],
+  "DTU organic #297": [
+   "DTU_organics"
+  ],
+  "DTU organic #298": [
+   "DTU_organics"
+  ],
+  "DTU organic #299": [
+   "DTU_organics"
+  ],
+  "DTU organic #3": [
+   "DTU_organics"
+  ],
+  "DTU organic #30": [
+   "DTU_organics"
+  ],
+  "DTU organic #300": [
+   "DTU_organics"
+  ],
+  "DTU organic #301": [
+   "DTU_organics"
+  ],
+  "DTU organic #302": [
+   "DTU_organics"
+  ],
+  "DTU organic #303": [
+   "DTU_organics"
+  ],
+  "DTU organic #304": [
+   "DTU_organics"
+  ],
+  "DTU organic #305": [
+   "DTU_organics"
+  ],
+  "DTU organic #306": [
+   "DTU_organics"
+  ],
+  "DTU organic #307": [
+   "DTU_organics"
+  ],
+  "DTU organic #308": [
+   "DTU_organics"
+  ],
+  "DTU organic #309": [
+   "DTU_organics"
+  ],
+  "DTU organic #31": [
+   "DTU_organics"
+  ],
+  "DTU organic #310": [
+   "DTU_organics"
+  ],
+  "DTU organic #311": [
+   "DTU_organics"
+  ],
+  "DTU organic #312": [
+   "DTU_organics"
+  ],
+  "DTU organic #313": [
+   "DTU_organics"
+  ],
+  "DTU organic #314": [
+   "DTU_organics"
+  ],
+  "DTU organic #315": [
+   "DTU_organics"
+  ],
+  "DTU organic #316": [
+   "DTU_organics"
+  ],
+  "DTU organic #317": [
+   "DTU_organics"
+  ],
+  "DTU organic #318": [
+   "DTU_organics"
+  ],
+  "DTU organic #319": [
+   "DTU_organics"
+  ],
+  "DTU organic #32": [
+   "DTU_organics"
+  ],
+  "DTU organic #320": [
+   "DTU_organics"
+  ],
+  "DTU organic #321": [
+   "DTU_organics"
+  ],
+  "DTU organic #322": [
+   "DTU_organics"
+  ],
+  "DTU organic #323": [
+   "DTU_organics"
+  ],
+  "DTU organic #324": [
+   "DTU_organics"
+  ],
+  "DTU organic #325": [
+   "DTU_organics"
+  ],
+  "DTU organic #326": [
+   "DTU_organics"
+  ],
+  "DTU organic #327": [
+   "DTU_organics"
+  ],
+  "DTU organic #328": [
+   "DTU_organics"
+  ],
+  "DTU organic #329": [
+   "DTU_organics"
+  ],
+  "DTU organic #33": [
+   "DTU_organics"
+  ],
+  "DTU organic #330": [
+   "DTU_organics"
+  ],
+  "DTU organic #331": [
+   "DTU_organics"
+  ],
+  "DTU organic #332": [
+   "DTU_organics"
+  ],
+  "DTU organic #333": [
+   "DTU_organics"
+  ],
+  "DTU organic #334": [
+   "DTU_organics"
+  ],
+  "DTU organic #335": [
+   "DTU_organics"
+  ],
+  "DTU organic #336": [
+   "DTU_organics"
+  ],
+  "DTU organic #337": [
+   "DTU_organics"
+  ],
+  "DTU organic #338": [
+   "DTU_organics"
+  ],
+  "DTU organic #339": [
+   "DTU_organics"
+  ],
+  "DTU organic #34": [
+   "DTU_organics"
+  ],
+  "DTU organic #340": [
+   "DTU_organics"
+  ],
+  "DTU organic #341": [
+   "DTU_organics"
+  ],
+  "DTU organic #342": [
+   "DTU_organics"
+  ],
+  "DTU organic #343": [
+   "DTU_organics"
+  ],
+  "DTU organic #344": [
+   "DTU_organics"
+  ],
+  "DTU organic #345": [
+   "DTU_organics"
+  ],
+  "DTU organic #346": [
+   "DTU_organics"
+  ],
+  "DTU organic #347": [
+   "DTU_organics"
+  ],
+  "DTU organic #348": [
+   "DTU_organics"
+  ],
+  "DTU organic #349": [
+   "DTU_organics"
+  ],
+  "DTU organic #35": [
+   "DTU_organics"
+  ],
+  "DTU organic #350": [
+   "DTU_organics"
+  ],
+  "DTU organic #351": [
+   "DTU_organics"
+  ],
+  "DTU organic #352": [
+   "DTU_organics"
+  ],
+  "DTU organic #353": [
+   "DTU_organics"
+  ],
+  "DTU organic #354": [
+   "DTU_organics"
+  ],
+  "DTU organic #355": [
+   "DTU_organics"
+  ],
+  "DTU organic #356": [
+   "DTU_organics"
+  ],
+  "DTU organic #357": [
+   "DTU_organics"
+  ],
+  "DTU organic #358": [
+   "DTU_organics"
+  ],
+  "DTU organic #359": [
+   "DTU_organics"
+  ],
+  "DTU organic #36": [
+   "DTU_organics"
+  ],
+  "DTU organic #360": [
+   "DTU_organics"
+  ],
+  "DTU organic #361": [
+   "DTU_organics"
+  ],
+  "DTU organic #362": [
+   "DTU_organics"
+  ],
+  "DTU organic #363": [
+   "DTU_organics"
+  ],
+  "DTU organic #364": [
+   "DTU_organics"
+  ],
+  "DTU organic #365": [
+   "DTU_organics"
+  ],
+  "DTU organic #366": [
+   "DTU_organics"
+  ],
+  "DTU organic #367": [
+   "DTU_organics"
+  ],
+  "DTU organic #368": [
+   "DTU_organics"
+  ],
+  "DTU organic #369": [
+   "DTU_organics"
+  ],
+  "DTU organic #37": [
+   "DTU_organics"
+  ],
+  "DTU organic #370": [
+   "DTU_organics"
+  ],
+  "DTU organic #371": [
+   "DTU_organics"
+  ],
+  "DTU organic #372": [
+   "DTU_organics"
+  ],
+  "DTU organic #373": [
+   "DTU_organics"
+  ],
+  "DTU organic #374": [
+   "DTU_organics"
+  ],
+  "DTU organic #375": [
+   "DTU_organics"
+  ],
+  "DTU organic #376": [
+   "DTU_organics"
+  ],
+  "DTU organic #38": [
+   "DTU_organics"
+  ],
+  "DTU organic #39": [
+   "DTU_organics"
+  ],
+  "DTU organic #4": [
+   "DTU_organics"
+  ],
+  "DTU organic #40": [
+   "DTU_organics"
+  ],
+  "DTU organic #41": [
+   "DTU_organics"
+  ],
+  "DTU organic #42": [
+   "DTU_organics"
+  ],
+  "DTU organic #43": [
+   "DTU_organics"
+  ],
+  "DTU organic #44": [
+   "DTU_organics"
+  ],
+  "DTU organic #45": [
+   "DTU_organics"
+  ],
+  "DTU organic #46": [
+   "DTU_organics"
+  ],
+  "DTU organic #47": [
+   "DTU_organics"
+  ],
+  "DTU organic #48": [
+   "DTU_organics"
+  ],
+  "DTU organic #49": [
+   "DTU_organics"
+  ],
+  "DTU organic #5": [
+   "DTU_organics"
+  ],
+  "DTU organic #50": [
+   "DTU_organics"
+  ],
+  "DTU organic #51": [
+   "DTU_organics"
+  ],
+  "DTU organic #52": [
+   "DTU_organics"
+  ],
+  "DTU organic #53": [
+   "DTU_organics"
+  ],
+  "DTU organic #54": [
+   "DTU_organics"
+  ],
+  "DTU organic #55": [
+   "DTU_organics"
+  ],
+  "DTU organic #56": [
+   "DTU_organics"
+  ],
+  "DTU organic #57": [
+   "DTU_organics"
+  ],
+  "DTU organic #58": [
+   "DTU_organics"
+  ],
+  "DTU organic #59": [
+   "DTU_organics"
+  ],
+  "DTU organic #6": [
+   "DTU_organics"
+  ],
+  "DTU organic #60": [
+   "DTU_organics"
+  ],
+  "DTU organic #61": [
+   "DTU_organics"
+  ],
+  "DTU organic #62": [
+   "DTU_organics"
+  ],
+  "DTU organic #63": [
+   "DTU_organics"
+  ],
+  "DTU organic #64": [
+   "DTU_organics"
+  ],
+  "DTU organic #65": [
+   "DTU_organics"
+  ],
+  "DTU organic #66": [
+   "DTU_organics"
+  ],
+  "DTU organic #67": [
+   "DTU_organics"
+  ],
+  "DTU organic #68": [
+   "DTU_organics"
+  ],
+  "DTU organic #69": [
+   "DTU_organics"
+  ],
+  "DTU organic #7": [
+   "DTU_organics"
+  ],
+  "DTU organic #70": [
+   "DTU_organics"
+  ],
+  "DTU organic #71": [
+   "DTU_organics"
+  ],
+  "DTU organic #72": [
+   "DTU_organics"
+  ],
+  "DTU organic #73": [
+   "DTU_organics"
+  ],
+  "DTU organic #74": [
+   "DTU_organics"
+  ],
+  "DTU organic #75": [
+   "DTU_organics"
+  ],
+  "DTU organic #76": [
+   "DTU_organics"
+  ],
+  "DTU organic #77": [
+   "DTU_organics"
+  ],
+  "DTU organic #78": [
+   "DTU_organics"
+  ],
+  "DTU organic #79": [
+   "DTU_organics"
+  ],
+  "DTU organic #8": [
+   "DTU_organics"
+  ],
+  "DTU organic #80": [
+   "DTU_organics"
+  ],
+  "DTU organic #81": [
+   "DTU_organics"
+  ],
+  "DTU organic #82": [
+   "DTU_organics"
+  ],
+  "DTU organic #83": [
+   "DTU_organics"
+  ],
+  "DTU organic #84": [
+   "DTU_organics"
+  ],
+  "DTU organic #85": [
+   "DTU_organics"
+  ],
+  "DTU organic #86": [
+   "DTU_organics"
+  ],
+  "DTU organic #87": [
+   "DTU_organics"
+  ],
+  "DTU organic #88": [
+   "DTU_organics"
+  ],
+  "DTU organic #89": [
+   "DTU_organics"
+  ],
+  "DTU organic #9": [
+   "DTU_organics"
+  ],
+  "DTU organic #90": [
+   "DTU_organics"
+  ],
+  "DTU organic #91": [
+   "DTU_organics"
+  ],
+  "DTU organic #92": [
+   "DTU_organics"
+  ],
+  "DTU organic #93": [
+   "DTU_organics"
+  ],
+  "DTU organic #94": [
+   "DTU_organics"
+  ],
+  "DTU organic #95": [
+   "DTU_organics"
+  ],
+  "DTU organic #96": [
+   "DTU_organics"
+  ],
+  "DTU organic #97": [
+   "DTU_organics"
+  ],
+  "DTU organic #98": [
+   "DTU_organics"
+  ],
+  "DTU organic #99": [
+   "DTU_organics"
+  ],
+  "Dachiardite-Ca": [
+   "RRUFF"
+  ],
+  "Dachiardite-Na": [
+   "RRUFF"
+  ],
+  "Dacostaite": [
+   "RRUFF"
+  ],
+  "Dadsonite": [
+   "RRUFF"
+  ],
+  "Dalyite": [
+   "RRUFF"
+  ],
+  "Danalite": [
+   "RRUFF"
+  ],
+  "Danburite": [
+   "RRUFF"
+  ],
+  "Danielsite": [
+   "RRUFF"
+  ],
+  "Datolite": [
+   "RRUFF"
+  ],
+  "Davidite-(Ce)": [
+   "RRUFF"
+  ],
+  "Davidite-(La)": [
+   "RRUFF"
+  ],
+  "Davidlloydite": [
+   "RRUFF"
+  ],
+  "Davisite": [
+   "RRUFF"
+  ],
+  "Davyne": [
+   "RRUFF"
+  ],
+  "Dawsonite": [
+   "RRUFF"
+  ],
+  "Decrespignyite-(Y)": [
+   "RRUFF"
+  ],
+  "Deerite": [
+   "RRUFF"
+  ],
+  "Defernite": [
+   "RRUFF"
+  ],
+  "Delafossite": [
+   "RRUFF"
+  ],
+  "Delhayelite": [
+   "RRUFF"
+  ],
+  "Demesmaekerite": [
+   "RRUFF"
+  ],
+  "Dendoraite-(NH4)": [
+   "RRUFF"
+  ],
+  "Denisovite": [
+   "RRUFF"
+  ],
+  "Denningite": [
+   "RRUFF"
+  ],
+  "Derbylite": [
+   "RRUFF"
+  ],
+  "Derriksite": [
+   "RRUFF"
+  ],
+  "Desautelsite": [
+   "RRUFF"
+  ],
+  "Descloizite": [
+   "RRUFF"
+  ],
+  "Despujolsite": [
+   "RRUFF"
+  ],
+  "Destinezite": [
+   "RRUFF"
+  ],
+  "Devilline": [
+   "RRUFF"
+  ],
+  "Devitoite": [
+   "RRUFF"
+  ],
+  "Dewindtite": [
+   "RRUFF"
+  ],
+  "Dextran": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Diaboleite": [
+   "RRUFF"
+  ],
+  "Diadochite": [
+   "RRUFF"
+  ],
+  "Diamond": [
+   "RRUFF"
+  ],
+  "Diaoyudaoite": [
+   "RRUFF"
+  ],
+  "Diaphorite": [
+   "RRUFF"
+  ],
+  "Diaspore": [
+   "RRUFF"
+  ],
+  "Dibutyl sebacate": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Dichloromethane": [
+   "API_figshare"
+  ],
+  "Dickinsonite-(KMnNa)": [
+   "RRUFF"
+  ],
+  "Dickite": [
+   "RRUFF"
+  ],
+  "Dickthomssenite": [
+   "RRUFF"
+  ],
+  "Diegogattaite": [
+   "RRUFF"
+  ],
+  "Diethyl Malonate": [
+   "API_figshare"
+  ],
+  "Diethylamine": [
+   "API_figshare"
+  ],
+  "Diethylene Glycol": [
+   "API_figshare"
+  ],
+  "Diethylstilbestrol": [
+   "RamanBioLib"
+  ],
+  "Dietrichite": [
+   "RRUFF"
+  ],
+  "Dietzeite": [
+   "RRUFF"
+  ],
+  "Digenite": [
+   "RRUFF"
+  ],
+  "Dingdaohengite-(Ce)": [
+   "RRUFF"
+  ],
+  "Dinilawiite": [
+   "RRUFF"
+  ],
+  "Diopside": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Dioptase": [
+   "RRUFF"
+  ],
+  "Disodium peroxodisulfate": [
+   "ROD"
+  ],
+  "Dixenite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Djerfisherite": [
+   "RRUFF"
+  ],
+  "Djurleite": [
+   "RRUFF"
+  ],
+  "Dmisteinbergite": [
+   "RRUFF"
+  ],
+  "Dmitryvarlamovite": [
+   "RRUFF"
+  ],
+  "Dolerophanite": [
+   "RRUFF"
+  ],
+  "Dolomite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Domeykite": [
+   "RRUFF"
+  ],
+  "Dondoellite": [
+   "RRUFF"
+  ],
+  "Donnayite-(Y)": [
+   "RRUFF"
+  ],
+  "Donpeacorite": [
+   "RRUFF"
+  ],
+  "Downsite": [
+   "RRUFF"
+  ],
+  "Dozyite": [
+   "RRUFF"
+  ],
+  "Dravite": [
+   "RRUFF"
+  ],
+  "Dresserite": [
+   "RRUFF"
+  ],
+  "Dreyerite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Dufrenoysite": [
+   "RRUFF"
+  ],
+  "Duftite": [
+   "RRUFF"
+  ],
+  "Dugganite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Dukeite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Dumortierite": [
+   "RRUFF"
+  ],
+  "Dundasite": [
+   "RRUFF"
+  ],
+  "Durangite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Dussertite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Dwornikite": [
+   "RRUFF"
+  ],
+  "Dypingite": [
+   "RRUFF"
+  ],
+  "Dyscrasite": [
+   "RRUFF"
+  ],
+  "EUDRAGIT 100-55": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "EUDRAGIT E PO": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "EUDRAGIT L 100": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "EUDRAGIT S 100": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Eakerite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Earlshannonite": [
+   "RRUFF"
+  ],
+  "Eastonite": [
+   "RRUFF"
+  ],
+  "Ebnerite": [
+   "RRUFF"
+  ],
+  "Ecdemite": [
+   "RRUFF"
+  ],
+  "Eckermannite": [
+   "RRUFF"
+  ],
+  "Eclarite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Eddavidite": [
+   "RRUFF"
+  ],
+  "Edenite": [
+   "RRUFF"
+  ],
+  "Edgarbaileyite": [
+   "RRUFF"
+  ],
+  "Edgarite": [
+   "RRUFF"
+  ],
+  "Edingtonite": [
+   "RRUFF"
+  ],
+  "Edoylerite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Edwindavisite": [
+   "RRUFF"
+  ],
+  "Effenbergerite": [
+   "RRUFF"
+  ],
+  "Eglestonite": [
+   "RRUFF"
+  ],
+  "Ehrleite": [
+   "RRUFF"
+  ],
+  "Eirikite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Eitelite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Ekanite": [
+   "RRUFF"
+  ],
+  "Ekatite": [
+   "RRUFF"
+  ],
+  "Elaidic acid": [
+   "RamanBioLib"
+  ],
+  "Elaliite": [
+   "RRUFF"
+  ],
+  "Elastase": [
+   "RamanBioLib"
+  ],
+  "Elastin": [
+   "RamanBioLib"
+  ],
+  "Elbaite": [
+   "RRUFF"
+  ],
+  "Elkinstantonite": [
+   "RRUFF"
+  ],
+  "Ellenbergerite": [
+   "RRUFF"
+  ],
+  "Elliottite": [
+   "RRUFF"
+  ],
+  "Elpasolite": [
+   "RRUFF"
+  ],
+  "Elpidite": [
+   "RRUFF"
+  ],
+  "Elyite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Emeleusite": [
+   "RRUFF"
+  ],
+  "Emmonsite": [
+   "RRUFF"
+  ],
+  "Emplectite": [
+   "RRUFF"
+  ],
+  "Empressite": [
+   "RRUFF"
+  ],
+  "Enargite": [
+   "RRUFF"
+  ],
+  "Englishite": [
+   "RRUFF"
+  ],
+  "Enstatite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Eosphorite": [
+   "RRUFF"
+  ],
+  "Ephesite": [
+   "RRUFF"
+  ],
+  "Epididymite": [
+   "RRUFF"
+  ],
+  "Epidote": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Epiebnerite": [
+   "RRUFF"
+  ],
+  "Epistilbite": [
+   "RRUFF"
+  ],
+  "Epistolite": [
+   "RRUFF"
+  ],
+  "Epsomite": [
+   "RRUFF"
+  ],
+  "Epsomite (deuterated)": [
+   "ROD"
+  ],
+  "Erbium oxide": [
+   "ROD"
+  ],
+  "Erbium(III) oxide": [
+   "ROD"
+  ],
+  "Erdite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Ericaite": [
+   "RRUFF"
+  ],
+  "Ericssonite": [
+   "RRUFF"
+  ],
+  "Eriochalcite": [
+   "RRUFF"
+  ],
+  "Erionite-Ca": [
+   "RRUFF"
+  ],
+  "Erionite-K": [
+   "RRUFF"
+  ],
+  "Erionite-Na": [
+   "RRUFF"
+  ],
+  "Erlichmanite": [
+   "RRUFF"
+  ],
+  "Ermeloite": [
+   "RRUFF"
+  ],
+  "Ernstite": [
+   "RRUFF"
+  ],
+  "Erythrite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Erythrosiderite": [
+   "RRUFF"
+  ],
+  "Eskebornite": [
+   "RRUFF"
+  ],
+  "Eskolaite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Espadaite": [
+   "RRUFF"
+  ],
+  "Esperite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Esseneite": [
+   "RRUFF"
+  ],
+  "Estradiol": [
+   "RamanBioLib"
+  ],
+  "Estriol": [
+   "RamanBioLib"
+  ],
+  "Estrone": [
+   "RamanBioLib"
+  ],
+  "Ethanol": [
+   "API_figshare"
+  ],
+  "Ethinylestradiol": [
+   "RamanBioLib"
+  ],
+  "Ethyl Acetate": [
+   "API_figshare"
+  ],
+  "Ethylene Glycol": [
+   "API_figshare"
+  ],
+  "Ettringite": [
+   "RRUFF"
+  ],
+  "Eucairite": [
+   "RRUFF"
+  ],
+  "Euchlorine": [
+   "RRUFF"
+  ],
+  "Euchroite": [
+   "RRUFF"
+  ],
+  "Euclase": [
+   "RRUFF"
+  ],
+  "Eucryptite": [
+   "RRUFF"
+  ],
+  "Eudialyte": [
+   "RRUFF"
+  ],
+  "Eudidymite": [
+   "RRUFF"
+  ],
+  "Eulytine": [
+   "RRUFF"
+  ],
+  "Eurekadumpite": [
+   "RRUFF"
+  ],
+  "Europium oxide": [
+   "ROD"
+  ],
+  "Euxenite-(Y)": [
+   "RRUFF"
+  ],
+  "Evanichite": [
+   "RRUFF"
+  ],
+  "Evansite": [
+   "RRUFF"
+  ],
+  "Eveite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Ezcurrite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Ezochiite": [
+   "RRUFF"
+  ],
+  "Faheyite": [
+   "RRUFF"
+  ],
+  "Fairbankite": [
+   "RRUFF"
+  ],
+  "Fairfieldite": [
+   "RRUFF"
+  ],
+  "Faizievite": [
+   "RRUFF"
+  ],
+  "Famatinite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Farringtonite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Faujasite-Ca": [
+   "RRUFF"
+  ],
+  "Faujasite-Mg": [
+   "RRUFF"
+  ],
+  "Faustite": [
+   "RRUFF"
+  ],
+  "Fayalite": [
+   "RRUFF"
+  ],
+  "Fe S2": [
+   "ROD"
+  ],
+  "Fe2SiO4spinel": [
+   "RRUFF"
+  ],
+  "Fe3 O4": [
+   "ROD"
+  ],
+  "Fedotovite": [
+   "RRUFF"
+  ],
+  "Feklichevite": [
+   "RRUFF"
+  ],
+  "Felsobanyaite": [
+   "RRUFF"
+  ],
+  "Fenaksite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Fencooperite": [
+   "RRUFF"
+  ],
+  "Ferberite": [
+   "RRUFF"
+  ],
+  "Fergusonite-(Ce)": [
+   "RRUFF"
+  ],
+  "Fernandinite": [
+   "RRUFF"
+  ],
+  "Ferri-pedrizite": [
+   "RRUFF"
+  ],
+  "Ferri-winchite": [
+   "RRUFF"
+  ],
+  "Ferriallanite-(Ce)": [
+   "RRUFF"
+  ],
+  "Ferriallanite-(La)": [
+   "RRUFF"
+  ],
+  "Ferricopiapite": [
+   "RRUFF"
+  ],
+  "Ferrierite-K": [
+   "RRUFF"
+  ],
+  "Ferrierite-Mg": [
+   "RRUFF"
+  ],
+  "Ferrilotharmeyerite": [
+   "RRUFF"
+  ],
+  "Ferrimolybdite": [
+   "RRUFF"
+  ],
+  "Ferrinatrite": [
+   "RRUFF"
+  ],
+  "Ferriphoxite": [
+   "RRUFF"
+  ],
+  "Ferrisurite": [
+   "RRUFF"
+  ],
+  "Ferritin": [
+   "RamanBioLib"
+  ],
+  "Ferro-actinolite": [
+   "RRUFF"
+  ],
+  "Ferro-edenite": [
+   "RRUFF"
+  ],
+  "Ferro-ferri-fluoro-leakeite": [
+   "RRUFF"
+  ],
+  "Ferro-gedrite": [
+   "RRUFF"
+  ],
+  "Ferro-holmquistite": [
+   "RRUFF"
+  ],
+  "Ferro-katophorite": [
+   "RRUFF"
+  ],
+  "Ferro-pargasite": [
+   "RRUFF"
+  ],
+  "Ferroalluaudite": [
+   "RRUFF"
+  ],
+  "Ferrobobfergusonite": [
+   "RRUFF"
+  ],
+  "Ferrobustamite": [
+   "RRUFF"
+  ],
+  "Ferroceladonite": [
+   "RRUFF"
+  ],
+  "Ferroericssonite": [
+   "RRUFF"
+  ],
+  "Ferrofettelite": [
+   "RRUFF"
+  ],
+  "Ferrohogbomite-2N2S": [
+   "RRUFF"
+  ],
+  "Ferrokentbrooksite": [
+   "RRUFF"
+  ],
+  "Ferrokesterite": [
+   "RRUFF"
+  ],
+  "Ferronigerite-2N1S": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Ferronordite-(Ce)": [
+   "RRUFF"
+  ],
+  "Ferroselite": [
+   "RRUFF"
+  ],
+  "Ferrosilite": [
+   "RRUFF"
+  ],
+  "Ferrostrunzite": [
+   "RRUFF"
+  ],
+  "Ferrowodginite": [
+   "RRUFF"
+  ],
+  "Ferrowyllieite": [
+   "RRUFF"
+  ],
+  "Fersmanite": [
+   "RRUFF"
+  ],
+  "Fersmite": [
+   "RRUFF"
+  ],
+  "Feruvite": [
+   "RRUFF"
+  ],
+  "Fetiasite": [
+   "RRUFF"
+  ],
+  "Fettelite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Fianelite": [
+   "RRUFF"
+  ],
+  "Fibroferrite": [
+   "RRUFF"
+  ],
+  "Fiedlerite": [
+   "RRUFF"
+  ],
+  "Filatovite": [
+   "RRUFF"
+  ],
+  "Fillowite": [
+   "RRUFF"
+  ],
+  "Fingerite": [
+   "RRUFF"
+  ],
+  "Finnemanite": [
+   "RRUFF"
+  ],
+  "Fizelyite": [
+   "RRUFF"
+  ],
+  "Flaggite": [
+   "RRUFF"
+  ],
+  "Flamite": [
+   "RRUFF"
+  ],
+  "Fleischerite": [
+   "RRUFF"
+  ],
+  "Florkeite": [
+   "RRUFF"
+  ],
+  "Fluellite": [
+   "RRUFF"
+  ],
+  "Fluoborite": [
+   "RRUFF"
+  ],
+  "Fluocerite-(Ce)": [
+   "RRUFF"
+  ],
+  "Fluor-buergerite": [
+   "RRUFF"
+  ],
+  "Fluor-dravite": [
+   "RRUFF"
+  ],
+  "Fluor-elbaite": [
+   "RRUFF"
+  ],
+  "Fluor-liddicoatite": [
+   "RRUFF"
+  ],
+  "Fluor-rewitzerite": [
+   "RRUFF"
+  ],
+  "Fluor-uvite": [
+   "RRUFF"
+  ],
+  "Fluorapatite": [
+   "RRUFF"
+  ],
+  "Fluorapophyllite-(K)": [
+   "RRUFF"
+  ],
+  "Fluorbritholite-(Ce)": [
+   "RRUFF"
+  ],
+  "Fluorcalciobritholite": [
+   "RRUFF"
+  ],
+  "Fluorcalciomicrolite": [
+   "RRUFF"
+  ],
+  "Fluorcalciopyrochlore": [
+   "RRUFF"
+  ],
+  "Fluorcalcioromeite": [
+   "RRUFF"
+  ],
+  "Fluorcarmoite-(BaNa)": [
+   "RRUFF"
+  ],
+  "Fluorellestadite": [
+   "RRUFF"
+  ],
+  "Fluorite": [
+   "RRUFF"
+  ],
+  "Fluorlamprophyllite": [
+   "RRUFF"
+  ],
+  "Fluorluanshiweiite": [
+   "RRUFF"
+  ],
+  "Fluormacraeite": [
+   "RRUFF"
+  ],
+  "Fluornatromicrolite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Fluoro-edenite": [
+   "RRUFF"
+  ],
+  "Fluoro-richterite": [
+   "RRUFF"
+  ],
+  "Fluorophlogopite": [
+   "RRUFF"
+  ],
+  "Fluorsigaiite": [
+   "RRUFF"
+  ],
+  "Fluoxetine hydrochloride": [
+   "Adulterants_MISA"
+  ],
+  "Foitite": [
+   "RRUFF"
+  ],
+  "Foordite": [
+   "RRUFF"
+  ],
+  "Footemineite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Formic acid": [
+   "API_figshare"
+  ],
+  "Fornacite": [
+   "RRUFF"
+  ],
+  "Forsterite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Foshagite": [
+   "RRUFF"
+  ],
+  "Fourmarierite": [
+   "RRUFF"
+  ],
+  "Francevillite": [
+   "RRUFF"
+  ],
+  "Franciscanite": [
+   "RRUFF"
+  ],
+  "Franckeite": [
+   "RRUFF"
+  ],
+  "Franconite": [
+   "RRUFF"
+  ],
+  "Frankamenite": [
+   "RRUFF"
+  ],
+  "Franklinite": [
+   "RRUFF"
+  ],
+  "Franksousaite": [
+   "RRUFF"
+  ],
+  "Fredrikssonite": [
+   "RRUFF"
+  ],
+  "Freieslebenite": [
+   "RRUFF"
+  ],
+  "Fresnoite": [
+   "RRUFF"
+  ],
+  "Friedelite": [
+   "RRUFF"
+  ],
+  "Frolovite": [
+   "RRUFF"
+  ],
+  "Frondelite": [
+   "RRUFF"
+  ],
+  "Froodite": [
+   "RRUFF"
+  ],
+  "Fuchunite": [
+   "RRUFF"
+  ],
+  "Fulbrightite": [
+   "RRUFF"
+  ],
+  "Fumarate": [
+   "RamanBioLib"
+  ],
+  "Furutobeite": [
+   "RRUFF"
+  ],
+  "Gadolina": [
+   "ROD"
+  ],
+  "Gadolinite-(Y)": [
+   "RRUFF"
+  ],
+  "Gadoliniumgalliumgarnet": [
+   "RRUFF"
+  ],
+  "Gagarinite-(Y)": [
+   "RRUFF"
+  ],
+  "Gageite": [
+   "RRUFF"
+  ],
+  "Gahnite": [
+   "RRUFF"
+  ],
+  "Gaidonnayite": [
+   "RRUFF"
+  ],
+  "Gaitite": [
+   "RRUFF"
+  ],
+  "Gajardoite": [
+   "RRUFF"
+  ],
+  "Galaxite": [
+   "RRUFF"
+  ],
+  "Galeite": [
+   "RRUFF"
+  ],
+  "Galena": [
+   "RRUFF"
+  ],
+  "Galenobismutite": [
+   "RRUFF"
+  ],
+  "Galkhaite": [
+   "RRUFF"
+  ],
+  "Galuskinite": [
+   "RRUFF"
+  ],
+  "Gamagarite": [
+   "RRUFF"
+  ],
+  "Ganomalite": [
+   "RRUFF"
+  ],
+  "Garnet": [
+   "RRUFF"
+  ],
+  "Garronite-Ca": [
+   "RRUFF"
+  ],
+  "Gartrellite": [
+   "RRUFF"
+  ],
+  "Garyansellite": [
+   "RRUFF"
+  ],
+  "Gaspeite": [
+   "RRUFF"
+  ],
+  "Gatumbaite": [
+   "RRUFF"
+  ],
+  "Gaudefroyite": [
+   "RRUFF"
+  ],
+  "Gaylussite": [
+   "RRUFF"
+  ],
+  "Gearksutite": [
+   "RRUFF"
+  ],
+  "Gedrite": [
+   "RRUFF"
+  ],
+  "Gehlenite": [
+   "RRUFF"
+  ],
+  "Geikielite": [
+   "RRUFF"
+  ],
+  "Gelatin typeA porcine skin": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Gelatin typeB bovine skin": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Gelosaite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Geminite": [
+   "RRUFF"
+  ],
+  "Genthelvite": [
+   "RRUFF"
+  ],
+  "Georgbarsanovite": [
+   "RRUFF"
+  ],
+  "Georgbokiite": [
+   "RRUFF"
+  ],
+  "Georgechaoite": [
+   "RRUFF"
+  ],
+  "Georgerobinsonite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Gerdtremmelite": [
+   "RRUFF"
+  ],
+  "Gerhardtite": [
+   "RRUFF"
+  ],
+  "Germanite": [
+   "RRUFF"
+  ],
+  "Gersdorffite": [
+   "RRUFF"
+  ],
+  "Gerstleyite": [
+   "RRUFF"
+  ],
+  "Gerstmannite": [
+   "RRUFF"
+  ],
+  "Getchellite": [
+   "RRUFF"
+  ],
+  "Gianellaite": [
+   "RRUFF"
+  ],
+  "Gibbsite": [
+   "RRUFF"
+  ],
+  "Gillardite": [
+   "RRUFF"
+  ],
+  "Gillespite": [
+   "RRUFF"
+  ],
+  "Gillulyite": [
+   "RRUFF"
+  ],
+  "Gilmarite": [
+   "RRUFF"
+  ],
+  "Giniite": [
+   "RRUFF"
+  ],
+  "Ginorite": [
+   "RRUFF"
+  ],
+  "Gismondine-Ca": [
+   "RRUFF"
+  ],
+  "Gladiusite": [
+   "RRUFF"
+  ],
+  "Glass-(Ce)": [
+   "RRUFF"
+  ],
+  "Glass-(Dy)": [
+   "RRUFF"
+  ],
+  "Glass-(Er)": [
+   "RRUFF"
+  ],
+  "Glass-(Eu)": [
+   "RRUFF"
+  ],
+  "Glass-(Gd)": [
+   "RRUFF"
+  ],
+  "Glass-(Ho)": [
+   "RRUFF"
+  ],
+  "Glass-(La)": [
+   "RRUFF"
+  ],
+  "Glass-(Lu)": [
+   "RRUFF"
+  ],
+  "Glass-(Nd)": [
+   "RRUFF"
+  ],
+  "Glass-(Pr)": [
+   "RRUFF"
+  ],
+  "Glass-(Sm)": [
+   "RRUFF"
+  ],
+  "Glass-(Tb)": [
+   "RRUFF"
+  ],
+  "Glass-(Tm)": [
+   "RRUFF"
+  ],
+  "Glass-(Y)": [
+   "RRUFF"
+  ],
+  "Glass-(Yb)": [
+   "RRUFF"
+  ],
+  "Glauberite": [
+   "RRUFF"
+  ],
+  "Glaucocerinite": [
+   "RRUFF"
+  ],
+  "Glaucodot": [
+   "RRUFF"
+  ],
+  "Glauconite": [
+   "RRUFF"
+  ],
+  "Glaucophane": [
+   "RRUFF"
+  ],
+  "Glecklerite": [
+   "RRUFF"
+  ],
+  "Glucine": [
+   "RRUFF"
+  ],
+  "Glucosamine": [
+   "RamanBioLib"
+  ],
+  "Glucose anhydrous": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Glucose monohydrate": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Glucose oxidase": [
+   "RamanBioLib"
+  ],
+  "Glushinskite": [
+   "RRUFF"
+  ],
+  "Glutathione": [
+   "RamanBioLib"
+  ],
+  "Glutathione transferase": [
+   "RamanBioLib"
+  ],
+  "Glycerol": [
+   "RamanBioLib"
+  ],
+  "Glycine": [
+   "RamanBioLib"
+  ],
+  "Glycine alpha form": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Glycogen": [
+   "RamanBioLib"
+  ],
+  "Gmelinite-Ca": [
+   "RRUFF"
+  ],
+  "Gmelinite-Na": [
+   "RRUFF"
+  ],
+  "Godovikovite": [
+   "RRUFF"
+  ],
+  "Goedkenite": [
+   "RRUFF"
+  ],
+  "Goethite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Gold": [
+   "RRUFF"
+  ],
+  "Goldfieldite": [
+   "RRUFF"
+  ],
+  "Goldichite": [
+   "RRUFF"
+  ],
+  "Goldmanite": [
+   "RRUFF"
+  ],
+  "Goldschmidtite": [
+   "RRUFF"
+  ],
+  "Golyshevite": [
+   "RRUFF"
+  ],
+  "Gonnardite": [
+   "RRUFF"
+  ],
+  "Gorceixite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Gordaite": [
+   "RRUFF"
+  ],
+  "Gordonite": [
+   "RRUFF"
+  ],
+  "Gorgeyite": [
+   "RRUFF"
+  ],
+  "Gormanite": [
+   "RRUFF"
+  ],
+  "Gotzenite": [
+   "RRUFF"
+  ],
+  "Goudeyite": [
+   "RRUFF"
+  ],
+  "Gowerite": [
+   "RRUFF"
+  ],
+  "Goyazite": [
+   "RRUFF"
+  ],
+  "Graemite": [
+   "RRUFF"
+  ],
+  "Graeserite": [
+   "RRUFF"
+  ],
+  "Graftonite": [
+   "RRUFF"
+  ],
+  "Grandaite": [
+   "RRUFF"
+  ],
+  "Grandidierite": [
+   "RRUFF"
+  ],
+  "Grandreefite": [
+   "RRUFF"
+  ],
+  "Grandviewite": [
+   "RRUFF"
+  ],
+  "Graphite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Gratonite": [
+   "RRUFF"
+  ],
+  "Gravegliaite": [
+   "RRUFF"
+  ],
+  "Greenlizardite": [
+   "RRUFF"
+  ],
+  "Greenockite": [
+   "RRUFF"
+  ],
+  "Greifensteinite": [
+   "RRUFF"
+  ],
+  "Greigite": [
+   "RRUFF"
+  ],
+  "Griceite": [
+   "RRUFF"
+  ],
+  "Grimselite": [
+   "RRUFF"
+  ],
+  "Griphite": [
+   "RRUFF"
+  ],
+  "Grossular": [
+   "RRUFF"
+  ],
+  "Groutite": [
+   "RRUFF"
+  ],
+  "Grunerite": [
+   "RRUFF"
+  ],
+  "Guanacoite": [
+   "RRUFF"
+  ],
+  "Guanajuatite": [
+   "RRUFF"
+  ],
+  "Guangyuanite": [
+   "RRUFF"
+  ],
+  "Guanine": [
+   "RamanBioLib"
+  ],
+  "Gudmundite": [
+   "RRUFF"
+  ],
+  "Guilleminite": [
+   "RRUFF"
+  ],
+  "Gunningite": [
+   "RRUFF"
+  ],
+  "Gunterite": [
+   "RRUFF"
+  ],
+  "Gustavite": [
+   "RRUFF"
+  ],
+  "Guyanaite": [
+   "RRUFF"
+  ],
+  "Gypsum": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Gyrolite": [
+   "RRUFF"
+  ],
+  "Gysinite-(Ce)": [
+   "RRUFF"
+  ],
+  "Gysinite-(La)": [
+   "RRUFF"
+  ],
+  "Gysinite-(Nd)": [
+   "RRUFF"
+  ],
+  "Hafnon": [
+   "RRUFF"
+  ],
+  "Hagendorfite": [
+   "RRUFF"
+  ],
+  "Hagstromite": [
+   "RRUFF"
+  ],
+  "Hainite-(Y)": [
+   "RRUFF"
+  ],
+  "Haiweeite": [
+   "RRUFF"
+  ],
+  "Haleniusite-(La)": [
+   "RRUFF"
+  ],
+  "Halite": [
+   "RRUFF"
+  ],
+  "Halotrichite": [
+   "RRUFF"
+  ],
+  "Hambergite": [
+   "RRUFF"
+  ],
+  "Hammarite": [
+   "RRUFF"
+  ],
+  "Hancockite": [
+   "RRUFF"
+  ],
+  "Hanksite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Hannebachite": [
+   "RRUFF"
+  ],
+  "Hardystonite": [
+   "RRUFF"
+  ],
+  "Harmotome": [
+   "RRUFF"
+  ],
+  "Hashemite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Hastingsite": [
+   "RRUFF"
+  ],
+  "Hatchite": [
+   "RRUFF"
+  ],
+  "Hauchecornite": [
+   "RRUFF"
+  ],
+  "Hauerite": [
+   "RRUFF"
+  ],
+  "Hausmannite": [
+   "RRUFF"
+  ],
+  "Hauyne": [
+   "RRUFF"
+  ],
+  "Hawleyite": [
+   "RRUFF"
+  ],
+  "Haxonite": [
+   "RRUFF"
+  ],
+  "Haydeeite": [
+   "RRUFF"
+  ],
+  "Haynesite": [
+   "RRUFF"
+  ],
+  "Hazenite": [
+   "RRUFF"
+  ],
+  "Heazlewoodite": [
+   "RRUFF"
+  ],
+  "Hectorfloresite": [
+   "RRUFF"
+  ],
+  "Hectorite": [
+   "RRUFF"
+  ],
+  "Hedenbergite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Hedleyite": [
+   "RRUFF"
+  ],
+  "Heflikite": [
+   "RRUFF"
+  ],
+  "Heidornite": [
+   "RRUFF"
+  ],
+  "Heinrichite": [
+   "RRUFF"
+  ],
+  "Heisenbergite": [
+   "RRUFF"
+  ],
+  "Heklaite": [
+   "RRUFF"
+  ],
+  "Hellandite-(Ce)": [
+   "RRUFF"
+  ],
+  "Hellyerite": [
+   "RRUFF"
+  ],
+  "Helvine": [
+   "RRUFF"
+  ],
+  "Hematite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Hematophanite": [
+   "RRUFF"
+  ],
+  "Hemihedrite": [
+   "RRUFF"
+  ],
+  "Hemimorphite": [
+   "RRUFF"
+  ],
+  "Hemoglobin": [
+   "RamanBioLib"
+  ],
+  "Hemusite": [
+   "RRUFF"
+  ],
+  "Hendersonite": [
+   "RRUFF"
+  ],
+  "Henmilite": [
+   "RRUFF"
+  ],
+  "Hennomartinite": [
+   "RRUFF"
+  ],
+  "Henritermierite": [
+   "RRUFF"
+  ],
+  "Henrysunite": [
+   "RRUFF"
+  ],
+  "Hentschelite": [
+   "RRUFF"
+  ],
+  "Herbertsmithite": [
+   "RRUFF"
+  ],
+  "Hercynite": [
+   "RRUFF"
+  ],
+  "Herderite": [
+   "RRUFF"
+  ],
+  "Hessite": [
+   "RRUFF"
+  ],
+  "Hetaerolite": [
+   "RRUFF"
+  ],
+  "Heterogenite": [
+   "RRUFF"
+  ],
+  "Heterosite": [
+   "RRUFF"
+  ],
+  "Heulandite-Ca": [
+   "RRUFF"
+  ],
+  "Heulandite-K": [
+   "RRUFF"
+  ],
+  "Heulandite-Na": [
+   "RRUFF"
+  ],
+  "Heulandite-Sr": [
+   "RRUFF"
+  ],
+  "Hewettite": [
+   "RRUFF"
+  ],
+  "Hexahydrite": [
+   "RRUFF"
+  ],
+  "Hexathioplumbite": [
+   "RRUFF"
+  ],
+  "Heyrovskyite": [
+   "RRUFF"
+  ],
+  "Hibonite": [
+   "RRUFF"
+  ],
+  "Hilairite": [
+   "RRUFF"
+  ],
+  "Hilgardite": [
+   "RRUFF"
+  ],
+  "Hillebrandite": [
+   "RRUFF"
+  ],
+  "Hillite": [
+   "RRUFF"
+  ],
+  "Hingganite-(Ce)": [
+   "RRUFF"
+  ],
+  "Hingganite-(Y)": [
+   "RRUFF"
+  ],
+  "Hiortdahlite": [
+   "RRUFF"
+  ],
+  "Hisingerite": [
+   "RRUFF"
+  ],
+  "Hocartite": [
+   "RRUFF"
+  ],
+  "Hochelagaite": [
+   "RRUFF"
+  ],
+  "Hochleitnerite": [
+   "RRUFF"
+  ],
+  "Hodgkinsonite": [
+   "RRUFF"
+  ],
+  "Hoelite": [
+   "RRUFF"
+  ],
+  "Hoganite": [
+   "RRUFF"
+  ],
+  "Holdawayite": [
+   "RRUFF"
+  ],
+  "Holdenite": [
+   "RRUFF"
+  ],
+  "Holfertite": [
+   "RRUFF"
+  ],
+  "Hollandite": [
+   "RRUFF"
+  ],
+  "Holmium Oxide": [
+   "ROD"
+  ],
+  "Holmium oxide": [
+   "ROD"
+  ],
+  "Holmium(III) oxide": [
+   "ROD"
+  ],
+  "Holmquistite": [
+   "RRUFF"
+  ],
+  "Holtedahlite": [
+   "RRUFF"
+  ],
+  "Holtite": [
+   "RRUFF"
+  ],
+  "Holtstamite": [
+   "RRUFF"
+  ],
+  "Homo sildenafil": [
+   "Adulterants_MISA"
+  ],
+  "Hopeite": [
+   "RRUFF"
+  ],
+  "Hoperanchite": [
+   "RRUFF"
+  ],
+  "Hornesite": [
+   "RRUFF"
+  ],
+  "Horseradish peroxidase": [
+   "RamanBioLib"
+  ],
+  "Howardevansite": [
+   "RRUFF"
+  ],
+  "Howieite": [
+   "RRUFF"
+  ],
+  "Howlite": [
+   "RRUFF"
+  ],
+  "Hsianghualite": [
+   "RRUFF"
+  ],
+  "Hubeite": [
+   "RRUFF"
+  ],
+  "Hubnerite": [
+   "RRUFF"
+  ],
+  "Hughesite": [
+   "RRUFF"
+  ],
+  "Hulsite": [
+   "RRUFF"
+  ],
+  "Humberstonite": [
+   "RRUFF"
+  ],
+  "Humboldtine": [
+   "RRUFF"
+  ],
+  "Humite": [
+   "RRUFF"
+  ],
+  "Hummerite": [
+   "RRUFF"
+  ],
+  "Huntite": [
+   "RRUFF"
+  ],
+  "Hureaulite": [
+   "RRUFF"
+  ],
+  "Hurlbutite": [
+   "RRUFF"
+  ],
+  "Hutchinsonite": [
+   "RRUFF"
+  ],
+  "Huttonite": [
+   "RRUFF"
+  ],
+  "Hydroboracite": [
+   "RRUFF"
+  ],
+  "Hydrocerussite": [
+   "RRUFF"
+  ],
+  "Hydrokenoelsmoreite": [
+   "RRUFF"
+  ],
+  "Hydrokenoralstonite": [
+   "RRUFF"
+  ],
+  "Hydromagnesite": [
+   "RRUFF"
+  ],
+  "Hydroniumjarosite": [
+   "RRUFF"
+  ],
+  "Hydropascoite": [
+   "RRUFF"
+  ],
+  "Hydropyrochlore": [
+   "RRUFF"
+  ],
+  "Hydroredmondite": [
+   "RRUFF"
+  ],
+  "Hydroromarchite": [
+   "RRUFF"
+  ],
+  "Hydrotalcite": [
+   "RRUFF"
+  ],
+  "Hydrotungstite": [
+   "RRUFF"
+  ],
+  "Hydroxyapophyllite-(K)": [
+   "RRUFF"
+  ],
+  "Hydroxycalciomicrolite": [
+   "RRUFF"
+  ],
+  "Hydroxykenomicrolite": [
+   "RRUFF"
+  ],
+  "Hydroxylapatite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Hydroxylbastnasite-(Ce)": [
+   "RRUFF"
+  ],
+  "Hydroxylbenyacarite": [
+   "RRUFF"
+  ],
+  "Hydroxylclinohumite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Hydroxylellestadite": [
+   "RRUFF"
+  ],
+  "Hydroxylhedyphane": [
+   "RRUFF"
+  ],
+  "Hydroxylherderite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Hydroxylpyromorphite": [
+   "RRUFF"
+  ],
+  "Hydroxymcglassonite-(K)": [
+   "RRUFF"
+  ],
+  "Hydroxypropyl methylcellulose": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Hydrozincite": [
+   "RRUFF"
+  ],
+  "Idrialite": [
+   "RRUFF"
+  ],
+  "Iimoriite-(Y)": [
+   "RRUFF"
+  ],
+  "Ilesite": [
+   "RRUFF"
+  ],
+  "Ilmenite": [
+   "RRUFF"
+  ],
+  "Ilsemannite": [
+   "RRUFF"
+  ],
+  "Ilvaite": [
+   "RRUFF"
+  ],
+  "Imandrite": [
+   "RRUFF"
+  ],
+  "Imayoshiite": [
+   "RRUFF"
+  ],
+  "Imiterite": [
+   "RRUFF"
+  ],
+  "Inderborite": [
+   "RRUFF"
+  ],
+  "Inderite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Indialite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Indium": [
+   "RRUFF"
+  ],
+  "Indium oxide": [
+   "ROD"
+  ],
+  "Inesite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Ingersonite": [
+   "RRUFF"
+  ],
+  "Insizwaite": [
+   "RRUFF"
+  ],
+  "Insulin": [
+   "RamanBioLib"
+  ],
+  "Inyoite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Iodargyrite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Iowaite": [
+   "RRUFF"
+  ],
+  "Iquiqueite": [
+   "RRUFF"
+  ],
+  "Iranite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Iridium": [
+   "RRUFF"
+  ],
+  "Iriginite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Iron": [
+   "RRUFF"
+  ],
+  "Iron(II) sulfate": [
+   "ROD"
+  ],
+  "Ishikawaite": [
+   "RRUFF"
+  ],
+  "Isobutylamine": [
+   "API_figshare"
+  ],
+  "Isocubanite": [
+   "RRUFF"
+  ],
+  "Isoferroplatinum": [
+   "RRUFF"
+  ],
+  "Isokite": [
+   "RRUFF"
+  ],
+  "Itsiite": [
+   "RRUFF"
+  ],
+  "Ixiolite-(Mn2+)": [
+   "RRUFF"
+  ],
+  "Izoklakeite": [
+   "RRUFF"
+  ],
+  "Jacobsite": [
+   "RRUFF"
+  ],
+  "Jadeite": [
+   "RRUFF"
+  ],
+  "Jagoite": [
+   "RRUFF"
+  ],
+  "Jagowerite": [
+   "RRUFF"
+  ],
+  "Jahnsite-(CaMnFe)": [
+   "RRUFF"
+  ],
+  "Jahnsite-(CaMnMg)": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Jahnsite-(CaMnMn)": [
+   "RRUFF"
+  ],
+  "Jahnsite-(MnMnZn)": [
+   "RRUFF"
+  ],
+  "Jamborite": [
+   "RRUFF"
+  ],
+  "Jamesite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Jamesonite": [
+   "RRUFF"
+  ],
+  "Janhaugite": [
+   "RRUFF"
+  ],
+  "Jarlite": [
+   "RRUFF"
+  ],
+  "Jarosite": [
+   "RRUFF"
+  ],
+  "Jasmundite": [
+   "RRUFF"
+  ],
+  "Jasonsmithite": [
+   "RRUFF"
+  ],
+  "Jeanbandyite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Jensenite": [
+   "RRUFF"
+  ],
+  "Jeremejevite": [
+   "RRUFF"
+  ],
+  "Jerrygibbsite": [
+   "RRUFF"
+  ],
+  "Jimkrieghite": [
+   "RRUFF"
+  ],
+  "Jinshajiangite": [
+   "RRUFF"
+  ],
+  "Joaquinite-(Ce)": [
+   "RRUFF"
+  ],
+  "Joesmithite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Johachidolite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Johanngeorgenstadtite": [
+   "RRUFF"
+  ],
+  "Johannite": [
+   "RRUFF"
+  ],
+  "Johannsenite": [
+   "RRUFF"
+  ],
+  "Johnbaumite": [
+   "RRUFF"
+  ],
+  "Johninnesite": [
+   "RRUFF"
+  ],
+  "Jokokuite": [
+   "RRUFF"
+  ],
+  "Jonesite": [
+   "RRUFF"
+  ],
+  "Jordanite": [
+   "RRUFF"
+  ],
+  "Jordisite": [
+   "RRUFF"
+  ],
+  "Jorgensenite": [
+   "RRUFF"
+  ],
+  "Joseite-A": [
+   "RRUFF"
+  ],
+  "Jouravskite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Juabite": [
+   "RRUFF"
+  ],
+  "Juangodoyite": [
+   "RRUFF"
+  ],
+  "Juanitaite": [
+   "RRUFF"
+  ],
+  "Julgoldite-(Fe2+)": [
+   "RRUFF"
+  ],
+  "Julgoldite-(Fe3+)": [
+   "RRUFF"
+  ],
+  "Junitoite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Juonniite": [
+   "RRUFF"
+  ],
+  "K (Mn O4)": [
+   "ROD"
+  ],
+  "K-cymrite": [
+   "ROD"
+  ],
+  "K3Fe(CN)5NO": [
+   "RRUFF"
+  ],
+  "Kaersutite": [
+   "RRUFF"
+  ],
+  "Kainite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Kainosite-(Y)": [
+   "RRUFF"
+  ],
+  "Kaliborite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Kalicinite": [
+   "RRUFF"
+  ],
+  "Kaliophilite": [
+   "RRUFF"
+  ],
+  "Kalsilite": [
+   "RRUFF"
+  ],
+  "Kamaishilite": [
+   "RRUFF"
+  ],
+  "Kamarizaite": [
+   "RRUFF"
+  ],
+  "Kamchatkite": [
+   "RRUFF"
+  ],
+  "Kamphaugite-(Y)": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Kanemite": [
+   "RRUFF"
+  ],
+  "Kankite": [
+   "RRUFF"
+  ],
+  "Kanoite": [
+   "RRUFF"
+  ],
+  "Kapellasite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Kapustinite": [
+   "RRUFF"
+  ],
+  "Karchevskyite": [
+   "RRUFF"
+  ],
+  "Karibibite": [
+   "RRUFF"
+  ],
+  "Karlleuite": [
+   "RRUFF"
+  ],
+  "Karlseifertite": [
+   "RRUFF"
+  ],
+  "Karnasurtite-(Ce)": [
+   "RRUFF"
+  ],
+  "Kasolite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Katayamalite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Katoite": [
+   "RRUFF"
+  ],
+  "Katoptrite": [
+   "RRUFF"
+  ],
+  "Kazanskyite": [
+   "RRUFF"
+  ],
+  "Kegelite": [
+   "RRUFF"
+  ],
+  "Keilite": [
+   "RRUFF"
+  ],
+  "Keiviite-(Yb)": [
+   "RRUFF"
+  ],
+  "Kellyite": [
+   "RRUFF"
+  ],
+  "Kemmlitzite": [
+   "RRUFF"
+  ],
+  "Kempite": [
+   "RRUFF"
+  ],
+  "Kenoargentotetrahedrite-(Fe)": [
+   "RRUFF"
+  ],
+  "Kenoargentotetrahedrite-(Zn)": [
+   "RRUFF"
+  ],
+  "Kenoplumbomicrolite": [
+   "RRUFF"
+  ],
+  "Kenorozhdestvenskayaite-(Fe)": [
+   "RRUFF"
+  ],
+  "Kentbrooksite": [
+   "RRUFF"
+  ],
+  "Kentrolite": [
+   "RRUFF"
+  ],
+  "Keratin": [
+   "RamanBioLib"
+  ],
+  "Kermesite": [
+   "RRUFF"
+  ],
+  "Kernite": [
+   "RRUFF"
+  ],
+  "Kesterite": [
+   "RRUFF"
+  ],
+  "Kettnerite": [
+   "RRUFF"
+  ],
+  "Keyite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Keystoneite": [
+   "RRUFF"
+  ],
+  "Khaidarkanite": [
+   "RRUFF"
+  ],
+  "Khanneshite": [
+   "RRUFF"
+  ],
+  "Khinite": [
+   "RRUFF"
+  ],
+  "Kidwellite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Kimuraite-(Y)": [
+   "RRUFF"
+  ],
+  "Kimzeyite": [
+   "RRUFF"
+  ],
+  "Kingite": [
+   "RRUFF"
+  ],
+  "Kinoite": [
+   "RRUFF"
+  ],
+  "Kinoshitalite": [
+   "RRUFF"
+  ],
+  "Kipushite": [
+   "RRUFF"
+  ],
+  "Kirschsteinite": [
+   "RRUFF"
+  ],
+  "Klebelsbergite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Kleinite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Klockmannite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Klyuchevskite": [
+   "RRUFF"
+  ],
+  "Kobellite": [
+   "RRUFF"
+  ],
+  "Kobyashevite": [
+   "RRUFF"
+  ],
+  "Koenenite": [
+   "RRUFF"
+  ],
+  "Kokchetavite": [
+   "ROD"
+  ],
+  "Kolarite": [
+   "RRUFF"
+  ],
+  "Kolbeckite": [
+   "RRUFF"
+  ],
+  "Kollidon VA 64": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Komarovite": [
+   "RRUFF"
+  ],
+  "Kombatite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Konzettite": [
+   "RRUFF"
+  ],
+  "Koritnigite": [
+   "RRUFF"
+  ],
+  "Kornerupine": [
+   "RRUFF"
+  ],
+  "Korobitsynite": [
+   "RRUFF"
+  ],
+  "Kosmochlor": [
+   "RRUFF"
+  ],
+  "Kosnarite": [
+   "RRUFF"
+  ],
+  "Kostovite": [
+   "RRUFF"
+  ],
+  "Kotoite": [
+   "RRUFF"
+  ],
+  "Kottigite": [
+   "RRUFF"
+  ],
+  "Kovdorskite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Kozoite-(La)": [
+   "RRUFF"
+  ],
+  "Kozoite-(Nd)": [
+   "RRUFF"
+  ],
+  "Kraisslite": [
+   "RRUFF"
+  ],
+  "Krasnoite": [
+   "RRUFF"
+  ],
+  "Krasnovite": [
+   "RRUFF"
+  ],
+  "Krausite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Krauskopfite": [
+   "RRUFF"
+  ],
+  "Krautite": [
+   "RRUFF"
+  ],
+  "Krennerite": [
+   "RRUFF"
+  ],
+  "Krinovite": [
+   "RRUFF"
+  ],
+  "Kristiansenite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Krohnkite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Krupkaite": [
+   "RRUFF"
+  ],
+  "Krutaite": [
+   "RRUFF"
+  ],
+  "Kryzhanovskite": [
+   "RRUFF"
+  ],
+  "Ktenasite": [
+   "RRUFF"
+  ],
+  "Kukharenkoite-(Ce)": [
+   "RRUFF"
+  ],
+  "Kuksite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Kulanite": [
+   "RRUFF"
+  ],
+  "Kunatite": [
+   "RRUFF"
+  ],
+  "Kupletskite": [
+   "RRUFF"
+  ],
+  "Kupletskite-(Cs)": [
+   "RRUFF"
+  ],
+  "Kurchatovite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Kurnakovite": [
+   "RRUFF"
+  ],
+  "Kusachiite": [
+   "RRUFF"
+  ],
+  "Kushiroite": [
+   "RRUFF"
+  ],
+  "Kutnohorite": [
+   "RRUFF"
+  ],
+  "Kuzmenkoite-Mn": [
+   "RRUFF"
+  ],
+  "Kyanite": [
+   "RRUFF"
+  ],
+  "L-(+)-arabinose": [
+   "RamanBioLib"
+  ],
+  "L-alanine": [
+   "RamanBioLib"
+  ],
+  "L-arginine": [
+   "RamanBioLib"
+  ],
+  "L-asparagine": [
+   "RamanBioLib"
+  ],
+  "L-aspartic acid": [
+   "RamanBioLib"
+  ],
+  "L-cysteine": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "L-glutamate": [
+   "RamanBioLib"
+  ],
+  "L-glutamic acid": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "L-glutamine": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "L-histidine": [
+   "RamanBioLib"
+  ],
+  "L-phenylalanine": [
+   "RamanBioLib"
+  ],
+  "L-proline": [
+   "RamanBioLib"
+  ],
+  "L-serine": [
+   "RamanBioLib"
+  ],
+  "L-tryptophan": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785",
+   "RamanBioLib"
+  ],
+  "L-tyrosine": [
+   "RamanBioLib"
+  ],
+  "L-valine": [
+   "RamanBioLib"
+  ],
+  "L-\u03b1-phosphatidylcholine": [
+   "RamanBioLib"
+  ],
+  "L-\u03b1-phosphatidylethanolamine": [
+   "RamanBioLib"
+  ],
+  "Laachite": [
+   "RRUFF"
+  ],
+  "Labuntsovite-Mg": [
+   "RRUFF"
+  ],
+  "Labuntsovite-Mn": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Lactalbumin": [
+   "RamanBioLib"
+  ],
+  "Lactose": [
+   "RamanBioLib"
+  ],
+  "Lactose monohydrate": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Laihunite": [
+   "RRUFF"
+  ],
+  "Lammerite": [
+   "RRUFF"
+  ],
+  "Lamprophyllite": [
+   "RRUFF"
+  ],
+  "Lanarkite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Langbanite": [
+   "RRUFF"
+  ],
+  "Langbeinite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Langite": [
+   "RRUFF"
+  ],
+  "Lannonite": [
+   "RRUFF"
+  ],
+  "Lanthanite-(Nd)": [
+   "RRUFF"
+  ],
+  "Lanthanum hexaboride": [
+   "ROD"
+  ],
+  "Larderellite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Larisaite": [
+   "RRUFF"
+  ],
+  "Larnite": [
+   "RRUFF"
+  ],
+  "Lasalite": [
+   "RRUFF"
+  ],
+  "Laueite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Laumontite": [
+   "RRUFF"
+  ],
+  "Laurelite": [
+   "RRUFF"
+  ],
+  "Lauric acid": [
+   "RamanBioLib"
+  ],
+  "Laurionite": [
+   "RRUFF"
+  ],
+  "Laurite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Lausenite": [
+   "RRUFF"
+  ],
+  "Lavendulan": [
+   "RRUFF"
+  ],
+  "Lavenite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Laverovite": [
+   "RRUFF"
+  ],
+  "Lavinskyite": [
+   "RRUFF"
+  ],
+  "Lawrencite": [
+   "ROD"
+  ],
+  "Lawsonite": [
+   "RRUFF"
+  ],
+  "Lazaraskeite": [
+   "RRUFF"
+  ],
+  "Lazulite": [
+   "RRUFF"
+  ],
+  "Lead": [
+   "RRUFF"
+  ],
+  "Lead nitrate": [
+   "ROD"
+  ],
+  "Leadhillite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Lecoqite-(Y)": [
+   "RRUFF"
+  ],
+  "Lectin": [
+   "RamanBioLib"
+  ],
+  "Leesite": [
+   "RRUFF"
+  ],
+  "Lefontite": [
+   "RRUFF"
+  ],
+  "Legrandite": [
+   "RRUFF"
+  ],
+  "Leifite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Leightonite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Leiteite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Lemmleinite-Ba": [
+   "RRUFF"
+  ],
+  "Lemoynite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Leningradite": [
+   "RRUFF"
+  ],
+  "Lenoblite": [
+   "RRUFF"
+  ],
+  "Lepidocrocite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Leucite": [
+   "RRUFF"
+  ],
+  "Leucophanite": [
+   "RRUFF"
+  ],
+  "Leucophoenicite": [
+   "RRUFF"
+  ],
+  "Leucophosphite": [
+   "RRUFF"
+  ],
+  "Leucosphenite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Levyne-Ca": [
+   "RRUFF"
+  ],
+  "Levyne-Na": [
+   "RRUFF"
+  ],
+  "Leybovite-K": [
+   "RRUFF"
+  ],
+  "Li Ca (B O3)": [
+   "ROD"
+  ],
+  "Li Nb3 O8": [
+   "ROD"
+  ],
+  "Lianbinite": [
+   "RRUFF"
+  ],
+  "Liangjunite": [
+   "RRUFF"
+  ],
+  "Libbyite": [
+   "RRUFF"
+  ],
+  "Libethenite": [
+   "RRUFF"
+  ],
+  "LibyanDesertglass": [
+   "RRUFF"
+  ],
+  "Liebenbergite": [
+   "RRUFF"
+  ],
+  "Liebigite": [
+   "RRUFF"
+  ],
+  "Likasite": [
+   "RRUFF"
+  ],
+  "Lileyite": [
+   "RRUFF"
+  ],
+  "Lillianite": [
+   "RRUFF"
+  ],
+  "Linarite": [
+   "RRUFF"
+  ],
+  "Lindgrenite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Linekite": [
+   "RRUFF"
+  ],
+  "Linoleic acid": [
+   "ROD",
+   "RamanBioLib"
+  ],
+  "Liottite": [
+   "RRUFF"
+  ],
+  "Lipuite": [
+   "RRUFF"
+  ],
+  "Liroconite": [
+   "RRUFF"
+  ],
+  "Liskeardite": [
+   "RRUFF"
+  ],
+  "Litharge": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Lithiomarsturite": [
+   "RRUFF"
+  ],
+  "Lithiophilite": [
+   "RRUFF"
+  ],
+  "Lithiophorite": [
+   "RRUFF"
+  ],
+  "Lithiophosphate": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Lithiotantite": [
+   "RRUFF"
+  ],
+  "Lithium carbonate": [
+   "ROD"
+  ],
+  "Lithium metaborate": [
+   "ROD"
+  ],
+  "Lithium molybdate": [
+   "ROD"
+  ],
+  "Litidionite": [
+   "RRUFF"
+  ],
+  "Liudongshengite": [
+   "RRUFF"
+  ],
+  "Livingstonite": [
+   "RRUFF"
+  ],
+  "Lizardite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Lobanovite": [
+   "RRUFF"
+  ],
+  "Lokkaite-(Y)": [
+   "RRUFF"
+  ],
+  "Lollingite": [
+   "RRUFF"
+  ],
+  "Lombardoite": [
+   "RRUFF"
+  ],
+  "Lomonosovite": [
+   "RRUFF"
+  ],
+  "Loomisite": [
+   "RRUFF"
+  ],
+  "Loparite": [
+   "RRUFF"
+  ],
+  "Lorandite": [
+   "RRUFF"
+  ],
+  "Lorenzenite": [
+   "RRUFF"
+  ],
+  "Lotharmeyerite": [
+   "RRUFF"
+  ],
+  "Lourenswalsite": [
+   "RRUFF"
+  ],
+  "Lovozerite": [
+   "RRUFF"
+  ],
+  "Luanheite": [
+   "RRUFF"
+  ],
+  "Ludjibaite": [
+   "RRUFF"
+  ],
+  "Ludlamite": [
+   "RRUFF"
+  ],
+  "Ludlockite": [
+   "RRUFF"
+  ],
+  "Ludwigite": [
+   "RRUFF"
+  ],
+  "Lueshite": [
+   "RRUFF"
+  ],
+  "Luetheite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Lulzacite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Lussierite": [
+   "RRUFF"
+  ],
+  "Luzonite": [
+   "RRUFF"
+  ],
+  "Macdonaldite": [
+   "RRUFF"
+  ],
+  "Macfallite": [
+   "RRUFF"
+  ],
+  "Mackayite": [
+   "RRUFF"
+  ],
+  "Mackinawite": [
+   "RRUFF"
+  ],
+  "Macquartite": [
+   "RRUFF"
+  ],
+  "Macraeite": [
+   "RRUFF"
+  ],
+  "Magadiite": [
+   "RRUFF"
+  ],
+  "Maghemite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Magnesio-fluoro-arfvedsonite": [
+   "RRUFF"
+  ],
+  "Magnesio-fluoro-hastingsite": [
+   "RRUFF"
+  ],
+  "Magnesio-foitite": [
+   "RRUFF"
+  ],
+  "Magnesio-hastingsite": [
+   "RRUFF"
+  ],
+  "Magnesio-riebeckite": [
+   "RRUFF"
+  ],
+  "Magnesioalterite": [
+   "RRUFF"
+  ],
+  "Magnesioaubertite": [
+   "RRUFF"
+  ],
+  "Magnesiocarpholite": [
+   "RRUFF"
+  ],
+  "Magnesiochlorophoenicite": [
+   "RRUFF"
+  ],
+  "Magnesiochromite": [
+   "RRUFF"
+  ],
+  "Magnesiocopiapite": [
+   "RRUFF"
+  ],
+  "Magnesiocoulsonite": [
+   "RRUFF"
+  ],
+  "Magnesioferrite": [
+   "RRUFF"
+  ],
+  "Magnesiofluckite": [
+   "RRUFF"
+  ],
+  "Magnesiohulsite": [
+   "RRUFF"
+  ],
+  "Magnesiotaaffeite-2N2S": [
+   "RRUFF"
+  ],
+  "Magnesiotaaffeite-6N3S": [
+   "RRUFF"
+  ],
+  "Magnesite": [
+   "RRUFF"
+  ],
+  "Magnesium carbonate heavy": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Magnesium carbonate heavy Ramprie": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Magnesium carbonate light Pharm sales and": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Magnesium stearate": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Magnesiumstearate": [
+   "RRUFF"
+  ],
+  "Magnetite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Magnetoplumbite": [
+   "RRUFF"
+  ],
+  "Magnussonite": [
+   "RRUFF"
+  ],
+  "Major proteinase": [
+   "RamanBioLib"
+  ],
+  "Makatite": [
+   "RRUFF"
+  ],
+  "Malachite": [
+   "RRUFF"
+  ],
+  "Malanite": [
+   "RRUFF"
+  ],
+  "Malayaite": [
+   "RRUFF"
+  ],
+  "Malhmoodite": [
+   "RRUFF"
+  ],
+  "Malic acid": [
+   "RamanBioLib"
+  ],
+  "Mammothite": [
+   "RRUFF"
+  ],
+  "Manaksite": [
+   "RRUFF"
+  ],
+  "Manandonite": [
+   "RRUFF"
+  ],
+  "Mandarinoite": [
+   "RRUFF"
+  ],
+  "Manganaxinite": [
+   "ROD"
+  ],
+  "Manganbabingtonite": [
+   "RRUFF"
+  ],
+  "Mangani-obertiite": [
+   "RRUFF"
+  ],
+  "Manganilvaite": [
+   "RRUFF"
+  ],
+  "Manganite": [
+   "RRUFF"
+  ],
+  "Mangano-ferri-eckermannite": [
+   "RRUFF"
+  ],
+  "Mangano-mangani-ungarettiite": [
+   "RRUFF"
+  ],
+  "Manganoeudialyte": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Manganogrunerite": [
+   "RRUFF"
+  ],
+  "Manganohornesite": [
+   "RRUFF"
+  ],
+  "Manganoneptunite": [
+   "RRUFF"
+  ],
+  "Manganoquadratite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Manganosite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Manganvesuvianite": [
+   "RRUFF"
+  ],
+  "Manitobaite": [
+   "RRUFF"
+  ],
+  "Manjiroite": [
+   "RRUFF"
+  ],
+  "Mannardite": [
+   "RRUFF"
+  ],
+  "Mannitol": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Mansfieldite": [
+   "RRUFF"
+  ],
+  "Mapimite": [
+   "RRUFF"
+  ],
+  "Marcasite": [
+   "RRUFF"
+  ],
+  "Marecottite": [
+   "RRUFF"
+  ],
+  "Margaritasite": [
+   "RRUFF"
+  ],
+  "Margarite": [
+   "RRUFF"
+  ],
+  "Margarosanite": [
+   "RRUFF"
+  ],
+  "Marialite": [
+   "RRUFF"
+  ],
+  "Maricite": [
+   "RRUFF"
+  ],
+  "Maricopaite": [
+   "RRUFF"
+  ],
+  "Marinellite": [
+   "RRUFF"
+  ],
+  "Markascherite": [
+   "RRUFF"
+  ],
+  "Markeyite": [
+   "RRUFF"
+  ],
+  "Marokite": [
+   "RRUFF"
+  ],
+  "Marsaalamite-(Y)": [
+   "RRUFF"
+  ],
+  "Marshite": [
+   "RRUFF"
+  ],
+  "Marsturite": [
+   "RRUFF"
+  ],
+  "Marthozite": [
+   "RRUFF"
+  ],
+  "Mascagnite": [
+   "RRUFF"
+  ],
+  "Masutomilite": [
+   "RRUFF"
+  ],
+  "Matlockite": [
+   "RRUFF"
+  ],
+  "Mattheddleite": [
+   "RRUFF"
+  ],
+  "Matthiasweilite": [
+   "RRUFF"
+  ],
+  "Mauriziodiniite": [
+   "RRUFF"
+  ],
+  "Mawbyite": [
+   "RRUFF"
+  ],
+  "Maxwellite": [
+   "RRUFF"
+  ],
+  "Mbobomkulite": [
+   "RRUFF"
+  ],
+  "Mcgillite": [
+   "RRUFF"
+  ],
+  "Mcgovernite": [
+   "RRUFF"
+  ],
+  "Mcguinnessite": [
+   "RRUFF"
+  ],
+  "Medaite": [
+   "RRUFF"
+  ],
+  "Meieranite": [
+   "RRUFF"
+  ],
+  "Meierite": [
+   "RRUFF"
+  ],
+  "Meionite": [
+   "RRUFF"
+  ],
+  "Meitnerite": [
+   "RRUFF"
+  ],
+  "Melanin": [
+   "RamanBioLib"
+  ],
+  "Melanophlogite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Melanotekite": [
+   "RRUFF"
+  ],
+  "Melanovanadite": [
+   "RRUFF"
+  ],
+  "Melatonin": [
+   "Adulterants_MISA"
+  ],
+  "Meliphanite": [
+   "RRUFF"
+  ],
+  "Mellite": [
+   "RRUFF"
+  ],
+  "Mendipite": [
+   "RRUFF"
+  ],
+  "Mendozavilite-NaCu": [
+   "RRUFF"
+  ],
+  "Mendozite": [
+   "RRUFF"
+  ],
+  "Meneghinite": [
+   "RRUFF"
+  ],
+  "Menezesite": [
+   "RRUFF"
+  ],
+  "Mercallite": [
+   "RRUFF"
+  ],
+  "Mercuric oxide": [
+   "ROD"
+  ],
+  "Mercury": [
+   "RRUFF"
+  ],
+  "Merlinoite": [
+   "RRUFF"
+  ],
+  "Merrillite": [
+   "RRUFF"
+  ],
+  "Merwinite": [
+   "RRUFF"
+  ],
+  "Mesolite": [
+   "RRUFF"
+  ],
+  "Meta-autunite": [
+   "RRUFF"
+  ],
+  "Metaborite": [
+   "RRUFF"
+  ],
+  "Metacinnabar": [
+   "RRUFF"
+  ],
+  "Metaheinrichite": [
+   "RRUFF"
+  ],
+  "Metahewettite": [
+   "RRUFF"
+  ],
+  "Metakottigite": [
+   "RRUFF"
+  ],
+  "Metalodevite": [
+   "RRUFF"
+  ],
+  "Metamunirite": [
+   "RRUFF"
+  ],
+  "Metarauchite": [
+   "RRUFF"
+  ],
+  "Metarossite": [
+   "RRUFF"
+  ],
+  "Metaschoderite": [
+   "RRUFF"
+  ],
+  "Metastibnite": [
+   "RRUFF"
+  ],
+  "Metatorbernite": [
+   "RRUFF"
+  ],
+  "Metauranocircite": [
+   "RRUFF"
+  ],
+  "MetauranocirciteII": [
+   "RRUFF"
+  ],
+  "Metauroxite": [
+   "RRUFF"
+  ],
+  "Metavariscite": [
+   "RRUFF"
+  ],
+  "Metavivianite": [
+   "RRUFF"
+  ],
+  "Metavoltine": [
+   "RRUFF"
+  ],
+  "Metazeunerite": [
+   "RRUFF"
+  ],
+  "Methanol": [
+   "API_figshare"
+  ],
+  "Methyl Isobutyl Ketone": [
+   "API_figshare"
+  ],
+  "Methylcellulose": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Meurigite-K": [
+   "RRUFF"
+  ],
+  "Meyerhofferite": [
+   "RRUFF"
+  ],
+  "Miargyrite": [
+   "RRUFF"
+  ],
+  "Miassite": [
+   "RRUFF"
+  ],
+  "Microcline": [
+   "RRUFF"
+  ],
+  "Microlite": [
+   "RRUFF"
+  ],
+  "Microsommite": [
+   "RRUFF"
+  ],
+  "Miersite": [
+   "RRUFF"
+  ],
+  "Miguelromeroite": [
+   "RRUFF"
+  ],
+  "Mikenewite": [
+   "RRUFF"
+  ],
+  "Milarite": [
+   "RRUFF"
+  ],
+  "Millerite": [
+   "RRUFF"
+  ],
+  "Mimetite": [
+   "RRUFF"
+  ],
+  "Mimetite-M": [
+   "RRUFF"
+  ],
+  "Minasgeraisite-(Y)": [
+   "RRUFF"
+  ],
+  "Minasragrite": [
+   "RRUFF"
+  ],
+  "Minium": [
+   "RRUFF"
+  ],
+  "Minyulite": [
+   "RRUFF"
+  ],
+  "Miserite": [
+   "RRUFF"
+  ],
+  "Mitridatite": [
+   "RRUFF"
+  ],
+  "Mixite": [
+   "RRUFF"
+  ],
+  "Miyawakiite-(Y)": [
+   "RRUFF"
+  ],
+  "Moissanite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Moissanite 6O SiC": [
+   "ROD"
+  ],
+  "Molybdenite": [
+   "RRUFF"
+  ],
+  "Molybdenum": [
+   "RRUFF"
+  ],
+  "Molybdite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Molybdofornacite": [
+   "RRUFF"
+  ],
+  "Molybdomenite": [
+   "RRUFF"
+  ],
+  "Molybdophyllite": [
+   "RRUFF"
+  ],
+  "Monazite-(Ce)": [
+   "RRUFF"
+  ],
+  "Monazite-(Gd)": [
+   "RRUFF"
+  ],
+  "Monazite-(La)": [
+   "RRUFF"
+  ],
+  "Monetite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Monosodium phosphate": [
+   "ROD"
+  ],
+  "Montebrasite": [
+   "RRUFF"
+  ],
+  "Monteregianite-(Y)": [
+   "RRUFF"
+  ],
+  "Montgomeryite": [
+   "RRUFF"
+  ],
+  "Monticellite": [
+   "RRUFF"
+  ],
+  "Montmorillonite": [
+   "RRUFF"
+  ],
+  "Montroseite": [
+   "RRUFF"
+  ],
+  "Montroydite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Mooreite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Moorhouseite": [
+   "RRUFF"
+  ],
+  "Mopungite": [
+   "RRUFF"
+  ],
+  "Moraesite": [
+   "RRUFF"
+  ],
+  "Mordenite": [
+   "RRUFF"
+  ],
+  "Morinite": [
+   "RRUFF"
+  ],
+  "Mosandrite-(Ce)": [
+   "RRUFF"
+  ],
+  "Mosesite": [
+   "RRUFF"
+  ],
+  "Mottramite": [
+   "RRUFF"
+  ],
+  "Motukoreaite": [
+   "RRUFF"
+  ],
+  "Moxuanxueite": [
+   "RRUFF"
+  ],
+  "Mozartite": [
+   "RRUFF"
+  ],
+  "Muirite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Mullite": [
+   "RRUFF"
+  ],
+  "Munakataite": [
+   "RRUFF"
+  ],
+  "Murdochite": [
+   "RRUFF"
+  ],
+  "Murmanite": [
+   "RRUFF"
+  ],
+  "Murphyite": [
+   "RRUFF"
+  ],
+  "Muscovite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Mushistonite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Myoglobin": [
+   "RamanBioLib"
+  ],
+  "Myristic acid": [
+   "RamanBioLib"
+  ],
+  "N,N-Dimethylformamide": [
+   "API_figshare"
+  ],
+  "N-Heptane": [
+   "API_figshare"
+  ],
+  "N-Hexane": [
+   "API_figshare"
+  ],
+  "N-acetyl- d-glucosamine": [
+   "RamanBioLib"
+  ],
+  "Na Al Si3 O8": [
+   "ROD"
+  ],
+  "Naalasite": [
+   "RRUFF"
+  ],
+  "Nabokoite": [
+   "RRUFF"
+  ],
+  "Nacrite": [
+   "RRUFF"
+  ],
+  "Nadorite": [
+   "RRUFF"
+  ],
+  "Nagelschmidtite": [
+   "RRUFF"
+  ],
+  "Nagyagite": [
+   "RRUFF"
+  ],
+  "Nahcolite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Nakauriite": [
+   "RRUFF"
+  ],
+  "Nalivkinite": [
+   "RRUFF"
+  ],
+  "Namansilite": [
+   "RRUFF"
+  ],
+  "Nambulite": [
+   "RRUFF"
+  ],
+  "Namibite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Namuwite": [
+   "RRUFF"
+  ],
+  "Nannoniite": [
+   "RRUFF"
+  ],
+  "Narsarsukite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Natanite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Natroalunite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Natroboltwoodite": [
+   "RRUFF"
+  ],
+  "Natrochalcite": [
+   "RRUFF"
+  ],
+  "Natrodufrenite": [
+   "RRUFF"
+  ],
+  "Natrojarosite": [
+   "RRUFF"
+  ],
+  "Natrolemoynite": [
+   "RRUFF"
+  ],
+  "Natrolite": [
+   "RRUFF"
+  ],
+  "Natromarkeyite": [
+   "RRUFF"
+  ],
+  "Natropalermoite": [
+   "RRUFF"
+  ],
+  "Natrosilite": [
+   "RRUFF"
+  ],
+  "Natrosulfatourea": [
+   "RRUFF"
+  ],
+  "Naujakasite": [
+   "RRUFF"
+  ],
+  "Naumannite": [
+   "RRUFF"
+  ],
+  "Nchwaningite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Nealite": [
+   "RRUFF"
+  ],
+  "Neighborite": [
+   "RRUFF"
+  ],
+  "Nekoite": [
+   "RRUFF"
+  ],
+  "Nelenite": [
+   "RRUFF"
+  ],
+  "Neltnerite": [
+   "RRUFF"
+  ],
+  "Nenadkevichite": [
+   "RRUFF"
+  ],
+  "Neodymium oxide": [
+   "ROD"
+  ],
+  "Nepheline": [
+   "RRUFF"
+  ],
+  "Nepouite": [
+   "RRUFF"
+  ],
+  "Neptunite": [
+   "RRUFF"
+  ],
+  "Nesquehonite": [
+   "RRUFF"
+  ],
+  "Nevadaite": [
+   "RRUFF"
+  ],
+  "Newberyite": [
+   "RRUFF"
+  ],
+  "Neyite": [
+   "RRUFF"
+  ],
+  "Niasite": [
+   "RRUFF"
+  ],
+  "Nickelalumite": [
+   "RRUFF"
+  ],
+  "Nickelhexahydrite": [
+   "RRUFF"
+  ],
+  "Nickeline": [
+   "RRUFF"
+  ],
+  "Nickelphosphide": [
+   "RRUFF"
+  ],
+  "Nickelskutterudite": [
+   "RRUFF"
+  ],
+  "Nickeltalmessite": [
+   "RRUFF"
+  ],
+  "Nierite": [
+   "RRUFF"
+  ],
+  "Nifontovite": [
+   "RRUFF"
+  ],
+  "Niksergievite": [
+   "RRUFF"
+  ],
+  "Niobite": [
+   "ROD"
+  ],
+  "Niobium dioxide": [
+   "ROD"
+  ],
+  "Nioboaeschynite-(Ce)": [
+   "RRUFF"
+  ],
+  "Nioboaeschynite-(Y)": [
+   "RRUFF"
+  ],
+  "Niobophyllite": [
+   "RRUFF"
+  ],
+  "Niocalite": [
+   "RRUFF"
+  ],
+  "Nissonite": [
+   "RRUFF"
+  ],
+  "Nitrobarite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Nitrocalcite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Nobleite": [
+   "RRUFF"
+  ],
+  "Nontronite": [
+   "RRUFF"
+  ],
+  "Norbergite": [
+   "RRUFF"
+  ],
+  "Nordenskioldine": [
+   "RRUFF"
+  ],
+  "Nordite-(Ce)": [
+   "RRUFF"
+  ],
+  "Nordite-(La)": [
+   "RRUFF"
+  ],
+  "Nordstrandite": [
+   "RRUFF"
+  ],
+  "Normandite": [
+   "RRUFF"
+  ],
+  "Norrishite": [
+   "RRUFF"
+  ],
+  "Northupite": [
+   "RRUFF"
+  ],
+  "Nosean": [
+   "RRUFF"
+  ],
+  "Nuffieldite": [
+   "RRUFF"
+  ],
+  "Nylon 6": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Obradovicite-KCu": [
+   "RRUFF"
+  ],
+  "Offretite": [
+   "RRUFF"
+  ],
+  "Okenite": [
+   "RRUFF"
+  ],
+  "Oldsite-(K)": [
+   "RRUFF"
+  ],
+  "Oleic acid": [
+   "RamanBioLib"
+  ],
+  "Olenite": [
+   "RRUFF"
+  ],
+  "Oleylamine": [
+   "ROD"
+  ],
+  "Olivenite": [
+   "RRUFF"
+  ],
+  "Olmiite": [
+   "RRUFF"
+  ],
+  "Olsacherite": [
+   "RRUFF"
+  ],
+  "Olsenite": [
+   "RRUFF"
+  ],
+  "Olshanskyite": [
+   "RRUFF"
+  ],
+  "Omphacite": [
+   "RRUFF"
+  ],
+  "Ondrusite": [
+   "RRUFF"
+  ],
+  "Oneillite": [
+   "RRUFF"
+  ],
+  "Opal": [
+   "RRUFF"
+  ],
+  "Orickite": [
+   "RRUFF"
+  ],
+  "Orientite": [
+   "RRUFF"
+  ],
+  "Orlandiite": [
+   "RRUFF"
+  ],
+  "Orpiment": [
+   "RRUFF"
+  ],
+  "Orthoclase": [
+   "RRUFF"
+  ],
+  "Orthogersdorffite": [
+   "RRUFF"
+  ],
+  "Orthominasragrite": [
+   "RRUFF"
+  ],
+  "Orthoserpierite": [
+   "RRUFF"
+  ],
+  "Osarizawaite": [
+   "RRUFF"
+  ],
+  "Osmium": [
+   "RRUFF"
+  ],
+  "Osumilite": [
+   "RRUFF"
+  ],
+  "Osumilite-(Mg)": [
+   "RRUFF"
+  ],
+  "Oswaldpeetersite": [
+   "RRUFF"
+  ],
+  "Otavite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Ottensite": [
+   "RRUFF"
+  ],
+  "Ottoite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Ottrelite": [
+   "RRUFF"
+  ],
+  "Otwayite": [
+   "RRUFF"
+  ],
+  "Overite": [
+   "RRUFF"
+  ],
+  "Owyheeite": [
+   "RRUFF"
+  ],
+  "Oxonickel": [
+   "ROD"
+  ],
+  "Oxy-dravite": [
+   "RRUFF"
+  ],
+  "Oxy-schorl": [
+   "RRUFF"
+  ],
+  "Oxyphlogopite": [
+   "RRUFF"
+  ],
+  "Oxyplumbopyrochlore": [
+   "RRUFF"
+  ],
+  "Paakkonenite": [
+   "RRUFF"
+  ],
+  "Pabellondepicaite": [
+   "RRUFF"
+  ],
+  "Pabstite": [
+   "RRUFF"
+  ],
+  "Pachnolite": [
+   "RRUFF"
+  ],
+  "Painite": [
+   "RRUFF"
+  ],
+  "Palenzonaite": [
+   "RRUFF"
+  ],
+  "Palermoite": [
+   "RRUFF"
+  ],
+  "Palladium": [
+   "RRUFF"
+  ],
+  "Palmitic acid": [
+   "RamanBioLib"
+  ],
+  "Palmitoleic acid": [
+   "RamanBioLib"
+  ],
+  "Papagoite": [
+   "RRUFF"
+  ],
+  "Papain": [
+   "RamanBioLib"
+  ],
+  "Parabutlerite": [
+   "RRUFF"
+  ],
+  "Paracetamol": [
+   "RRUFF"
+  ],
+  "Paracoquimbite": [
+   "RRUFF"
+  ],
+  "Paradamite": [
+   "RRUFF"
+  ],
+  "Parafransoletite": [
+   "RRUFF"
+  ],
+  "Paragonite": [
+   "RRUFF"
+  ],
+  "Parahopeite": [
+   "RRUFF"
+  ],
+  "Parakeldyshite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Paralaurionite": [
+   "RRUFF"
+  ],
+  "Paralstonite": [
+   "ROD"
+  ],
+  "Paramontroseite": [
+   "RRUFF"
+  ],
+  "Parapierrotite": [
+   "RRUFF"
+  ],
+  "Pararaisaite": [
+   "RRUFF"
+  ],
+  "Pararealgar": [
+   "RRUFF"
+  ],
+  "Pararobertsite": [
+   "RRUFF"
+  ],
+  "Pararsenolamprite": [
+   "RRUFF"
+  ],
+  "Parascholzite": [
+   "RRUFF"
+  ],
+  "Parasibirskite": [
+   "RRUFF"
+  ],
+  "Parasymplesite": [
+   "RRUFF"
+  ],
+  "Paratacamite": [
+   "RRUFF"
+  ],
+  "Paratooite-(La)": [
+   "RRUFF"
+  ],
+  "Parauranophane": [
+   "RRUFF"
+  ],
+  "Paravauxite": [
+   "RRUFF"
+  ],
+  "Paravinogradovite": [
+   "RRUFF"
+  ],
+  "Pargasite": [
+   "RRUFF"
+  ],
+  "Parisite-(Ce)": [
+   "RRUFF"
+  ],
+  "Parisite-(La)": [
+   "RRUFF"
+  ],
+  "Parkerite": [
+   "RRUFF"
+  ],
+  "Parsonsite": [
+   "RRUFF"
+  ],
+  "Partheite": [
+   "RRUFF"
+  ],
+  "Pascoite": [
+   "RRUFF"
+  ],
+  "Patronite": [
+   "RRUFF"
+  ],
+  "Paulingite-Ca": [
+   "RRUFF"
+  ],
+  "Paulingite-K": [
+   "RRUFF"
+  ],
+  "Paulingite-Na": [
+   "RRUFF"
+  ],
+  "Paulisite": [
+   "RRUFF"
+  ],
+  "Pavonite": [
+   "RRUFF"
+  ],
+  "Pearceite": [
+   "RRUFF"
+  ],
+  "Pectolite": [
+   "RRUFF"
+  ],
+  "Pellyite": [
+   "RRUFF"
+  ],
+  "Penfieldite": [
+   "RRUFF"
+  ],
+  "Penikisite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Penkvilksite": [
+   "RRUFF"
+  ],
+  "Pentagonite": [
+   "RRUFF"
+  ],
+  "Pentahydrite": [
+   "RRUFF"
+  ],
+  "Pentlandite": [
+   "RRUFF"
+  ],
+  "Peprossiite-(Ce)": [
+   "RRUFF"
+  ],
+  "Pepsin": [
+   "RamanBioLib"
+  ],
+  "Pepsinogen": [
+   "RamanBioLib"
+  ],
+  "Peretaite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Perhamite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Perite": [
+   "RRUFF"
+  ],
+  "Perovskite": [
+   "RRUFF"
+  ],
+  "Perraultite": [
+   "ROD"
+  ],
+  "Perroudite": [
+   "RRUFF"
+  ],
+  "Perryite": [
+   "RRUFF"
+  ],
+  "Pertlikite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Petalite": [
+   "RRUFF"
+  ],
+  "Petarasite": [
+   "RRUFF"
+  ],
+  "Petedunnite": [
+   "RRUFF"
+  ],
+  "Petermegawite": [
+   "RRUFF"
+  ],
+  "Petersenite-(Ce)": [
+   "RRUFF"
+  ],
+  "Petersite-(Ce)": [
+   "RRUFF"
+  ],
+  "Petersite-(Y)": [
+   "RRUFF"
+  ],
+  "Petterdite": [
+   "RRUFF"
+  ],
+  "Petzite": [
+   "RRUFF"
+  ],
+  "Pezzottaite": [
+   "RRUFF"
+  ],
+  "Pharmacoalumite": [
+   "RRUFF"
+  ],
+  "Pharmacolite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Pharmacosiderite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Phase II or wII": [
+   "ROD"
+  ],
+  "Phase III": [
+   "ROD"
+  ],
+  "Phase IV": [
+   "ROD"
+  ],
+  "Phenakite": [
+   "RRUFF"
+  ],
+  "Phenethylamine": [
+   "Adulterants_MISA"
+  ],
+  "Philipsbornite": [
+   "RRUFF"
+  ],
+  "Philipsburgite": [
+   "RRUFF"
+  ],
+  "Phillipsite-Ca": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Phillipsite-K": [
+   "RRUFF"
+  ],
+  "Phillipsite-Na": [
+   "RRUFF"
+  ],
+  "Phlogopite": [
+   "RRUFF"
+  ],
+  "Phoenicochroite": [
+   "RRUFF"
+  ],
+  "Phosgenite": [
+   "RRUFF"
+  ],
+  "Phosphoenolpyruvate": [
+   "RamanBioLib"
+  ],
+  "Phosphoferrite": [
+   "RRUFF"
+  ],
+  "Phosphohedyphane": [
+   "RRUFF"
+  ],
+  "Phosphophyllite": [
+   "RRUFF"
+  ],
+  "Phosphosiderite": [
+   "RRUFF"
+  ],
+  "Phosphuranylite": [
+   "RRUFF"
+  ],
+  "Phurcalite": [
+   "RRUFF"
+  ],
+  "Picaite": [
+   "RRUFF"
+  ],
+  "Pickeringite": [
+   "RRUFF"
+  ],
+  "Picropharmacolite": [
+   "RRUFF"
+  ],
+  "Piemontite": [
+   "RRUFF"
+  ],
+  "Pigeonite": [
+   "RRUFF"
+  ],
+  "Pinakiolite": [
+   "RRUFF"
+  ],
+  "Piperin": [
+   "Adulterants_MISA"
+  ],
+  "Pirquitasite": [
+   "RRUFF"
+  ],
+  "Pirssonite": [
+   "RRUFF"
+  ],
+  "Pitiglianoite": [
+   "RRUFF"
+  ],
+  "Piypite": [
+   "RRUFF"
+  ],
+  "Plancheite": [
+   "RRUFF"
+  ],
+  "Planerite": [
+   "RRUFF"
+  ],
+  "Plasdone K12": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Plasdone K25": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Plasdone K29 32": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Plasdone K90": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Platinum": [
+   "RRUFF"
+  ],
+  "Plattnerite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Pleysteinite": [
+   "RRUFF"
+  ],
+  "Plombierite": [
+   "RRUFF"
+  ],
+  "Plumbogaidonnayite": [
+   "RRUFF"
+  ],
+  "Plumbogummite": [
+   "RRUFF"
+  ],
+  "Plumbonacrite": [
+   "RRUFF"
+  ],
+  "Plumbophyllite": [
+   "RRUFF"
+  ],
+  "Plumbotsumite": [
+   "RRUFF"
+  ],
+  "Pohlite": [
+   "RRUFF"
+  ],
+  "Poldervaartite": [
+   "RRUFF"
+  ],
+  "Polkanovite": [
+   "RRUFF"
+  ],
+  "Pollucite": [
+   "RRUFF"
+  ],
+  "Poly ethylene-co-vinyl acetate": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Poly vinyl alcohol 87-89pr hydrolyzed higher weight": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Poly vinyl alcohol 87-89pr hydrolyzed lower weight": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Poly vinyl alcohol 98pr hydrolyzed": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Poly vinyl alcohol 99pr hydrolyzed": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Polybasite": [
+   "RRUFF"
+  ],
+  "Polycaprolactone": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Polydymite": [
+   "RRUFF"
+  ],
+  "Polyethylene glycol 400": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Polyethylene glycol 6000": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Polyethylene oxide higher weight": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Polyethylene oxide lower weight": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Polyhalite": [
+   "RRUFF"
+  ],
+  "Polyhexamethylene guanidine": [
+   "ROD"
+  ],
+  "Polylithionite": [
+   "RRUFF"
+  ],
+  "Polystyrene": [
+   "RRUFF"
+  ],
+  "Polyvinylpyrrolidone": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Polyvinylpyrrolidone K90": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Portlandite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Posnjakite": [
+   "RRUFF"
+  ],
+  "Postite": [
+   "RRUFF"
+  ],
+  "Potassic-arfvedsonite": [
+   "RRUFF"
+  ],
+  "Potassic-fluoro-pargasite": [
+   "RRUFF"
+  ],
+  "Potassic-fluoro-richterite": [
+   "RRUFF"
+  ],
+  "Potassic-magnesio-fluoro-arfvedsonite": [
+   "RRUFF"
+  ],
+  "Potassium Dichromate": [
+   "RRUFF"
+  ],
+  "Potassium Nitrate": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Potassium carbonate": [
+   "ROD"
+  ],
+  "Potassium permanganate": [
+   "ROD"
+  ],
+  "PotassiumDihydrogenPhosphate": [
+   "RRUFF"
+  ],
+  "Poudretteite": [
+   "RRUFF"
+  ],
+  "Poughite": [
+   "RRUFF"
+  ],
+  "Powellite": [
+   "RRUFF"
+  ],
+  "Prehnite": [
+   "RRUFF"
+  ],
+  "Preisingerite": [
+   "RRUFF"
+  ],
+  "Preobrazhenskite": [
+   "RRUFF"
+  ],
+  "Priceite": [
+   "RRUFF"
+  ],
+  "Priderite": [
+   "RRUFF"
+  ],
+  "Prismatine": [
+   "RRUFF"
+  ],
+  "Probertite": [
+   "RRUFF"
+  ],
+  "Propyl acetate": [
+   "API_figshare"
+  ],
+  "Prosopite": [
+   "RRUFF"
+  ],
+  "Proto-ferro-anthophyllite": [
+   "RRUFF"
+  ],
+  "Proto-ferro-suenoite": [
+   "RRUFF"
+  ],
+  "Protochabourneite": [
+   "RRUFF"
+  ],
+  "Protoenstatite": [
+   "ROD"
+  ],
+  "Proustite": [
+   "RRUFF"
+  ],
+  "Pseudoboleite": [
+   "RRUFF"
+  ],
+  "Pseudobrookite": [
+   "RRUFF"
+  ],
+  "Pseudograndreefite": [
+   "RRUFF"
+  ],
+  "Pseudolaueite": [
+   "RRUFF"
+  ],
+  "Pseudomalachite": [
+   "RRUFF"
+  ],
+  "Pseudomarkeyite": [
+   "RRUFF"
+  ],
+  "Pseudomeisserite-(NH4)": [
+   "RRUFF"
+  ],
+  "Pseudowollastonite": [
+   "RRUFF"
+  ],
+  "Pucherite": [
+   "RRUFF"
+  ],
+  "Pumpellyite-(Al)": [
+   "RRUFF"
+  ],
+  "Pumpellyite-(Mg)": [
+   "RRUFF"
+  ],
+  "Puschridgeite": [
+   "RRUFF"
+  ],
+  "Pyracmonite": [
+   "RRUFF"
+  ],
+  "Pyrargyrite": [
+   "RRUFF"
+  ],
+  "Pyrimethamine": [
+   "RRUFF"
+  ],
+  "Pyrite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Pyroaurite": [
+   "RRUFF"
+  ],
+  "Pyrobelonite": [
+   "RRUFF"
+  ],
+  "Pyrochlore": [
+   "RRUFF"
+  ],
+  "Pyrochroite": [
+   "RRUFF"
+  ],
+  "Pyrolusite": [
+   "RRUFF"
+  ],
+  "Pyromorphite": [
+   "RRUFF"
+  ],
+  "Pyrope": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Pyrophanite": [
+   "RRUFF"
+  ],
+  "Pyrophyllite": [
+   "RRUFF"
+  ],
+  "Pyrosmalite-(Fe)": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Pyrosmalite-(Mn)": [
+   "RRUFF"
+  ],
+  "Pyroxene": [
+   "RRUFF"
+  ],
+  "Pyroxferroite": [
+   "RRUFF"
+  ],
+  "Pyroxmangite": [
+   "RRUFF"
+  ],
+  "Pyrrhotite": [
+   "RRUFF"
+  ],
+  "Pyruvate": [
+   "RamanBioLib"
+  ],
+  "Qilianshanite": [
+   "RRUFF"
+  ],
+  "Quadridavyne": [
+   "RRUFF"
+  ],
+  "Quartz": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Quartz low": [
+   "ROD"
+  ],
+  "Quenselite": [
+   "RRUFF"
+  ],
+  "Quintinite": [
+   "RRUFF"
+  ],
+  "Radhakrishnaite": [
+   "RRUFF"
+  ],
+  "Raguinite": [
+   "RRUFF"
+  ],
+  "Raite": [
+   "RRUFF"
+  ],
+  "Rajite": [
+   "RRUFF"
+  ],
+  "Ramdohrite": [
+   "RRUFF"
+  ],
+  "Rammelsbergite": [
+   "RRUFF"
+  ],
+  "Ramsbeckite": [
+   "RRUFF"
+  ],
+  "Ramsdellite": [
+   "RRUFF"
+  ],
+  "Rankinite": [
+   "RRUFF"
+  ],
+  "Rapidcreekite": [
+   "RRUFF"
+  ],
+  "Raslakite": [
+   "RRUFF"
+  ],
+  "Rasmussenite": [
+   "RRUFF"
+  ],
+  "Raspite": [
+   "RRUFF"
+  ],
+  "Rasvumite": [
+   "RRUFF"
+  ],
+  "Rathite": [
+   "RRUFF"
+  ],
+  "Raydemarkite": [
+   "RRUFF"
+  ],
+  "Raygrantite": [
+   "RRUFF"
+  ],
+  "Realgar": [
+   "RRUFF"
+  ],
+  "Reddingite": [
+   "RRUFF"
+  ],
+  "Redledgeite": [
+   "RRUFF"
+  ],
+  "Redmondite": [
+   "RRUFF"
+  ],
+  "Reedmergnerite": [
+   "RRUFF"
+  ],
+  "Reevesite": [
+   "RRUFF"
+  ],
+  "Refikite": [
+   "RRUFF"
+  ],
+  "Regerite": [
+   "RRUFF"
+  ],
+  "Reichenbachite": [
+   "RRUFF"
+  ],
+  "Reinerite": [
+   "RRUFF"
+  ],
+  "Reinhardbraunsite": [
+   "RRUFF"
+  ],
+  "Relianceite-(K)": [
+   "RRUFF"
+  ],
+  "Remondite-(Ce)": [
+   "RRUFF"
+  ],
+  "Renierite": [
+   "RRUFF"
+  ],
+  "Retgersite": [
+   "RRUFF"
+  ],
+  "Rewitzerite": [
+   "RRUFF"
+  ],
+  "Reyerite": [
+   "RRUFF"
+  ],
+  "Rheniite": [
+   "RRUFF"
+  ],
+  "Rhodarsenide": [
+   "RRUFF"
+  ],
+  "Rhodizite": [
+   "RRUFF"
+  ],
+  "Rhodochrosite": [
+   "RRUFF"
+  ],
+  "Rhodonite": [
+   "RRUFF"
+  ],
+  "Rhodostannite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Rhomboclase": [
+   "RRUFF"
+  ],
+  "Rhonite": [
+   "RRUFF"
+  ],
+  "Ribbeite": [
+   "RRUFF"
+  ],
+  "Ribo\ufb02avin": [
+   "RamanBioLib"
+  ],
+  "Richelsdorfite": [
+   "RRUFF"
+  ],
+  "Richetite": [
+   "RRUFF"
+  ],
+  "Richterite": [
+   "RRUFF"
+  ],
+  "Rickardite": [
+   "RRUFF"
+  ],
+  "Rickturnerite": [
+   "RRUFF"
+  ],
+  "Riebeckite": [
+   "RRUFF"
+  ],
+  "Rietveldite": [
+   "RRUFF"
+  ],
+  "Ringwoodite": [
+   "RRUFF"
+  ],
+  "Rinkite-(Ce)": [
+   "RRUFF"
+  ],
+  "Rinneite": [
+   "RRUFF"
+  ],
+  "Riosecoite": [
+   "RRUFF"
+  ],
+  "Robertsite": [
+   "RRUFF"
+  ],
+  "Robinsonite": [
+   "RRUFF"
+  ],
+  "Rockbridgeite": [
+   "RRUFF"
+  ],
+  "Rodalquilarite": [
+   "RRUFF"
+  ],
+  "Roeblingite": [
+   "RRUFF"
+  ],
+  "Roedderite": [
+   "RRUFF"
+  ],
+  "Romanechite": [
+   "RRUFF"
+  ],
+  "Romarchite": [
+   "RRUFF"
+  ],
+  "Romeite": [
+   "RRUFF"
+  ],
+  "Romerite": [
+   "RRUFF"
+  ],
+  "Rongibbsite": [
+   "RRUFF"
+  ],
+  "Rooseveltite": [
+   "RRUFF"
+  ],
+  "Rosasite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Roscherite": [
+   "RRUFF"
+  ],
+  "Roselite": [
+   "RRUFF"
+  ],
+  "Rosemaryite": [
+   "RRUFF"
+  ],
+  "Rosiaite": [
+   "RRUFF"
+  ],
+  "Rossmanite": [
+   "RRUFF"
+  ],
+  "Rostite": [
+   "RRUFF"
+  ],
+  "Rouaite": [
+   "RRUFF"
+  ],
+  "Roubaultite": [
+   "RRUFF"
+  ],
+  "Roweite": [
+   "RRUFF"
+  ],
+  "Roxbyite": [
+   "RRUFF"
+  ],
+  "Rruffite": [
+   "RRUFF"
+  ],
+  "Rubicline": [
+   "RRUFF"
+  ],
+  "Rubinite": [
+   "RRUFF"
+  ],
+  "Rudenkoite": [
+   "RRUFF"
+  ],
+  "Rudlingerite": [
+   "RRUFF"
+  ],
+  "Ruifrancoite": [
+   "RRUFF"
+  ],
+  "Ruitenbergite": [
+   "RRUFF"
+  ],
+  "Ruizite": [
+   "RRUFF"
+  ],
+  "Russellite": [
+   "RRUFF"
+  ],
+  "Rutherfordine": [
+   "RRUFF"
+  ],
+  "Rutile": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Rynersonite": [
+   "RRUFF"
+  ],
+  "SON68 Borosilicate glass": [
+   "ROD"
+  ],
+  "Sabinaite": [
+   "RRUFF"
+  ],
+  "Sabugalite": [
+   "RRUFF"
+  ],
+  "Sadanagaite": [
+   "RRUFF"
+  ],
+  "Safflorite": [
+   "RRUFF"
+  ],
+  "Sahamalite-(Ce)": [
+   "RRUFF"
+  ],
+  "Sahlinite": [
+   "RRUFF"
+  ],
+  "Sainfeldite": [
+   "RRUFF"
+  ],
+  "Sakhaite": [
+   "RRUFF"
+  ],
+  "Salammoniac": [
+   "RRUFF"
+  ],
+  "Saleeite": [
+   "RRUFF"
+  ],
+  "Salesite": [
+   "RRUFF"
+  ],
+  "Saltonseaite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Samarium (III) oxide": [
+   "ROD"
+  ],
+  "Samarskite-(Y)": [
+   "RRUFF"
+  ],
+  "Sampleite": [
+   "RRUFF"
+  ],
+  "Samsonite": [
+   "RRUFF"
+  ],
+  "Samuelsonite": [
+   "RRUFF"
+  ],
+  "Sanbornite": [
+   "RRUFF"
+  ],
+  "Saneroite": [
+   "RRUFF"
+  ],
+  "Sanidine": [
+   "RRUFF"
+  ],
+  "Santaclaraite": [
+   "RRUFF"
+  ],
+  "Santafeite": [
+   "RRUFF"
+  ],
+  "Sapphirine": [
+   "RRUFF"
+  ],
+  "Sarabauite": [
+   "RRUFF"
+  ],
+  "Sarcolite": [
+   "RRUFF"
+  ],
+  "Sarcopside": [
+   "RRUFF"
+  ],
+  "Sarkinite": [
+   "RRUFF"
+  ],
+  "Sarrochite": [
+   "RRUFF"
+  ],
+  "Sartorite": [
+   "RRUFF"
+  ],
+  "Sassolite": [
+   "RRUFF"
+  ],
+  "Satterlyite": [
+   "RRUFF"
+  ],
+  "Sazhinite-(La)": [
+   "RRUFF"
+  ],
+  "Scainiite": [
+   "RRUFF"
+  ],
+  "Scandia": [
+   "ROD"
+  ],
+  "Scawtite": [
+   "RRUFF"
+  ],
+  "Scenicite": [
+   "RRUFF"
+  ],
+  "Schafarzikite": [
+   "RRUFF"
+  ],
+  "Schaurteite": [
+   "RRUFF"
+  ],
+  "Scheelite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Schiavinatoite": [
+   "RRUFF"
+  ],
+  "Schieffelinite": [
+   "RRUFF"
+  ],
+  "Schindlerite": [
+   "RRUFF"
+  ],
+  "Schizolite": [
+   "RRUFF"
+  ],
+  "Schmiederite": [
+   "RRUFF"
+  ],
+  "Schmitterite": [
+   "RRUFF"
+  ],
+  "Schneiderhohnite": [
+   "RRUFF"
+  ],
+  "Schoepite": [
+   "RRUFF"
+  ],
+  "Scholzite": [
+   "RRUFF"
+  ],
+  "Schorl": [
+   "RRUFF"
+  ],
+  "Schorlomite": [
+   "RRUFF"
+  ],
+  "Schreibersite": [
+   "RRUFF"
+  ],
+  "Schrockingerite": [
+   "RRUFF"
+  ],
+  "Schuetteite": [
+   "RRUFF"
+  ],
+  "Schuilingite-(Nd)": [
+   "RRUFF"
+  ],
+  "Schulenbergite": [
+   "RRUFF"
+  ],
+  "Schultenite": [
+   "RRUFF"
+  ],
+  "Schumacherite": [
+   "RRUFF"
+  ],
+  "Schwartzembergite": [
+   "RRUFF"
+  ],
+  "Schwertmannite": [
+   "RRUFF"
+  ],
+  "Scolecite": [
+   "RRUFF"
+  ],
+  "Scorodite": [
+   "RRUFF"
+  ],
+  "Scorzalite": [
+   "RRUFF"
+  ],
+  "Scotlandite": [
+   "RRUFF"
+  ],
+  "Scottyite": [
+   "RRUFF"
+  ],
+  "Scrutinyite": [
+   "RRUFF"
+  ],
+  "Seaborgite": [
+   "RRUFF"
+  ],
+  "Searlesite": [
+   "RRUFF"
+  ],
+  "Seeligerite": [
+   "RRUFF"
+  ],
+  "Segelerite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Segerstromite": [
+   "RRUFF"
+  ],
+  "Segnitite": [
+   "RRUFF"
+  ],
+  "Seidozerite": [
+   "RRUFF"
+  ],
+  "Sekaninaite": [
+   "RRUFF"
+  ],
+  "Selenium": [
+   "RRUFF"
+  ],
+  "Seligmannite": [
+   "RRUFF"
+  ],
+  "Semseyite": [
+   "RRUFF"
+  ],
+  "Senaite": [
+   "RRUFF"
+  ],
+  "Senandorite": [
+   "RRUFF"
+  ],
+  "Senarmontite": [
+   "RRUFF"
+  ],
+  "Senegalite": [
+   "RRUFF"
+  ],
+  "Sengierite": [
+   "RRUFF"
+  ],
+  "Sepiolite": [
+   "RRUFF"
+  ],
+  "Serandite": [
+   "RRUFF"
+  ],
+  "Serendibite": [
+   "RRUFF"
+  ],
+  "Serpierite": [
+   "RRUFF"
+  ],
+  "Serrabrancaite": [
+   "RRUFF"
+  ],
+  "Sewardite": [
+   "RRUFF"
+  ],
+  "Shandite": [
+   "RRUFF"
+  ],
+  "Shannonite": [
+   "RRUFF"
+  ],
+  "Shattuckite": [
+   "RRUFF"
+  ],
+  "Shcherbakovite": [
+   "RRUFF"
+  ],
+  "Shcherbianite": [
+   "ROD"
+  ],
+  "Shenganfuite": [
+   "RRUFF"
+  ],
+  "Shibkovite": [
+   "RRUFF"
+  ],
+  "Shigaite": [
+   "RRUFF"
+  ],
+  "Shilovite": [
+   "RRUFF"
+  ],
+  "Shiranuiite": [
+   "RRUFF"
+  ],
+  "Shirozulite": [
+   "RRUFF"
+  ],
+  "Shkatulkalite": [
+   "RRUFF"
+  ],
+  "Shomiokite-(Y)": [
+   "RRUFF"
+  ],
+  "Shortite": [
+   "RRUFF"
+  ],
+  "Shuiskite-(Mg)": [
+   "RRUFF"
+  ],
+  "Si3N4-beta": [
+   "RRUFF"
+  ],
+  "Siderazot": [
+   "RRUFF"
+  ],
+  "Siderite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Sidwillite": [
+   "RRUFF"
+  ],
+  "Siegenite": [
+   "RRUFF"
+  ],
+  "Sieleckiite": [
+   "RRUFF"
+  ],
+  "Sigloite": [
+   "RRUFF"
+  ],
+  "Sildenafil citrate": [
+   "Adulterants_MISA"
+  ],
+  "Silicon": [
+   "RRUFF"
+  ],
+  "Siligiite": [
+   "RRUFF"
+  ],
+  "Sillimanite": [
+   "RRUFF"
+  ],
+  "Silver": [
+   "RRUFF"
+  ],
+  "Simmonsite": [
+   "RRUFF"
+  ],
+  "Simonellite": [
+   "RRUFF"
+  ],
+  "Simonkolleite": [
+   "RRUFF"
+  ],
+  "Simplotite": [
+   "RRUFF"
+  ],
+  "Simpsonite": [
+   "RRUFF"
+  ],
+  "Sincosite": [
+   "RRUFF"
+  ],
+  "Sinhalite": [
+   "RRUFF"
+  ],
+  "Sinkankasite": [
+   "RRUFF"
+  ],
+  "Sinoite": [
+   "RRUFF"
+  ],
+  "Skachaite": [
+   "RRUFF"
+  ],
+  "Sklodowskite": [
+   "RRUFF"
+  ],
+  "Skorpionite": [
+   "RRUFF"
+  ],
+  "Skutterudite": [
+   "RRUFF"
+  ],
+  "Slavikite": [
+   "RRUFF"
+  ],
+  "Smithite": [
+   "RRUFF"
+  ],
+  "Smithsonite": [
+   "RRUFF"
+  ],
+  "Sodalite": [
+   "RRUFF"
+  ],
+  "Soddyite": [
+   "RRUFF"
+  ],
+  "Sodium Nitrate": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Sodium acetate": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Sodium benzoate": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Sodium bicarbonate": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Sodium borohydride": [
+   "ROD"
+  ],
+  "Sodium dodecyl sulfate": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Sodium iodide": [
+   "ROD"
+  ],
+  "Sodium nitrate(III)": [
+   "ROD"
+  ],
+  "Sodium titanosilicate hydrate": [
+   "ROD"
+  ],
+  "Sofiite": [
+   "RRUFF"
+  ],
+  "Sogdianite": [
+   "RRUFF"
+  ],
+  "Sohngeite": [
+   "RRUFF"
+  ],
+  "Soluplus": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Sonolite": [
+   "RRUFF"
+  ],
+  "Sonoraite": [
+   "RRUFF"
+  ],
+  "Sorensenite": [
+   "RRUFF"
+  ],
+  "Spangolite": [
+   "RRUFF"
+  ],
+  "Spencerite": [
+   "RRUFF"
+  ],
+  "Sperlingite": [
+   "RRUFF"
+  ],
+  "Sperrylite": [
+   "RRUFF"
+  ],
+  "Spertiniite": [
+   "RRUFF"
+  ],
+  "Spessartine": [
+   "RRUFF"
+  ],
+  "Sphaerobismoite": [
+   "ROD"
+  ],
+  "Sphalerite": [
+   "RRUFF"
+  ],
+  "Spherocobaltite": [
+   "RRUFF"
+  ],
+  "Sphingomyelin": [
+   "RamanBioLib"
+  ],
+  "Spinel": [
+   "RRUFF"
+  ],
+  "Spiroffite": [
+   "RRUFF"
+  ],
+  "Spodumene": [
+   "RRUFF"
+  ],
+  "Spurrite": [
+   "RRUFF"
+  ],
+  "Srebrodolskite": [
+   "RRUFF"
+  ],
+  "Stanevansite": [
+   "RRUFF"
+  ],
+  "Stankeithite": [
+   "RRUFF"
+  ],
+  "Stannite": [
+   "RRUFF"
+  ],
+  "Starch": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Starkeyite": [
+   "RRUFF"
+  ],
+  "Staurolite": [
+   "RRUFF"
+  ],
+  "Steacyite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Stearic acid": [
+   "RamanBioLib"
+  ],
+  "Steenstrupine-(Ce)": [
+   "RRUFF"
+  ],
+  "Steiningerite": [
+   "RRUFF"
+  ],
+  "Steklite": [
+   "ROD"
+  ],
+  "Stellerite": [
+   "RRUFF"
+  ],
+  "Stenhuggarite": [
+   "RRUFF"
+  ],
+  "Stephanite": [
+   "RRUFF"
+  ],
+  "Sternbergite": [
+   "RRUFF"
+  ],
+  "Stevensite": [
+   "RRUFF"
+  ],
+  "Stewartite": [
+   "RRUFF"
+  ],
+  "Stibarsen": [
+   "RRUFF"
+  ],
+  "Stibiotantalite": [
+   "RRUFF"
+  ],
+  "Stibivanite": [
+   "RRUFF"
+  ],
+  "Stibnite": [
+   "RRUFF"
+  ],
+  "Stichtite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Stilbite-Ca": [
+   "RRUFF"
+  ],
+  "Stillwellite-(Ce)": [
+   "RRUFF"
+  ],
+  "Stilpnomelane": [
+   "RRUFF"
+  ],
+  "Stishovite": [
+   "RRUFF"
+  ],
+  "Stokesite": [
+   "RRUFF"
+  ],
+  "Stolzite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Stottite": [
+   "RRUFF"
+  ],
+  "Straczekite": [
+   "RRUFF"
+  ],
+  "Strakhovite": [
+   "RRUFF"
+  ],
+  "Strashimirite": [
+   "RRUFF"
+  ],
+  "Strelkinite": [
+   "RRUFF"
+  ],
+  "Strengite": [
+   "RRUFF"
+  ],
+  "Stringhamite": [
+   "RRUFF"
+  ],
+  "Stromeyerite": [
+   "RRUFF"
+  ],
+  "Strontianite": [
+   "RRUFF"
+  ],
+  "Strontiodresserite": [
+   "RRUFF"
+  ],
+  "Strontioginorite": [
+   "RRUFF"
+  ],
+  "Strontiohurlbutite": [
+   "RRUFF"
+  ],
+  "Strontiojoaquinite": [
+   "RRUFF"
+  ],
+  "Strontioruizite": [
+   "RRUFF"
+  ],
+  "Strontium Nitrate": [
+   "ROD"
+  ],
+  "Strunzite": [
+   "RRUFF"
+  ],
+  "Struvite": [
+   "RRUFF"
+  ],
+  "Stutzite": [
+   "RRUFF"
+  ],
+  "Succinic acid": [
+   "RamanBioLib"
+  ],
+  "Sucrose": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Suenoite": [
+   "RRUFF"
+  ],
+  "Sugarwhiteite": [
+   "RRUFF"
+  ],
+  "Sugilite": [
+   "RRUFF"
+  ],
+  "Sulfadoxine": [
+   "RRUFF"
+  ],
+  "Sulfatoredmondite": [
+   "RRUFF"
+  ],
+  "Sulfoborite": [
+   "RRUFF"
+  ],
+  "Sulphohalite": [
+   "RRUFF"
+  ],
+  "Sulphur": [
+   "RRUFF"
+  ],
+  "Sulvanite": [
+   "RRUFF"
+  ],
+  "Suolunite": [
+   "RRUFF"
+  ],
+  "Superoxide dismutases": [
+   "RamanBioLib"
+  ],
+  "Suredaite": [
+   "RRUFF"
+  ],
+  "Surite": [
+   "RRUFF"
+  ],
+  "Sursassite": [
+   "RRUFF"
+  ],
+  "Susannite": [
+   "RRUFF"
+  ],
+  "Sussexite": [
+   "RRUFF"
+  ],
+  "Suzukiite": [
+   "RRUFF"
+  ],
+  "Svabite": [
+   "RRUFF"
+  ],
+  "Svanbergite": [
+   "RRUFF"
+  ],
+  "Swedenborgite": [
+   "RRUFF"
+  ],
+  "Swinefordite": [
+   "RRUFF"
+  ],
+  "Sylvanite": [
+   "RRUFF"
+  ],
+  "Sylvite": [
+   "RRUFF"
+  ],
+  "Symplesite": [
+   "RRUFF"
+  ],
+  "Synadelphite": [
+   "RRUFF"
+  ],
+  "Synchysite-(Ce)": [
+   "RRUFF"
+  ],
+  "Synchysite-(Y)": [
+   "RRUFF"
+  ],
+  "Synephrine": [
+   "Adulterants_MISA"
+  ],
+  "Syngenite": [
+   "RRUFF"
+  ],
+  "Szaibelyite": [
+   "RRUFF"
+  ],
+  "Szenicsite": [
+   "RRUFF"
+  ],
+  "Szomolnokite": [
+   "RRUFF"
+  ],
+  "T-rna": [
+   "RamanBioLib"
+  ],
+  "TRISODIUM PHOSPHATE": [
+   "ROD"
+  ],
+  "Tadzhikite-(Ce)": [
+   "RRUFF"
+  ],
+  "Tainiolite": [
+   "RRUFF"
+  ],
+  "Taipingite-(CeCa)": [
+   "RRUFF"
+  ],
+  "Takedaite": [
+   "RRUFF"
+  ],
+  "Takeuchiite": [
+   "RRUFF"
+  ],
+  "Talc": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785",
+   "RRUFF"
+  ],
+  "Talmessite": [
+   "RRUFF"
+  ],
+  "Talnakhite": [
+   "RRUFF"
+  ],
+  "Tamarugite": [
+   "RRUFF"
+  ],
+  "Taneyamalite": [
+   "RRUFF"
+  ],
+  "Tangeite": [
+   "RRUFF"
+  ],
+  "Taniajacoite": [
+   "RRUFF"
+  ],
+  "Tantalite": [
+   "ROD"
+  ],
+  "Tantalite-(Fe)": [
+   "RRUFF"
+  ],
+  "Tantalite-(Mn)": [
+   "RRUFF"
+  ],
+  "Tapiaite": [
+   "RRUFF"
+  ],
+  "Tapiolite-(Fe)": [
+   "RRUFF"
+  ],
+  "Taramellite": [
+   "RRUFF"
+  ],
+  "Taramite": [
+   "RRUFF"
+  ],
+  "Tarbuttite": [
+   "RRUFF"
+  ],
+  "Tausonite": [
+   "RRUFF"
+  ],
+  "Tavorite": [
+   "RRUFF"
+  ],
+  "Tazzoliite": [
+   "RRUFF"
+  ],
+  "Teallite": [
+   "RRUFF"
+  ],
+  "Teineite": [
+   "RRUFF"
+  ],
+  "Telluric acid dihydrate": [
+   "ROD"
+  ],
+  "Tellurite": [
+   "RRUFF"
+  ],
+  "Tellurium": [
+   "RRUFF"
+  ],
+  "Tellurobismuthite": [
+   "RRUFF"
+  ],
+  "Tengerite-(Y)": [
+   "RRUFF"
+  ],
+  "Tennantite-(Fe)": [
+   "RRUFF"
+  ],
+  "Tennantite-(Ni)": [
+   "RRUFF"
+  ],
+  "Tennantite-(Zn)": [
+   "RRUFF"
+  ],
+  "Tenorite": [
+   "RRUFF"
+  ],
+  "Tephroite": [
+   "RRUFF"
+  ],
+  "Terlinguacreekite": [
+   "RRUFF"
+  ],
+  "Terlinguaite": [
+   "RRUFF"
+  ],
+  "Ternesite": [
+   "RRUFF"
+  ],
+  "Terrywallaceite": [
+   "RRUFF"
+  ],
+  "Tert-butanol": [
+   "API_figshare"
+  ],
+  "Tert-butyl methyl ether": [
+   "API_figshare"
+  ],
+  "Tetracalcium magnesium tetrairon(III) hexakis-phosphate tetrahydroxide dodecahydrate": [
+   "ROD"
+  ],
+  "Tetradymite": [
+   "RRUFF"
+  ],
+  "Tetrahedrite-(Ni)": [
+   "RRUFF"
+  ],
+  "Tetrahedrite-(Zn)": [
+   "RRUFF"
+  ],
+  "Tetrahydrofuran": [
+   "API_figshare"
+  ],
+  "Tetrawickmanite": [
+   "RRUFF"
+  ],
+  "Thallium(I) bromide": [
+   "ROD"
+  ],
+  "Thallium(I) chloride": [
+   "ROD"
+  ],
+  "Thaumasite": [
+   "RRUFF"
+  ],
+  "Thaumatin": [
+   "RamanBioLib"
+  ],
+  "Theisite": [
+   "RRUFF"
+  ],
+  "Thenardite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Theophrastite": [
+   "RRUFF"
+  ],
+  "Thiosildenafil": [
+   "Adulterants_MISA"
+  ],
+  "Thomasclarkite-(Y)": [
+   "RRUFF"
+  ],
+  "Thometzekite": [
+   "RRUFF"
+  ],
+  "Thomsenolite": [
+   "RRUFF"
+  ],
+  "Thomsonite-Ca": [
+   "RRUFF"
+  ],
+  "Thorianite": [
+   "RRUFF"
+  ],
+  "Thorite": [
+   "RRUFF"
+  ],
+  "Thorneite": [
+   "RRUFF"
+  ],
+  "Thortveitite": [
+   "RRUFF"
+  ],
+  "Thymine": [
+   "RamanBioLib"
+  ],
+  "Tiemannite": [
+   "RRUFF"
+  ],
+  "Tilasite": [
+   "RRUFF"
+  ],
+  "Tilleyite": [
+   "RRUFF"
+  ],
+  "Tin": [
+   "RRUFF"
+  ],
+  "Tinaksite": [
+   "RRUFF"
+  ],
+  "Tincalconite": [
+   "RRUFF"
+  ],
+  "Tinsleyite": [
+   "RRUFF"
+  ],
+  "Tinticite": [
+   "RRUFF"
+  ],
+  "Tintinaite": [
+   "RRUFF"
+  ],
+  "Tinzenite": [
+   "RRUFF"
+  ],
+  "Tiptopite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Tiragalloite": [
+   "RRUFF"
+  ],
+  "Tistarite": [
+   "RRUFF"
+  ],
+  "Titanite": [
+   "RRUFF"
+  ],
+  "Titanium dioxide anatase": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Titanowodginite": [
+   "RRUFF"
+  ],
+  "Titantaramellite": [
+   "RRUFF"
+  ],
+  "Tlapallite": [
+   "RRUFF"
+  ],
+  "Tobermorite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Tochilinite": [
+   "RRUFF"
+  ],
+  "Tocornalite": [
+   "RRUFF"
+  ],
+  "Todorokite": [
+   "RRUFF"
+  ],
+  "Tokkoite": [
+   "RRUFF"
+  ],
+  "Tolovkite": [
+   "RRUFF"
+  ],
+  "Toluene": [
+   "API_figshare"
+  ],
+  "Tombstoneite": [
+   "RRUFF"
+  ],
+  "Tomcampbellite": [
+   "RRUFF"
+  ],
+  "Tomichite": [
+   "RRUFF"
+  ],
+  "Topaz": [
+   "RRUFF"
+  ],
+  "Tourmaline": [
+   "RRUFF"
+  ],
+  "Tragacanth": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Traskite": [
+   "RRUFF"
+  ],
+  "Trattnerite": [
+   "RRUFF"
+  ],
+  "Trechmannite": [
+   "RRUFF"
+  ],
+  "Trehalose dihydrate": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Trembathite": [
+   "RRUFF"
+  ],
+  "Tremolite": [
+   "RRUFF"
+  ],
+  "Trevorite": [
+   "RRUFF"
+  ],
+  "Tri-11-eicosenoin": [
+   "RamanBioLib"
+  ],
+  "Triacetin": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Triarachidin": [
+   "RamanBioLib"
+  ],
+  "Tribehenin": [
+   "RamanBioLib"
+  ],
+  "Triberyllium dialuminium catena-silicate": [
+   "ROD"
+  ],
+  "Tricalcium phosphate": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Tricaprin": [
+   "RamanBioLib"
+  ],
+  "Tricaproin": [
+   "RamanBioLib"
+  ],
+  "Tricaprylin": [
+   "RamanBioLib"
+  ],
+  "Tridymite": [
+   "RRUFF"
+  ],
+  "Tridymite MC": [
+   "ROD"
+  ],
+  "Tridymite MC synthetic": [
+   "ROD"
+  ],
+  "Tridymite MX-1": [
+   "ROD"
+  ],
+  "Tridymite PO-10": [
+   "ROD"
+  ],
+  "Trielaidin": [
+   "RamanBioLib"
+  ],
+  "Trierucin": [
+   "RamanBioLib"
+  ],
+  "Trigonite": [
+   "RRUFF"
+  ],
+  "Trilaurin": [
+   "RamanBioLib"
+  ],
+  "Trilinolein": [
+   "RamanBioLib"
+  ],
+  "Trilinolenin": [
+   "RamanBioLib"
+  ],
+  "Trilithionite": [
+   "RRUFF"
+  ],
+  "Trimyristin": [
+   "RamanBioLib"
+  ],
+  "Trinitite": [
+   "RRUFF"
+  ],
+  "Triolein": [
+   "RamanBioLib"
+  ],
+  "Triosephosphate isomerase": [
+   "RamanBioLib"
+  ],
+  "Tripalmitin": [
+   "RamanBioLib"
+  ],
+  "Tripalmitolein": [
+   "RamanBioLib"
+  ],
+  "Tripetroselinin": [
+   "RamanBioLib"
+  ],
+  "Triphylite": [
+   "RRUFF"
+  ],
+  "Triplite": [
+   "RRUFF"
+  ],
+  "Triploidite": [
+   "RRUFF"
+  ],
+  "Tripuhyite": [
+   "RRUFF"
+  ],
+  "Tristearin": [
+   "RamanBioLib"
+  ],
+  "Tritomite-(Ce)": [
+   "RRUFF"
+  ],
+  "Troilite": [
+   "RRUFF"
+  ],
+  "Trolleite": [
+   "RRUFF"
+  ],
+  "Trona": [
+   "RRUFF"
+  ],
+  "Trypsin": [
+   "RamanBioLib"
+  ],
+  "Trypsin inhibitor": [
+   "RamanBioLib"
+  ],
+  "Trypsinogen": [
+   "RamanBioLib"
+  ],
+  "Tsaregorodtsevite": [
+   "RRUFF"
+  ],
+  "Tschermigite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Tschernichite": [
+   "RRUFF"
+  ],
+  "Tsepinite-Ca": [
+   "RRUFF"
+  ],
+  "Tsepinite-K": [
+   "RRUFF"
+  ],
+  "Tsepinite-Na": [
+   "RRUFF"
+  ],
+  "Tsumcorite": [
+   "RRUFF"
+  ],
+  "Tsumebite": [
+   "RRUFF"
+  ],
+  "Tsumgallite": [
+   "RRUFF"
+  ],
+  "Tsumoite": [
+   "RRUFF"
+  ],
+  "Tubulin": [
+   "RamanBioLib"
+  ],
+  "Tugarinovite": [
+   "RRUFF"
+  ],
+  "Tugtupite": [
+   "RRUFF"
+  ],
+  "Tuite": [
+   "RRUFF"
+  ],
+  "Tumchaite": [
+   "RRUFF"
+  ],
+  "Tundrite-(Ce)": [
+   "RRUFF"
+  ],
+  "Tundrite-(Nd)": [
+   "RRUFF"
+  ],
+  "Tunellite": [
+   "RRUFF"
+  ],
+  "Tungsten dioxide": [
+   "ROD"
+  ],
+  "Tungstenite": [
+   "RRUFF"
+  ],
+  "Tungstite": [
+   "RRUFF"
+  ],
+  "Tungusite": [
+   "RRUFF"
+  ],
+  "Tunisite": [
+   "RRUFF"
+  ],
+  "Tuperssuatsiaite": [
+   "RRUFF"
+  ],
+  "Turkestanite": [
+   "RRUFF"
+  ],
+  "Turneaureite": [
+   "RRUFF"
+  ],
+  "Turquoise": [
+   "RRUFF"
+  ],
+  "Turtmannite": [
+   "RRUFF"
+  ],
+  "Tuscanite": [
+   "RRUFF"
+  ],
+  "Tuzlaite": [
+   "RRUFF"
+  ],
+  "Tvalchrelidzeite": [
+   "RRUFF"
+  ],
+  "Tveitite-(Y)": [
+   "RRUFF"
+  ],
+  "Tweddillite": [
+   "RRUFF"
+  ],
+  "Tychite": [
+   "RRUFF"
+  ],
+  "Tyrolite": [
+   "RRUFF"
+  ],
+  "Tyrrellite": [
+   "RRUFF"
+  ],
+  "Tyuyamunite": [
+   "RRUFF"
+  ],
+  "Ubiquitin": [
+   "RamanBioLib"
+  ],
+  "Uchucchacuaite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Ulexite": [
+   "RRUFF"
+  ],
+  "Ullmannite": [
+   "RRUFF"
+  ],
+  "Ulrichite": [
+   "RRUFF"
+  ],
+  "Umangite": [
+   "RRUFF"
+  ],
+  "Umohoite": [
+   "RRUFF"
+  ],
+  "Unknown": [
+   "RRUFF"
+  ],
+  "Uracil": [
+   "RamanBioLib"
+  ],
+  "Uralborite": [
+   "RRUFF"
+  ],
+  "Uralolite": [
+   "RRUFF"
+  ],
+  "Uramarsite": [
+   "RRUFF"
+  ],
+  "Uraninite": [
+   "RRUFF"
+  ],
+  "Uranoclite": [
+   "RRUFF"
+  ],
+  "Uranophane": [
+   "RRUFF"
+  ],
+  "Uranopilite": [
+   "RRUFF"
+  ],
+  "Uroxite": [
+   "RRUFF"
+  ],
+  "Urusovite": [
+   "RRUFF"
+  ],
+  "Ushkovite": [
+   "RRUFF"
+  ],
+  "Ussingite": [
+   "RRUFF"
+  ],
+  "Utahite": [
+   "RRUFF"
+  ],
+  "Uvarovite": [
+   "RRUFF"
+  ],
+  "Uzonite": [
+   "RRUFF"
+  ],
+  "Vaccenic acid": [
+   "RamanBioLib"
+  ],
+  "Vaesite": [
+   "RRUFF"
+  ],
+  "Valentinite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Valleriite": [
+   "RRUFF"
+  ],
+  "Vanadinite": [
+   "RRUFF"
+  ],
+  "Vanadiocarpholite": [
+   "RRUFF"
+  ],
+  "Vanadium (IV) oxide": [
+   "ROD"
+  ],
+  "Vanalite": [
+   "RRUFF"
+  ],
+  "Vandenbrandeite": [
+   "RRUFF"
+  ],
+  "Vandendriesscheite": [
+   "RRUFF"
+  ],
+  "Vandermeerscheite": [
+   "RRUFF"
+  ],
+  "Vantasselite": [
+   "RRUFF"
+  ],
+  "Vanuralite": [
+   "RRUFF"
+  ],
+  "Vardenafil": [
+   "Adulterants_MISA"
+  ],
+  "Varennesite": [
+   "RRUFF"
+  ],
+  "Variscite": [
+   "RRUFF"
+  ],
+  "Varulite": [
+   "RRUFF"
+  ],
+  "Vasilite": [
+   "RRUFF"
+  ],
+  "Vastmanlandite-(Ce)": [
+   "RRUFF"
+  ],
+  "Vauquelinite": [
+   "RRUFF"
+  ],
+  "Vauxite": [
+   "RRUFF"
+  ],
+  "Vayrynenite": [
+   "RRUFF"
+  ],
+  "Veatchite": [
+   "RRUFF"
+  ],
+  "Veenite": [
+   "RRUFF"
+  ],
+  "Vergasovaite": [
+   "RRUFF"
+  ],
+  "Vermiculite": [
+   "RRUFF"
+  ],
+  "Vernadite": [
+   "RRUFF"
+  ],
+  "Verplanckite": [
+   "RRUFF"
+  ],
+  "Vertumnite": [
+   "RRUFF"
+  ],
+  "Vesignieite": [
+   "RRUFF"
+  ],
+  "Vesuvianite": [
+   "RRUFF"
+  ],
+  "Veszelyite": [
+   "RRUFF"
+  ],
+  "Vigezzite": [
+   "RRUFF"
+  ],
+  "Viitaniemiite": [
+   "RRUFF"
+  ],
+  "Villiaumite": [
+   "RRUFF"
+  ],
+  "Vinpocetine": [
+   "Adulterants_MISA"
+  ],
+  "Violarite": [
+   "RRUFF"
+  ],
+  "Virgilluethite": [
+   "RRUFF"
+  ],
+  "Viseite": [
+   "RRUFF"
+  ],
+  "Vishnevite": [
+   "RRUFF"
+  ],
+  "Vismirnovite": [
+   "RRUFF"
+  ],
+  "Vistepite": [
+   "RRUFF"
+  ],
+  "Vitreous silica": [
+   "ROD"
+  ],
+  "Vivianite": [
+   "RRUFF"
+  ],
+  "Vladimirite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Vladimirivanovite": [
+   "RRUFF"
+  ],
+  "Vlasovite": [
+   "RRUFF"
+  ],
+  "Vlodavetsite": [
+   "RRUFF"
+  ],
+  "Voglite": [
+   "RRUFF"
+  ],
+  "Volaschioite": [
+   "RRUFF"
+  ],
+  "Volborthite": [
+   "RRUFF"
+  ],
+  "Volkovskite": [
+   "RRUFF"
+  ],
+  "Voltaite": [
+   "RRUFF"
+  ],
+  "Vonsenite": [
+   "RRUFF"
+  ],
+  "Vuagnatite": [
+   "RRUFF"
+  ],
+  "Vuonnemite": [
+   "RRUFF"
+  ],
+  "Vuoriyarvite": [
+   "ROD"
+  ],
+  "Vuoriyarvite-K": [
+   "RRUFF"
+  ],
+  "Wadeite": [
+   "RRUFF"
+  ],
+  "Wadsleyite": [
+   "RRUFF"
+  ],
+  "Wagnerite": [
+   "RRUFF"
+  ],
+  "Waimirite-(Y)": [
+   "RRUFF"
+  ],
+  "Wairakite": [
+   "RRUFF"
+  ],
+  "Wakabayashilite": [
+   "RRUFF"
+  ],
+  "Wakefieldite-(Ce)": [
+   "RRUFF"
+  ],
+  "Walpurgite": [
+   "RRUFF"
+  ],
+  "Walstromite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Wangdaodeite": [
+   "RRUFF"
+  ],
+  "Wangkuirenite": [
+   "RRUFF"
+  ],
+  "Wardite": [
+   "RRUFF"
+  ],
+  "Warikahnite": [
+   "RRUFF"
+  ],
+  "Warwickite": [
+   "RRUFF"
+  ],
+  "Wattersite": [
+   "RRUFF"
+  ],
+  "Wavellite": [
+   "RRUFF"
+  ],
+  "Waylandite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Weddellite": [
+   "RRUFF"
+  ],
+  "Weeksite": [
+   "RRUFF"
+  ],
+  "Weloganite": [
+   "RRUFF"
+  ],
+  "Wendwilsonite": [
+   "RRUFF"
+  ],
+  "Wenlanzhangite-(Y)": [
+   "RRUFF"
+  ],
+  "Wermlandite": [
+   "RRUFF"
+  ],
+  "Wernerbaurite": [
+   "RRUFF"
+  ],
+  "Wesselsite": [
+   "RRUFF"
+  ],
+  "Westerveldite": [
+   "RRUFF"
+  ],
+  "Wheatleyite": [
+   "RRUFF"
+  ],
+  "Wheatstarch": [
+   "RRUFF"
+  ],
+  "Whelanite": [
+   "RRUFF"
+  ],
+  "Wherryite": [
+   "RRUFF"
+  ],
+  "Whewellite": [
+   "RRUFF"
+  ],
+  "Whiteite-(CaFeMg)": [
+   "RRUFF"
+  ],
+  "Whiteite-(CaMnMg)": [
+   "RRUFF"
+  ],
+  "Whiteite-(CaMnMn)": [
+   "ROD"
+  ],
+  "Whitlockite": [
+   "RRUFF"
+  ],
+  "Whitmoreite": [
+   "RRUFF"
+  ],
+  "Wickenburgite": [
+   "RRUFF"
+  ],
+  "Wickmanite": [
+   "RRUFF"
+  ],
+  "Wicksite": [
+   "RRUFF"
+  ],
+  "Widenmannite": [
+   "RRUFF"
+  ],
+  "Wightmanite": [
+   "RRUFF"
+  ],
+  "Wilancookite": [
+   "RRUFF"
+  ],
+  "Wilhelmkleinite": [
+   "RRUFF"
+  ],
+  "Wilkinsonite": [
+   "RRUFF"
+  ],
+  "Willemite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Willemseite": [
+   "RRUFF"
+  ],
+  "Willhendersonite": [
+   "RRUFF"
+  ],
+  "Wiluite": [
+   "RRUFF"
+  ],
+  "Winchite": [
+   "RRUFF"
+  ],
+  "Wiserite": [
+   "RRUFF"
+  ],
+  "Witherite": [
+   "RRUFF"
+  ],
+  "Wittichenite": [
+   "RRUFF"
+  ],
+  "Wodginite": [
+   "RRUFF"
+  ],
+  "Wohlerite": [
+   "RRUFF"
+  ],
+  "Wolfeite": [
+   "RRUFF"
+  ],
+  "Wollastonite": [
+   "RRUFF"
+  ],
+  "Wolsendorfite": [
+   "RRUFF"
+  ],
+  "Woodhouseite": [
+   "RRUFF"
+  ],
+  "Woodwardite": [
+   "RRUFF"
+  ],
+  "Wooldridgeite": [
+   "RRUFF"
+  ],
+  "Wulfenite": [
+   "RRUFF"
+  ],
+  "Wupatkiite": [
+   "RRUFF"
+  ],
+  "Wurtzite": [
+   "RRUFF"
+  ],
+  "WyartiteII": [
+   "RRUFF"
+  ],
+  "Xanthoconite": [
+   "RRUFF"
+  ],
+  "Xanthoxenite": [
+   "RRUFF"
+  ],
+  "Xenotime-(Gd)": [
+   "RRUFF"
+  ],
+  "Xenotime-(Y)": [
+   "RRUFF"
+  ],
+  "Xocomecatlite": [
+   "RRUFF"
+  ],
+  "Xonotlite": [
+   "RRUFF"
+  ],
+  "Xylanase": [
+   "RamanBioLib"
+  ],
+  "Xylitol": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Yangite": [
+   "RRUFF"
+  ],
+  "Yanomamite": [
+   "RRUFF"
+  ],
+  "Yarrowite": [
+   "RRUFF"
+  ],
+  "Yeatmanite": [
+   "RRUFF"
+  ],
+  "Yedlinite": [
+   "RRUFF"
+  ],
+  "Yellowcatite": [
+   "RRUFF"
+  ],
+  "Yingjiangite": [
+   "RRUFF"
+  ],
+  "Yoderite": [
+   "RRUFF"
+  ],
+  "Yofortierite": [
+   "RRUFF"
+  ],
+  "Yoshimuraite": [
+   "RRUFF"
+  ],
+  "Ytterbia": [
+   "ROD"
+  ],
+  "Yttriaite": [
+   "ROD"
+  ],
+  "Yttriumaluminumgarnet": [
+   "RRUFF"
+  ],
+  "Yttrotantalite-(Y)": [
+   "RRUFF"
+  ],
+  "Yttrotungstite-(Y)": [
+   "RRUFF"
+  ],
+  "Yuanfuliite": [
+   "RRUFF"
+  ],
+  "Yugawaralite": [
+   "RRUFF"
+  ],
+  "Yukonite": [
+   "RRUFF"
+  ],
+  "Yuksporite": [
+   "RRUFF"
+  ],
+  "Yuzuxiangite": [
+   "RRUFF"
+  ],
+  "Yvonite": [
+   "RRUFF"
+  ],
+  "Zabuyelite": [
+   "RRUFF"
+  ],
+  "Zaccagnaite": [
+   "ROD"
+  ],
+  "Zaccariniite": [
+   "RRUFF"
+  ],
+  "Zalesiite": [
+   "RRUFF"
+  ],
+  "Zanazziite": [
+   "RRUFF"
+  ],
+  "Zaratite": [
+   "RRUFF"
+  ],
+  "Zavaritskite": [
+   "RRUFF"
+  ],
+  "Zein": [
+   "Excipients_FT-Raman",
+   "Excipients_LF-785"
+  ],
+  "Zektzerite": [
+   "RRUFF"
+  ],
+  "Zellerite": [
+   "RRUFF"
+  ],
+  "Zemannite": [
+   "RRUFF"
+  ],
+  "Zeophyllite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Zhanghuifenite": [
+   "RRUFF"
+  ],
+  "Zharchikhite": [
+   "RRUFF"
+  ],
+  "Zhenruite": [
+   "RRUFF"
+  ],
+  "Zheshengite": [
+   "RRUFF"
+  ],
+  "Ziesite": [
+   "RRUFF"
+  ],
+  "Zigrasite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Zinc": [
+   "RRUFF"
+  ],
+  "Zinc bromide": [
+   "ROD"
+  ],
+  "Zincite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Zincobotryogen": [
+   "ROD"
+  ],
+  "Zincochenite": [
+   "RRUFF"
+  ],
+  "Zincocopiapite": [
+   "RRUFF"
+  ],
+  "Zincolibethenite": [
+   "RRUFF"
+  ],
+  "Zincolivenite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Zincorietveldite": [
+   "RRUFF"
+  ],
+  "Zincorinmanite-(Zn)": [
+   "RRUFF"
+  ],
+  "Zincroselite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Zinkenite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Zinnwaldite": [
+   "RRUFF"
+  ],
+  "Zircon": [
+   "RRUFF"
+  ],
+  "Zirconia": [
+   "ROD"
+  ],
+  "Zirconium oxide": [
+   "ROD"
+  ],
+  "Zirkelite": [
+   "RRUFF"
+  ],
+  "Zirsilite-(Ce)": [
+   "RRUFF"
+  ],
+  "Znucalite": [
+   "RRUFF"
+  ],
+  "Zoisite": [
+   "RRUFF"
+  ],
+  "Zoisite-(Pb)": [
+   "RRUFF"
+  ],
+  "Zorite": [
+   "RRUFF"
+  ],
+  "Zunyite": [
+   "RRUFF"
+  ],
+  "Zussmanite": [
+   "RRUFF"
+  ],
+  "Zwieselite": [
+   "ROD",
+   "RRUFF"
+  ],
+  "Zykaite": [
+   "RRUFF"
+  ],
+  "\u0391-chymotrypsinogen a (type ii)": [
+   "RamanBioLib"
+  ],
+  "\u0391-linolenic acid": [
+   "RamanBioLib"
+  ],
+  "\u0392-carotene": [
+   "RamanBioLib"
+  ],
+  "\u0392-d-glucose": [
+   "RamanBioLib"
+  ]
+ },
+ "settings": {
+  "public_only": false,
+  "epochs": 100,
+  "per_class": 6,
+  "hidden": 768,
+  "no_dtu": false
+ },
+ "validation": {
+  "val_instrument_like_top1": 0.5476252951981108,
+  "val_instrument_like_top5": 0.7105746523222252,
+  "val_clean_top1": 0.6762004723169772,
+  "val_clean_top5": 0.8079244292836526
+ },
+ "history": [
+  {
+   "epoch": 5,
+   "loss": 5.050227491304675,
+   "val_top1": 0.31920755707163473,
+   "val_top5": 0.481763316714773
+  },
+  {
+   "epoch": 10,
+   "loss": 3.2574368276966617,
+   "val_top1": 0.4039622146418263,
+   "val_top5": 0.5658619784833377
+  },
+  {
+   "epoch": 15,
+   "loss": 2.6827958757404415,
+   "val_top1": 0.4332196273943847,
+   "val_top5": 0.5963001836788244
+  },
+  {
+   "epoch": 20,
+   "loss": 2.32397398285583,
+   "val_top1": 0.45355549724481764,
+   "val_top5": 0.6192600367357649
+  },
+  {
+   "epoch": 25,
+   "loss": 2.122778634400943,
+   "val_top1": 0.4657570191550774,
+   "val_top5": 0.6365783258987142
+  },
+  {
+   "epoch": 30,
+   "loss": 1.9478634747990802,
+   "val_top1": 0.4822881133560745,
+   "val_top5": 0.6504854368932039
+  },
+  {
+   "epoch": 35,
+   "loss": 1.807565816438515,
+   "val_top1": 0.4900288638152716,
+   "val_top5": 0.6605877722382577
+  },
+  {
+   "epoch": 40,
+   "loss": 1.7384162263148646,
+   "val_top1": 0.4965888218315403,
+   "val_top5": 0.6671477302545263
+  },
+  {
+   "epoch": 45,
+   "loss": 1.6474087439187952,
+   "val_top1": 0.5064287588559433,
+   "val_top5": 0.6729204933088428
+  },
+  {
+   "epoch": 50,
+   "loss": 1.5743193545955823,
+   "val_top1": 0.5122015219102598,
+   "val_top5": 0.6823668328522697
+  },
+  {
+   "epoch": 55,
+   "loss": 1.522972494010301,
+   "val_top1": 0.5116767252689582,
+   "val_top5": 0.6827604303332458
+  },
+  {
+   "epoch": 60,
+   "loss": 1.4739140190717388,
+   "val_top1": 0.5175806874836001,
+   "val_top5": 0.6869588034636578
+  },
+  {
+   "epoch": 65,
+   "loss": 1.430090171915378,
+   "val_top1": 0.523878247179218,
+   "val_top5": 0.6894515875098399
+  },
+  {
+   "epoch": 70,
+   "loss": 1.3756610186797222,
+   "val_top1": 0.5305694043558121,
+   "val_top5": 0.6948307530831803
+  },
+  {
+   "epoch": 75,
+   "loss": 1.3480371914026927,
+   "val_top1": 0.5278142219889793,
+   "val_top5": 0.6946995539228549
+  },
+  {
+   "epoch": 80,
+   "loss": 1.306955804854083,
+   "val_top1": 0.5335869850432957,
+   "val_top5": 0.7027027027027027
+  },
+  {
+   "epoch": 85,
+   "loss": 1.2768792134852498,
+   "val_top1": 0.5330621884019943,
+   "val_top5": 0.7020467069010758
+  },
+  {
+   "epoch": 90,
+   "loss": 1.276091977911249,
+   "val_top1": 0.5358173707688271,
+   "val_top5": 0.7090002623983207
+  },
+  {
+   "epoch": 95,
+   "loss": 1.237662407323139,
+   "val_top1": 0.5414589346628181,
+   "val_top5": 0.7065074783521386
+  },
+  {
+   "epoch": 100,
+   "loss": 1.2230077371031716,
+   "val_top1": 0.5476252951981108,
+   "val_top5": 0.7105746523222252
+  }
+ ],
+ "min_confidence": 0.3102385699748993,
+ "min_similarity": 0.21419965028762816,
+ "train_seconds": 807
+}

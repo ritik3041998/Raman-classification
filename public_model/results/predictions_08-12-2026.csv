@@ -1,0 +1,4 @@
+Test_No,prediction,confidence,similarity,top3,library_search_top3
+1,Pyrargyrite,0.4106,0.3119,"Pyrargyrite 41.1%, Domeykite 32.7%, Aegirine-augite 3.1%","Diopside (0.346), Glaucodot (0.319), Hedenbergite (0.313)"
+100,Unknown,0.2748,0.1943,"Germanite 27.5%, Boulangerite 15.7%, Lepidocrocite 11.8%","Scawtite (0.4), Walstromite (0.398), Pectolite (0.391)"
+200,DTU organic #94,0.5533,0.5573,"DTU organic #94 55.3%, Clinofergusonite-(Y) 14.8%, DTU organic #277 11.5%","Malayaite (0.575), DTU organic #94 (0.557), DTU organic #277 (0.473)"

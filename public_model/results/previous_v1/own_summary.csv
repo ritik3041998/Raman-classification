@@ -1,0 +1,18 @@
+chemical,group,scans,final_unknown,final_no_signal,final_wrong,most_common_other_answers,model_top1_acc,model_top3_acc,library_search_top1_acc,library_search_top3_acc,final_correct
+DMSO,in public library,85,0.247,,0.153,Serandite (2); Willemseite (2); Chalcopyrite (2),0.624,0.800,0.000,0.035,0.600
+No signal,in public library,67,0.015,,0.000,,0.985,0.985,0.000,0.000,0.985
+Paracetamol,in public library,50,0.060,,0.000,,0.940,0.940,0.940,0.940,0.940
+Potassium Dichromate,in public library,68,0.000,,0.000,,1.000,1.000,0.868,1.000,1.000
+Potassium Nitrate,in public library,74,0.446,,0.216,Cerussite (7); Caesium nitrate (6); Behoite (1),0.486,0.784,0.635,0.919,0.338
+Sodium Nitrate,in public library,88,0.795,,0.193,Ba H2 O2 (10); Iquiqueite (2); DTU organic #216 (1),0.011,0.057,0.273,0.318,0.011
+Ammonium Nitrate,not in public library,85,0.141,0.000,0.859,Rouaite (70); Sodium bicarbonate (1); Caesium carbonate (1),,,,,
+Camphor,not in public library,89,0.427,0.000,0.573,Seeligerite (17); Tourmaline (5); Thorneite (3),,,,,
+DNT,not in public library,79,0.937,0.000,0.063,Marcasite (1); L-tyrosine (1); Cotunnite (1),,,,,
+Napthalene,not in public library,84,0.012,0.000,0.988,"1,3-Dimethyl-2-imidazolidinone (82); Argutite (1)",,,,,
+PNBA,not in public library,71,0.070,0.000,0.930,Jasmundite (53); Zirconia (5); Gahnite (3),,,,,
+Potassium Chlorate,not in public library,123,0.878,0.000,0.122,Tourmaline (4); Jadeite (2); Paragonite (1),,,,,
+RDX,not in public library,103,0.282,0.000,0.718,Hubnerite (34); Jeanbandyite (11); Argutite (6),,,,,
+TNB,not in public library,90,0.056,0.000,0.944,DTU organic #94 (77); DTU organic #277 (6); DTU organic #44 (1),,,,,
+TNT,not in public library,90,0.622,0.000,0.378,Asbecasite (20); Thomasclarkite-(Y) (5); DTU organic #70 (3),,,,,
+Urea,not in public library,100,0.590,0.000,0.410,DTU organic #247 (15); Zircon (9); Minyulite (4),,,,,
+Zinc,no Raman spectrum,106,0.934,0.000,0.066,Eirikite (1); Cuprite (1); Arsenopyrite (1),,,,,

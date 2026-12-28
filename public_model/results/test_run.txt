@@ -1,0 +1,66 @@
+
+Model: 3290 classes, trained on public data + our empty-holder scans
+3 network(s). A chemical is named if confidence >= 0.80, similarity >= 0.00 and (library search agrees or confidence >= 0.95); unnamed public compounds -> Unknown
+
+CHEMICALS IN THE PUBLIC LIBRARY (the model should name them)
+            chemical  scans model top1 model top3 libsearch top1 libsearch top3 final correct final Unknown final wrong other answers
+                DMSO     85        60%        78%             0%             4%            4%           96%          0%              
+           No signal     67        99%        99%             0%             0%           99%            1%          0%              
+         Paracetamol     50        94%        96%            94%            94%           94%            6%          0%              
+Potassium Dichromate     68       100%       100%            87%           100%           99%            1%          0%              
+   Potassium Nitrate     74        65%        85%            64%            92%            0%          100%          0%              
+      Sodium Nitrate     88         2%        10%            27%            32%            0%          100%          0%              
+
+  all 365 chemical scans (No signal not counted): model top1 59%, top3 70%, library search top1 48%; final answer: correct 32%, Unknown 68%, wrong 0%
+
+CHEMICALS NOT IN THE PUBLIC LIBRARY (right answer: Unknown)
+          chemical  scans Unknown No signal named (wrong)                         names given
+  Ammonium Nitrate     85     85%        0%           15%                        Rouaite (13)
+           Camphor     89     99%        0%            1%                       Germanite (1)
+               DNT     79    100%        0%            0%                                    
+        Napthalene     84     88%        0%           12% 1,3-Dimethyl-2-imidazolidinone (10)
+              PNBA     71     99%        0%            1%                      Jasmundite (1)
+Potassium Chlorate    123    100%        0%            0%                                    
+               RDX    103     99%        0%            1%                      Vuonnemite (1)
+               TNB     90    100%        0%            0%                                    
+               TNT     90     98%        0%            2%                  Rodalquilarite (2)
+              Urea    100    100%        0%            0%                                    
+
+  all 914 scans: Unknown 97%, No signal 0%, wrongly named 3%
+
+NO RAMAN SPECTRUM (metals; expected answer: No signal or Unknown)
+  Zinc: 106 scans -> Unknown 100%
+
+THRESHOLD TRADE-OFF (other confidence thresholds; similarity threshold kept at 0.00; confidence needed without library agreement: max(threshold, 0.95))
+  min confidence | library chemicals named correctly | non-library chemicals wrongly named
+            0.10 |                               46% |                                26%
+            0.20 |                               45% |                                23%
+            0.30 |                               43% |                                16%
+            0.40 |                               41% |                                12%
+            0.50 |                               37% |                                 9%
+            0.60 |                               34% |                                 7%
+            0.70 |                               33% |                                 5%
+            0.80 |                               32% |                                 3%   <- model setting
+            0.90 |                               32% |                                 1%
+            0.95 |                               19% |                                 1%
+
+COMPARED WITH THE FIRST MODEL (results/previous_v1): old -> new
+  chemical                  final correct          Unknown    wrongly named
+  DMSO                          60% -> 4%       25% -> 96%        15% -> 0%
+  Paracetamol                  94% -> 94%         6% -> 6%         0% -> 0%
+  Potassium Dichromate        100% -> 99%         0% -> 1%         0% -> 0%
+  Potassium Nitrate             34% -> 0%      45% -> 100%        22% -> 0%
+  Sodium Nitrate                 1% -> 0%      80% -> 100%        19% -> 0%
+  Ammonium Nitrate                              14% -> 85%       86% -> 15%
+  Camphor                                       43% -> 99%        57% -> 1%
+  DNT                                          94% -> 100%         6% -> 0%
+  Napthalene                                     1% -> 88%       99% -> 12%
+  PNBA                                           7% -> 99%        93% -> 1%
+  Potassium Chlorate                           88% -> 100%        12% -> 0%
+  RDX                                           28% -> 99%        72% -> 1%
+  TNB                                           6% -> 100%        94% -> 0%
+  TNT                                           62% -> 98%        38% -> 2%
+  Urea                                         59% -> 100%        41% -> 0%
+  Zinc                                         93% -> 100%         7% -> 0%
+
+Saved in C:\Users\Ritik Madhasia\OneDrive\Desktop\Raman_classification\public_model\results: own_predictions.csv, own_summary.csv, own_threshold_sweep.csv, own_confusion.png

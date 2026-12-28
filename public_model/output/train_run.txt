@@ -1,0 +1,8 @@
+Empty-holder scans used as instrument background: 67 (sessions: 08-12-2026, 11-12-2026, 2026-12-10)
+Public spectra: 32330, classes: 3290 (377 of them unnamed DTU compounds)
+Calibration network: trains on 21167 spectra; held out: 6407 spectra of trained chemicals, 493 chemicals hidden completely
+Training 4 networks in parallel (100 epochs each, 3 threads each); progress in C:\Users\Ritik Madhasia\OneDrive\Desktop\Raman_classification\public_model\output\logs
+  trained (1258s)
+Public validation (calibration network): {'val_instrument_like_top1': 0.551, 'val_instrument_like_top5': 0.7, 'val_clean_top1': 0.677, 'val_clean_top5': 0.798, 'calibrated_known_correct': 0.176, 'calibrated_known_wrong': 0.027, 'calibrated_unseen_named': 0.098}
+Unknown rule: confidence >= 0.8, similarity >= 0.0, and (library search agrees or confidence >= 0.95)
+Saved C:\Users\Ritik Madhasia\OneDrive\Desktop\Raman_classification\public_model\output\public_model.joblib  (1278s)

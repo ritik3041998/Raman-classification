@@ -1,8 +1,8 @@
 # Raman Chemical Classification
 
-Classifies Raman spectra (785 nm instrument) into eleven chemicals:
-**Ammonium Nitrate, DMSO, Napthalene, PNBA, Paracetamol, Potassium Dichromate,
-RDX, Sodium Nitrate, TNB, TNT, Urea**. Spectra that
+Classifies Raman spectra (785 nm instrument) into thirteen chemicals:
+**Ammonium Nitrate, Camphor, DMSO, Napthalene, PNBA, Paracetamol, Potassium
+Dichromate, Potassium Nitrate, RDX, Sodium Nitrate, TNB, TNT, Urea**. Spectra that
 match none of them, or are too weak to confirm, are reported as **Unknown**;
 empty measurements (nothing under the laser) as **No signal**. Every result
 also gives the **top 3** most likely classes with their probability in percent,
@@ -11,6 +11,38 @@ so an Unknown result still shows the best guesses.
 The trained model is a single ONNX file, `models/raman_model.onnx`. It takes a
 raw spectrum (3594 intensity values) and returns the chemical name. All
 preprocessing is inside the model, so the device software only passes the array.
+
+A second, separate model in [`public_model/`](public_model/README.md) is
+trained only on **public** Raman datasets (3,290 chemicals) and tested on our
+scans; see [General model trained on public data](#general-model-trained-on-public-data-public_model).
+
+## Quick reference: which command to run
+
+Run in a terminal from the project folder (`cd "C:\Users\Ritik Madhasia\OneDrive\Desktop\Raman_classification"`).
+
+**Main model (our 13 chemicals, ONNX; ready to use, no training needed):**
+
+| Task | Command |
+|---|---|
+| Predict every scan of a session | `python predict.py raw_data/08-12-2026/intensity.csv results/predictions.csv` |
+| Predict one scan | `python predict.py --test-no 13 --file raw_data/08-12-2026/intensity.csv` |
+| Predict on every scan, compared with the previous model | `python prediction_report.py` |
+| Retrain after adding a session folder | `python retrain.py` |
+
+**Public-data model (`public_model/`; train once, ~25 min, because the
+160 MB model file is too large for GitHub):**
+
+| Task | Command |
+|---|---|
+| Train (once, and after adding public data) | `cd public_model` then `python train_public.py` |
+| Predict every scan of a session | `python predict_public.py ../raw_data/08-12-2026` |
+| Predict some scans | `python predict_public.py ../raw_data/08-12-2026 --test-no 13 14` |
+| Test on all our labelled scans | `python test_on_own_data.py` |
+
+The main model is the one to use for our chemicals (91 % correct on held-out
+test scans, never a wrong chemical). The public-data model recognises
+thousands of other chemicals, but of ours only the five listed in
+[Common chemicals](#common-chemicals-public-training-data-and-our-test-data).
 
 ## Step by step: from new data to prediction
 
@@ -105,8 +137,17 @@ Look for these lines:
 | `Test accuracy (ONNX): ...` | accuracy on the test scans |
 | `Classes (N): ...` and `NEW compared with the previous model: ...` | the model's chemicals, and which were just added |
 | `PASS` then `DONE` | the new model works |
+| `ValueError: the same spectra are in more than one session folder` | a session was copied twice (e.g. once with corrected labels, once with the instrument's); keep the corrected one, move the other out of `raw_data/` |
+| `UserWarning: session folder X: main.csv's Date column says ...` | the folder name and the dates inside `main.csv` differ; check the folder name |
+
+The last part, `prediction_report.py`, prints how the model predicts every
+scan: per chemical and per session on the held-out test scans (the honest
+figure), compared with the previous model, plus what it answers for the
+rejected scans. Run it on its own any time: `python prediction_report.py`.
 
 Details: `data/rejected.csv` (each rejected scan and why),
+`results/prediction_analysis.csv` (every scan: prediction, top 3, outcome),
+`results/prediction_summary.csv`,
 `results/test_predictions.csv`, `results/confusion_matrix.png`,
 `results/signal_quality.csv` / `.png` (weak or noisy chemicals: re-measure
 those not marked "good").
@@ -185,14 +226,68 @@ cell in `Chemical_Name` stops with an error naming the file and Test_No; a
 different Raman shift axis (instrument recalibrated) stops with an error,
 since the model needs one axis.
 
+## General model trained on public data (`public_model/`)
+
+A separate model, kept apart from the main pipeline (it changes none of the
+files above). It is trained **only on public Raman datasets**
+(`public_raman_data/`: RRUFF, Raman Open Database, API compounds, excipients,
+NIST drugs, biomolecules, ...; 32,330 spectra of 3,290 chemicals) and tested
+on **all our scans**, none of which it saw in training. Full details:
+[`public_model/README.md`](public_model/README.md).
+
+`public_raman_data/` (1.9 GB) is not in git: download it again from the
+sources listed in `public_model/README.md`, or copy the folder from the
+project PC, then run `python train_public.py` in `public_model/`.
+
+### Common chemicals (public training data and our test data)
+
+Only these chemicals are in **both** the public data and our scans:
+
+| # | Our chemical | Name in the public data | Public spectra (training) | Our scans (test) |
+|---|---|---|---|---|
+| 1 | Sodium Nitrate | Nitratine (RRUFF 9, Raman Open Database 4) | 13 | 88 |
+| 2 | Potassium Nitrate | Niter / Saltpeter (RRUFF 4, Raman Open Database 3) | 7 | 74 |
+| 3 | Potassium Dichromate | Lopezite (RRUFF) | 4 | 68 |
+| 4 | Paracetamol | Paracetamol (RRUFF) | 4 | 50 |
+| 5 | DMSO | Dimethyl Sulfoxide (API compounds, figshare) | 105 | 85 |
+| (6) | Zinc Dust | Zinc (RRUFF) | 4 | 106 (metal, no Raman spectrum: not a fair test) |
+
+**5 common chemicals** out of our 16. Not in any public dataset (the model
+can only answer **Unknown** for them): TNT, RDX, TNB, DNT, PNBA, Urea,
+Ammonium Nitrate, Napthalene, Camphor, Potassium Chlorate.
+
+### Results on our scans (model of 2026-12-28)
+
+| Chemical | First choice correct | In top 3 | Final answer: correct / Unknown / wrong |
+|---|---|---|---|
+| Potassium Dichromate | 100 % | 100 % | 99 / 1 / 0 % |
+| Paracetamol | 94 % | 96 % | 94 / 6 / 0 % |
+| Potassium Nitrate | 65 % | 85 % | 0 / 100 / 0 % |
+| DMSO | 60 % | 78 % | 4 / 96 / 0 % |
+| Sodium Nitrate | 2 % | 10 % | 0 / 100 / 0 % |
+| **5 common chemicals (365 scans)** | **59 %** | **70 %** | **32 / 68 / 0 %** |
+| **10 chemicals not in the public data (914 scans)** | | | **97 % Unknown (right), 3 % wrongly named** |
+
+When it names a chemical it is right 81 % of the time (117 of 145). It names
+only what it is sure of, so Potassium Nitrate and DMSO, usually its first
+choice, end as Unknown (still shown in the top 3). `python test_on_own_data.py
+--min-confidence 0.4` names more (41 % of the common chemicals correct) with
+more wrong names (12 %). Sodium Nitrate is too weak in our scans to
+recognise. The most useful improvement: more public or purchased reference
+spectra of our chemicals, especially the explosives.
+
 ## Project files
 
 | File / folder | Purpose |
 |---|---|
+| `public_model/` | Separate general model trained on public data ([its README](public_model/README.md)) |
+| `public_raman_data/` | Downloaded public Raman datasets (not in git, 1.9 GB) |
 | `raw_data/<date>/` | One folder per measurement session: `main.csv` (labels), `main_original.csv` (instrument's own labels), `intensity.csv`, `raman_shift.csv`, `spectrum.csv`, `peaks.csv` |
 | `retrain.py` | One command: back up, quality check, train, export, check |
 | `make_split.py` | Quality check of all sessions, then train/test split |
 | `scan_overrides.csv` | Scans excluded or kept by hand (session, Test_No range, reason) |
+| `prediction_report.py` | Predictions on every scan, per chemical and session, vs the previous model |
+| `excluded_data/` | Session folders deliberately not used (see `excluded_data/README.txt`) |
 | `train.py` | Trains, evaluates and exports the ONNX model |
 | `signal_quality.py` | Signal quality per chemical and session (`results/signal_quality.csv`, `.png`) |
 | `preprocess.py` | Data loading, preprocessing, quality-check helpers |
@@ -489,9 +584,10 @@ returns a list of dictionaries.
    #include <onnxruntime_cxx_api.h>
 
    // Same order as "classes" in models/model_info.json.
-   static const char* CLASSES[] = {"Ammonium Nitrate", "DMSO", "Napthalene", "PNBA",
-                                   "Paracetamol", "Potassium Dichromate", "RDX",
-                                   "Sodium Nitrate", "TNB", "TNT", "Urea", "No signal"};
+   static const char* CLASSES[] = {"Ammonium Nitrate", "Camphor", "DMSO", "Napthalene",
+                                   "PNBA", "Paracetamol", "Potassium Dichromate",
+                                   "Potassium Nitrate", "RDX", "Sodium Nitrate", "TNB",
+                                   "TNT", "Urea", "No signal"};
 
    // Once, at start-up (keep env and session alive for the app's lifetime):
    Ort::Env env(ORT_LOGGING_LEVEL_WARNING, "raman");
@@ -533,14 +629,15 @@ Any ONNX Runtime binding (Python, C++, C#, Java, ...) can use the model directly
 | Output | `class_index` | int64 `[N]` | Index into `classes`, `-1` = Unknown |
 | Output | `confidence` | float32 `[N]` | Probability of the top class |
 | Output | `similarity` | float32 `[N]` | Noise-corrected similarity to the predicted class |
-| Output | `probabilities` | float32 `[N, 12]` | Probability per class, in `classes` order |
+| Output | `probabilities` | float32 `[N, 14]` | Probability per class, in `classes` order |
 | Output | `top3_labels` | string `[N, 3]` | Three most likely classes, highest first |
 | Output | `top3_percent` | float32 `[N, 3]` | Their probabilities in percent (0–100) |
 | Output | `top3_index` | int64 `[N, 3]` | Their indices into `classes` |
 | Output | `noise_fraction` | float32 `[N]` | Share of the signal that is detector noise (0–1) |
 
-`classes`: `["Ammonium Nitrate", "DMSO", "Napthalene", "PNBA", "Paracetamol",
-"Potassium Dichromate", "RDX", "Sodium Nitrate", "TNB", "TNT", "Urea", "No signal"]`.
+`classes`: `["Ammonium Nitrate", "Camphor", "DMSO", "Napthalene", "PNBA", "Paracetamol",
+"Potassium Dichromate", "Potassium Nitrate", "RDX", "Sodium Nitrate", "TNB", "TNT",
+"Urea", "No signal"]`.
 The model file also stores this information as metadata (`classes`,
 `n_points`, `similarity_thresholds`, ...). Request outputs by name; the list
 may grow in later versions.
@@ -635,52 +732,81 @@ Sodium Nitrate probability with label No signal.
 
 ## Current results
 
-Data: 3 sessions (2026-11-05, 2026-11-12, 2026-12-10), 715 scans. After the
-quality check 662 are used: 528 train, 134 test (up to 5 per batch); 53 rejected.
+Data: 6 session folders (2026-11-05, 2026-11-12, 2026-12-10, 07-12-2026,
+08-12-2026, 11-12-2026), 1452 scans. After the quality check 1023 are used:
+823 train, 200 test (up to 5 per batch); 429 rejected (reasons in
+`data/rejected.csv`). `python prediction_report.py` reproduces the tables below.
+
+Held-out test scans (ONNX model, not used in training):
+
+| Chemical | Test scans | Correct | Unknown | Wrong chemical |
+|---|---|---|---|---|
+| Camphor, Napthalene, PNBA, Paracetamol, Potassium Dichromate, Potassium Nitrate, RDX, TNB, TNT, Urea | 139 | 100 % | 0 % | 0 |
+| Ammonium Nitrate | 20 | 90 % | 10 % | 0 |
+| DMSO | 16 | 87.5 % | 12.5 % | 0 |
+| Sodium Nitrate | 5 | 40 % | 60 % | 0 |
+| No signal (real empty holder) | 20 | 45 % | 55 % | 0 |
+| **All** | **200** | **91.0 %** | **9.0 %** | **0** |
 
 | Check | Result |
 |---|---|
-| Held-out test set, chemicals (122 scans, 11 chemicals, ONNX model) | 121 / 122 correct, 1 Unknown (Sodium Nitrate, top-3 guess Sodium Nitrate), 0 wrong |
-| Held-out test set, real empty scans (12) | 6 No signal, 6 Unknown, never a chemical |
-| Same empty scans at 0.5× / 2× / 4× / 8× strength (120 each) | never a chemical (51–71 % No signal, rest Unknown) |
-| Empty groups left out of training in turn (3 groups, 39 scans, 1–8× strength) | chemical named for 0–0.3 % of scans |
-| Test scans weakened to 50 % / 30 % / 15 % strength | correct 75 % / 57 % / 24 %, rest Unknown; wrong chemical 0 %; right answer in top 3: 99.4 % / 99 % / 93 % |
-| Synthetic empty scans (500, detector noise) | 83 % No signal, 17 % Unknown, never a chemical |
-| New chemical learned from only 2 scans (test: Urea, TNB, Ammonium Nitrate kept to 2 scans each, checked on their other 58–73 scans) | 85–88 % correct, rest Unknown, never a wrong chemical; right answer first in the top 3 every time |
-| New session folder with only 2 new chemicals (2 scans each), old folders kept (test: Urea, TNB) | new chemicals 84 % / 98 % correct, old chemicals still 86 % correct (rest Unknown), never a wrong chemical |
-| Cross-session (train on two days, test on the third; Napthalene, PNBA, RDX, TNT) | 100 % for every day |
-| Previous model (trained before 2026-12-10) on the 2026-12-10 scans | RDX, TNT, PNBA 15 / 15 each, Napthalene 13 / 15 |
+| Accepted scans named as a wrong chemical (train + test, 1023 scans) | 0 |
+| Cross-session (logistic regression trained on the other sessions, tested on each session) | 100 % for every session |
+| Test scans weakened to 50 % / 30 % / 15 % strength | correct 64 % / 42 % / 20 %, rest Unknown; wrong chemical 0 %; right answer in top 3: 99 % / 97 % / 83 % |
+| Real empty scans at 0.5–8× strength; synthetic empty scans | never a chemical (46–60 % / 78 % No signal, rest Unknown) |
+| Excluded DNT, Zinc Dust, Potassium Chlorate scans (308) | 6 named as a chemical (2 %), the rest Unknown or No signal |
+| Previous model on the same test scans (its 12 classes, 180 scans) | 93.3 % correct; current model 90.0 % on those (3 Ammonium Nitrate/DMSO, 2 No signal and 1 Sodium Nitrate scan more go to Unknown, never wrong), and adds Camphor and Potassium Nitrate at 100 % |
+| Previous model on the new sessions (07/08/11-12-2026), chemicals it knew (238 scans) | 86.6 % correct; Sodium Nitrate 08-12-2026 0 / 21 (those scans are not sodium nitrate, see below) |
 
-Full table: `results/robustness.csv`. The model comparison (CV and
-cross-session) is in `results/model_comparison.csv`.
+Full tables: `results/prediction_summary.csv`, `results/robustness.csv`,
+`results/model_comparison.csv`.
 
 Notes and limitations:
 
-- **Sodium Nitrate 2026-12-10** (tests 61–75 and 156) has no 1068 cm⁻¹ nitrate
-  peak: it looks like the empty-holder background (as no-chemical test 148)
-  plus a small peak at ~1327 cm⁻¹ (the main peak of sodium nitrite, NaNO₂).
-  These scans are left out (`scan_overrides.csv`); the model calls them Unknown. Check
-  the sample, then remove them from `scan_overrides.csv` if they are really Sodium
-  Nitrate. Sodium Nitrate training data is therefore still one session only.
-- **Ammonium Nitrate, DMSO, Potassium Dichromate, TNB, Urea** were measured in
-  one session only; their accuracy on another day is not yet tested. DMSO
-  scans are weak (SNR ~7).
-- **Urea 2026-12-10 tests 301–315** are weaker than tests 221–280 (Urea peak at
-  1011 cm⁻¹ smaller than the holder peak at 692 cm⁻¹).
-- **No-chemical test 148** has a strong holder signal (noise fraction 0.06)
-  and is reported Unknown, not No signal.
-- **PNBA** 2026-11-12 tests 1–15 look different from other PNBA (weaker peaks
-  on extra broad background, possibly measured through a container). They are
-  kept for training (`scan_overrides.csv`) and recognised as PNBA.
-- **RDX** scans with very strong fluorescence (2026-11-05 tests 8, 11–24;
-  2026-11-12 test 77) are reported Unknown, with RDX in the top 3.
-- **Paracetamol 2026-11-12 test 71** looks like RDX (model: RDX 100 %; the
-  RDX batch starts at test 72). Check whether it is mislabelled in `main.csv`.
+- **Left out of training (2026-12-28), in `scan_overrides.csv`:**
+  - **DNT** (07-12-2026 tests 1–21, 08-12-2026 tests 286–343): no Raman peaks
+    (DNT's strong ~1350 cm⁻¹ band is missing); the scans look like the empty
+    holder. Trained as a class, only 24 % were recognised on another session and
+    empty scans started to be called DNT. Re-measure DNT (focus, laser power,
+    enough sample) and remove these lines when new scans show its peaks.
+  - **Zinc Dust** (07-12-2026 tests 73–108, 08-12-2026 tests 1–70): a metal
+    has no Raman spectrum, so it cannot be identified by Raman; the scans are
+    the empty-holder background. The model answers Unknown or No signal.
+  - **Potassium Chlorate** (07-12-2026 tests 22–48 and 109–136, 08-12-2026
+    tests 415–482): no chlorate peak at 933 cm⁻¹, only the holder background at
+    about twice the strength. As a class it took probability from empty scans
+    (one empty scan was called Potassium Chlorate at 97 %) and pushed RDX, DMSO
+    and Ammonium Nitrate below the confidence limit: test accuracy fell from
+    91 % to 83 % with it. Re-measure; a good scan shows a sharp peak at ~933 cm⁻¹.
+  - **"Sodium Nitrate" 08-12-2026 tests 344–364 and 2026-12-10 tests 61–75, 156**:
+    no 1068 cm⁻¹ nitrate peak; peaks at 828 and 1329 cm⁻¹ instead, which are
+    the bands of **sodium nitrite (NaNO₂)**. Check the bottle. If it is sodium
+    nitrite, rename these scans "Sodium Nitrite" in `main.csv` and remove the
+    lines from `scan_overrides.csv` (36 scans, two sessions: enough for a class).
+    Sodium Nitrate training data is therefore still one session (2026-11-12).
+  - **Paracetamol 2026-11-12 test 71**: the spectrum is RDX (scanned after the
+    sample was changed; the RDX batch starts at test 72).
+- **raw_data/10-12-2026** was an exact copy of `2026-12-10` (all 424 spectra
+  identical) with the instrument's uncorrected labels; it was moved to
+  `excluded_data/`. `load_all()` now stops with an error if the same spectra
+  appear in two session folders.
+- **"Not in lib"** in 08-12-2026 (tests 483–500) and 11-12-2026 (tests 1–10)
+  are empty-holder scans and were relabelled **No signal** (originals kept in
+  `main_original.csv`).
+- **Session dates**: `main.csv` in folders 07-12-2026 and 08-12-2026 says
+  11-12-2026 (as does 11-12-2026). If all three were measured on the same day,
+  the cross-session results for them are within one day, not across days.
+- **Empty scans** are often Unknown rather than No signal (55 %): the empty-holder
+  background resembles weak chemical scans. They are never named as a chemical.
+  Removing the holder shape from the features was tried and made this worse.
+- **Sodium Nitrate** is the weakest class (one session, weak peak): its test
+  scans reach 93–94 % confidence, just under the 95 % limit, so 3 of 5 are
+  Unknown (Sodium Nitrate first in the top 3). Measure a real sodium nitrate
+  sample on another day.
+- **PNBA** 2026-11-12 tests 1–15 (weaker peaks on extra background) and
+  **RDX** 2026-12-10 tests 1–15 (strong holder background) are kept by hand
+  (`scan_overrides.csv`) and recognised.
 - **Signal quality** (`python signal_quality.py`, `results/signal_quality.csv`):
-  weakest are Sodium Nitrate (2026-11-12: SNR 6.7, peak ~50 counts), DMSO
-  (SNR 7; its peaks at 667/698 cm⁻¹ overlap the holder peaks at 664/692 cm⁻¹)
-  and RDX (fluorescence on 2026-11-05; on 2026-12-10 the holder peak is 1.8x
-  the RDX peak). Best: Potassium Dichromate, Napthalene, PNBA. Re-measure the
-  weak ones with longer exposure / better focus.
+  re-measure the chemicals not marked "good" with longer exposure / better focus.
 - More sessions (different days, sample preparations, spots) will make the
-  model more robust. Add them to `raw_data/` and retrain.
+  model more robust. Add them to `raw_data/` and run `python retrain.py`.

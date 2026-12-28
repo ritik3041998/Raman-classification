@@ -1,0 +1,18 @@
+chemical,group,scans,final_unknown,final_no_signal,final_wrong,most_common_other_answers,model_top1_acc,model_top3_acc,library_search_top1_acc,library_search_top3_acc,final_correct
+DMSO,in public library,85,0.965,,0.000,,0.600,0.776,0.000,0.035,0.035
+No signal,in public library,67,0.015,,0.000,,0.985,0.985,0.000,0.000,0.985
+Paracetamol,in public library,50,0.060,,0.000,,0.940,0.960,0.940,0.940,0.940
+Potassium Dichromate,in public library,68,0.015,,0.000,,1.000,1.000,0.868,1.000,0.985
+Potassium Nitrate,in public library,74,1.000,,0.000,,0.649,0.851,0.635,0.919,0.000
+Sodium Nitrate,in public library,88,1.000,,0.000,,0.023,0.102,0.273,0.318,0.000
+Ammonium Nitrate,not in public library,85,0.847,0.000,0.153,Rouaite (13),,,,,
+Camphor,not in public library,89,0.989,0.000,0.011,Germanite (1),,,,,
+DNT,not in public library,79,1.000,0.000,0.000,,,,,,
+Napthalene,not in public library,84,0.881,0.000,0.119,"1,3-Dimethyl-2-imidazolidinone (10)",,,,,
+PNBA,not in public library,71,0.986,0.000,0.014,Jasmundite (1),,,,,
+Potassium Chlorate,not in public library,123,1.000,0.000,0.000,,,,,,
+RDX,not in public library,103,0.990,0.000,0.010,Vuonnemite (1),,,,,
+TNB,not in public library,90,1.000,0.000,0.000,,,,,,
+TNT,not in public library,90,0.978,0.000,0.022,Rodalquilarite (2),,,,,
+Urea,not in public library,100,1.000,0.000,0.000,,,,,,
+Zinc,no Raman spectrum,106,1.000,0.000,0.000,,,,,,
