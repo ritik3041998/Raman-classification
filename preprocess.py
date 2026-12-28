@@ -146,6 +146,11 @@ def load_all():
             warnings.warn(f"session {ses} skipped: missing {', '.join(missing)}")
             continue
         labels = load_labels(os.path.join(d, "main.csv"))
+        inside = main_dates(os.path.join(d, "main.csv"))
+        if session_date(ses) and inside and session_date(ses) not in inside:
+            warnings.warn(f"session folder {ses}: main.csv's Date column says "
+                          f"{', '.join(sorted(x.strftime('%Y-%m-%d') for x in inside))}; "
+                          "check the folder name")
         intensity, ax = load_spectra(os.path.join(d, "intensity.csv"),
                                      os.path.join(d, "raman_shift.csv"))
         if intensity.shape[1] != N_POINTS or len(ax) != N_POINTS:
@@ -177,18 +182,50 @@ def load_all():
         raise ValueError(f"no usable session folders in {RAW_DIR}/ (each needs main.csv, "
                          "intensity.csv and raman_shift.csv)")
     df = pd.concat(parts, ignore_index=True)
+    check_duplicates(df)
     df["label"] = unify_spellings(df["label"])
     return df, shift
 
 
+def check_duplicates(df):
+    """Stop if the same spectrum is in two session folders (a session copied
+    twice, e.g. once with corrected and once with the instrument's labels):
+    training on both would give identical spectra different labels."""
+    key = pd.util.hash_pandas_object(df[INTENSITY_COLS], index=False)
+    dup = df[key.duplicated(keep=False)]
+    pairs = dup.groupby(key[dup.index]).session.agg(lambda s: tuple(sorted(set(s))))
+    pairs = pairs[pairs.map(len) > 1].value_counts()
+    if len(pairs):
+        msg = "; ".join(f"{' and '.join(p)}: {n} identical spectra" for p, n in pairs.items())
+        raise ValueError(f"the same spectra are in more than one session folder ({msg}). "
+                         "Keep one copy (the one with the corrected labels) and move the "
+                         "other out of raw_data/.")
+
+
+def main_dates(path):
+    """Dates in main.csv's Date column (as datetimes; unreadable ones skipped)."""
+    with open(path, newline="", encoding="utf-8-sig") as f:
+        reader = csv.reader(f)
+        header = [h.strip() for h in next(reader)]
+        if "Date" not in header:
+            return set()
+        i = header.index("Date")
+        return {d for r in reader if len(r) > i and (d := session_date(r[i].strip()))}
+
+
 def unify_spellings(labels):
     """Same chemical written with different upper/lower case -> one name (the
-    first spelling seen, oldest session first). Warns about names that are
-    nearly the same (possible typos), which are NOT merged automatically."""
-    first = {}
-    for lab in labels:
-        first.setdefault(lab.lower(), lab)
-    labels = labels.map(lambda lab: first[lab.lower()])
+    most used spelling; on a tie the first seen, oldest session first), so the
+    class name stays stable when a new session uses other capitals ("UREA").
+    Warns about names that are nearly the same (possible typos), which are NOT
+    merged automatically."""
+    counts = labels.value_counts(sort=False)
+    best = {}
+    for lab in labels.drop_duplicates():
+        key = lab.lower()
+        if key not in best or counts[lab] > counts[best[key]]:
+            best[key] = lab
+    labels = labels.map(lambda lab: best[lab.lower()])
     names = sorted(set(labels) - {NO_SIGNAL})
     for i, a in enumerate(names):
         for b in names[i + 1:]:

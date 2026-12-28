@@ -1,0 +1,137 @@
+Test_No,Date,Time,Chemical_Name
+1,11-12-2026,14:08:36,DNT
+2,11-12-2026,14:08:48,DNT
+3,11-12-2026,14:08:56,DNT
+4,11-12-2026,14:09:03,DNT
+5,11-12-2026,14:09:10,DNT
+6,11-12-2026,14:09:17,DNT
+7,11-12-2026,14:09:35,DNT
+8,11-12-2026,14:09:43,DNT
+9,11-12-2026,14:09:51,DNT
+10,11-12-2026,14:09:54,DNT
+11,11-12-2026,14:09:58,DNT
+12,11-12-2026,14:10:01,DNT
+13,11-12-2026,14:10:05,DNT
+14,11-12-2026,14:10:08,DNT
+15,11-12-2026,14:10:12,DNT
+16,11-12-2026,14:10:15,DNT
+17,11-12-2026,14:10:19,DNT
+18,11-12-2026,14:10:29,DNT
+19,11-12-2026,14:10:35,DNT
+20,11-12-2026,14:10:40,DNT
+21,11-12-2026,14:10:45,DNT
+22,11-12-2026,14:11:52,Potassium Chlorate
+23,11-12-2026,14:12:01,Potassium Chlorate
+24,11-12-2026,14:12:11,Potassium Chlorate
+25,11-12-2026,14:12:24,Potassium Chlorate
+26,11-12-2026,14:12:33,Potassium Chlorate
+27,11-12-2026,14:12:41,Potassium Chlorate
+28,11-12-2026,14:12:44,Potassium Chlorate
+29,11-12-2026,14:12:48,Potassium Chlorate
+30,11-12-2026,14:12:51,Potassium Chlorate
+31,11-12-2026,14:12:55,Potassium Chlorate
+32,11-12-2026,14:12:59,Potassium Chlorate
+33,11-12-2026,14:13:02,Potassium Chlorate
+34,11-12-2026,14:13:06,Potassium Chlorate
+35,11-12-2026,14:13:09,Potassium Chlorate
+36,11-12-2026,14:13:13,Potassium Chlorate
+37,11-12-2026,14:13:16,Potassium Chlorate
+38,11-12-2026,14:13:19,Potassium Chlorate
+39,11-12-2026,14:13:23,Potassium Chlorate
+40,11-12-2026,14:13:36,Potassium Chlorate
+41,11-12-2026,14:13:44,Potassium Chlorate
+42,11-12-2026,14:13:51,Potassium Chlorate
+43,11-12-2026,14:13:59,Potassium Chlorate
+44,11-12-2026,14:14:07,Potassium Chlorate
+45,11-12-2026,14:14:15,Potassium Chlorate
+46,11-12-2026,14:14:28,Potassium Chlorate
+47,11-12-2026,14:15:02,Potassium Chlorate
+48,11-12-2026,14:15:09,Potassium Chlorate
+49,11-12-2026,14:15:45,Potassium Nitrate
+50,11-12-2026,14:15:53,Potassium Nitrate
+51,11-12-2026,14:16:01,Potassium Nitrate
+52,11-12-2026,14:16:09,Potassium Nitrate
+53,11-12-2026,14:16:19,Potassium Nitrate
+54,11-12-2026,14:19:18,Potassium Nitrate
+55,11-12-2026,14:19:22,Potassium Nitrate
+56,11-12-2026,14:19:26,Potassium Nitrate
+57,11-12-2026,14:19:29,Potassium Nitrate
+58,11-12-2026,14:19:33,Potassium Nitrate
+59,11-12-2026,14:19:37,Potassium Nitrate
+60,11-12-2026,14:19:55,Potassium Nitrate
+61,11-12-2026,14:19:58,Potassium Nitrate
+62,11-12-2026,14:20:04,Potassium Nitrate
+63,11-12-2026,14:20:08,Potassium Nitrate
+64,11-12-2026,14:20:12,Potassium Nitrate
+65,11-12-2026,14:20:24,Potassium Nitrate
+66,11-12-2026,14:20:32,Potassium Nitrate
+67,11-12-2026,14:20:39,Potassium Nitrate
+68,11-12-2026,14:20:47,Potassium Nitrate
+69,11-12-2026,14:20:57,Potassium Nitrate
+70,11-12-2026,14:21:05,Potassium Nitrate
+71,11-12-2026,14:21:12,Potassium Nitrate
+72,11-12-2026,14:21:19,Potassium Nitrate
+73,11-12-2026,14:21:37,Zinc Dust
+74,11-12-2026,14:22:25,Zinc Dust
+75,11-12-2026,14:22:33,Zinc Dust
+76,11-12-2026,14:22:40,Zinc Dust
+77,11-12-2026,14:22:48,Zinc Dust
+78,11-12-2026,14:22:55,Zinc Dust
+79,11-12-2026,14:23:04,Zinc Dust
+80,11-12-2026,14:23:19,Zinc Dust
+81,11-12-2026,14:23:27,Zinc Dust
+82,11-12-2026,14:23:41,Zinc Dust
+83,11-12-2026,14:23:53,Zinc Dust
+84,11-12-2026,14:24:02,Zinc Dust
+85,11-12-2026,14:24:13,Zinc Dust
+86,11-12-2026,14:24:20,Zinc Dust
+87,11-12-2026,14:24:28,Zinc Dust
+88,11-12-2026,14:24:39,Zinc Dust
+89,11-12-2026,14:24:44,Zinc Dust
+90,11-12-2026,14:24:50,Zinc Dust
+91,11-12-2026,14:25:01,Zinc Dust
+92,11-12-2026,14:25:07,Zinc Dust
+93,11-12-2026,14:25:13,Zinc Dust
+94,11-12-2026,14:25:18,Zinc Dust
+95,11-12-2026,14:25:26,Zinc Dust
+96,11-12-2026,14:25:32,Zinc Dust
+97,11-12-2026,14:25:39,Zinc Dust
+98,11-12-2026,14:25:42,Zinc Dust
+99,11-12-2026,14:25:46,Zinc Dust
+100,11-12-2026,14:25:50,Zinc Dust
+101,11-12-2026,14:25:54,Zinc Dust
+102,11-12-2026,14:25:59,Zinc Dust
+103,11-12-2026,14:26:04,Zinc Dust
+104,11-12-2026,14:26:07,Zinc Dust
+105,11-12-2026,14:26:11,Zinc Dust
+106,11-12-2026,14:26:14,Zinc Dust
+107,11-12-2026,14:26:20,Zinc Dust
+108,11-12-2026,14:26:24,Zinc Dust
+109,11-12-2026,14:27:20,Potassium Chlorate
+110,11-12-2026,14:27:23,Potassium Chlorate
+111,11-12-2026,14:27:27,Potassium Chlorate
+112,11-12-2026,14:27:31,Potassium Chlorate
+113,11-12-2026,14:27:37,Potassium Chlorate
+114,11-12-2026,14:27:41,Potassium Chlorate
+115,11-12-2026,14:27:52,Potassium Chlorate
+116,11-12-2026,14:28:05,Potassium Chlorate
+117,11-12-2026,14:28:10,Potassium Chlorate
+118,11-12-2026,14:28:15,Potassium Chlorate
+119,11-12-2026,14:28:21,Potassium Chlorate
+120,11-12-2026,14:28:30,Potassium Chlorate
+121,11-12-2026,14:28:39,Potassium Chlorate
+122,11-12-2026,14:28:44,Potassium Chlorate
+123,11-12-2026,14:28:52,Potassium Chlorate
+124,11-12-2026,14:29:04,Potassium Chlorate
+125,11-12-2026,14:29:11,Potassium Chlorate
+126,11-12-2026,14:29:19,Potassium Chlorate
+127,11-12-2026,14:29:26,Potassium Chlorate
+128,11-12-2026,14:29:34,Potassium Chlorate
+129,11-12-2026,14:29:42,Potassium Chlorate
+130,11-12-2026,14:29:50,Potassium Chlorate
+131,11-12-2026,14:29:58,Potassium Chlorate
+132,11-12-2026,14:30:05,Potassium Chlorate
+133,11-12-2026,14:30:21,Potassium Chlorate
+134,11-12-2026,14:30:29,Potassium Chlorate
+135,11-12-2026,14:30:36,Potassium Chlorate
+136,11-12-2026,14:30:48,Potassium Chlorate

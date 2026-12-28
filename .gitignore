@@ -1,3 +1,8 @@
 __pycache__/
 *.pyc
 models/previous/
+
+# downloaded public Raman datasets (1.9 GB): see public_model/README.md
+public_raman_data/
+# session folders deliberately not used (data only; README.txt is kept)
+excluded_data/*/

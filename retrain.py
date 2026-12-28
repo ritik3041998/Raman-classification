@@ -12,6 +12,7 @@ Steps (stops at the first failure):
   3. train.py           train, check, export models/raman_model.onnx
   4. signal_quality.py  signal quality per chemical and session
   5. check_install.py   load the exported model and check it on known spectra
+  6. prediction_report.py  predictions on every scan, compared with the previous model
 If step 2, 3 or 5 fails, the previous model is put back, so models/ always
 holds a working model.
 """
@@ -58,6 +59,7 @@ for step in ["make_split.py", "train.py"]:
 run("signal_quality.py")   # report only; a failure here does not affect the model
 if not run("check_install.py"):
     restore(have_backup, "check_install.py")
+run("prediction_report.py")   # report only
 
 print(f"\n{'=' * 70}\nDONE. New model: models/raman_model.onnx (+ model_info.json, "
       "sample_spectra.csv).\nCopy these three files to the device and run check_install.py "
