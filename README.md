@@ -30,16 +30,16 @@ Run in a terminal from the project folder (`cd "C:\Users\Ritik Madhasia\OneDrive
 | Predict on every scan, compared with the previous model | `python prediction_report.py` |
 | Retrain after adding a session folder | `python retrain.py` |
 
-**Public-data model (`public_model/`; train once, ~25 min, because the
-160 MB model file is too large for GitHub):**
+**Public-data model (`public_model/`; the trained model is in the repository,
+ready to use; run the commands from inside `public_model/`):**
 
 | Task | Command |
 |---|---|
-| Train (once, and after adding public data) | `cd public_model` then `python train_public.py` |
-| Predict every scan of a session | `python predict_public.py ../raw_data/08-12-2026` |
+| Predict every scan of a session | `cd public_model` then `python predict_public.py ../raw_data/08-12-2026` |
 | Predict some scans | `python predict_public.py ../raw_data/08-12-2026 --test-no 13 14` |
 | Predict a CSV file (our `Intensity_` layout, wavenumber headers, or 2 columns shift/intensity; prints accuracy if it has a `label` column) | `python predict_public.py ../data/test.csv` |
 | Test on all our labelled scans | `python test_on_own_data.py` |
+| Retrain (only after adding public data; ~25 min, needs `public_raman_data/`) | `python train_public.py` |
 
 The main model is the one to use for our chemicals (91 % correct on held-out
 test scans, never a wrong chemical). The public-data model recognises
@@ -237,8 +237,10 @@ NIST drugs, biomolecules, ...; 32,330 spectra of 3,290 chemicals) and tested
 on **all our scans**, none of which it saw in training. Full details:
 [`public_model/README.md`](public_model/README.md).
 
-`public_raman_data/` (1.9 GB) is not in git: download it again from the
-sources listed in `public_model/README.md`, or copy the folder from the
+The trained model (`public_model/output/public_model.joblib`, 94 MB) is in
+the repository, so predicting works right after cloning. `public_raman_data/`
+(1.9 GB) is not in git; it is only needed to retrain: download it again from
+the sources listed in `public_model/README.md`, or copy the folder from the
 project PC, then run `python train_public.py` in `public_model/`.
 
 ### Common chemicals (public training data and our test data)

@@ -34,7 +34,6 @@ import json
 import os
 import time
 
-import joblib
 import numpy as np
 import pandas as pd
 from joblib import Parallel, delayed
@@ -45,6 +44,7 @@ from common import AXIS
 from decision import calibrate, is_unnamed, named_mask
 from features import (FEAT_MIN, _broaden, augment, augment_blanks, features, holder_template,
                       remove_background, remove_background_many, remove_holder)
+from model_file import save as save_model
 from own_data import NO_SIGNAL, load_own
 from public_data import build_library
 
@@ -255,7 +255,7 @@ def main():
         "rule": {k: rule[k] for k in ("min_conf", "min_sim", "min_conf_alone")},
         "public_only": blanks is None, "holder_template": template,
     }
-    joblib.dump(model, os.path.join(OUT, "public_model.joblib"), compress=3)
+    save_model(model, os.path.join(OUT, "public_model.joblib"))   # compact, < 100 MB
     summary = {
         "trained_on": "public Raman datasets" + ("" if blanks is None else
                                                  " + our empty-holder scans (instrument background only)"),

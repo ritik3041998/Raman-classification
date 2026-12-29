@@ -16,12 +16,12 @@ not sure, or when its best match is an unnamed public compound).
 """
 import os
 
-import joblib
 import numpy as np
 
 from common import resample
 from decision import UNKNOWN, decide, is_unnamed
 from features import features, remove_background, remove_holder
+from model_file import load as load_model
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DEFAULT_MODEL = os.path.join(HERE, "output", "public_model.joblib")
@@ -31,7 +31,7 @@ class PublicRamanModel:
     def __init__(self, path=DEFAULT_MODEL):
         if not os.path.exists(path):
             raise FileNotFoundError(f"{path} not found: run  python train_public.py  first")
-        m = joblib.load(path)
+        m = load_model(path)
         self.mlps = m["mlps"] if "mlps" in m else [m["mlp"]]
         self.classes = list(m["classes"])
         self.no_signal = m["no_signal_label"]

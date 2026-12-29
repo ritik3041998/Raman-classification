@@ -16,9 +16,9 @@ people's instruments transfers to ours.
 
 Run from this folder (`cd public_model`), Python 3.10+ with the main
 project's `requirements.txt` (no extra packages). The trained model
-(`output/public_model.joblib`, 160 MB) is too large for GitHub, so after a
-fresh clone run `python train_public.py` once before predicting; it needs the
-`public_raman_data/` folder next to `public_model/`.
+(`output/public_model.joblib`, 94 MB) is in the repository, so predicting
+works right after cloning. Only retraining (`python train_public.py`) needs
+the public data, in a `public_raman_data/` folder next to `public_model/`.
 
 **To predict, run exactly:**
 
@@ -231,6 +231,10 @@ clean spectra.
 | `public_predictor.py` | `PublicRamanModel` class: predict any spectra on any axis |
 | `test_on_own_data.py` | test on our scans → `results/` (with comparison to `results/previous_v1/`) |
 | `predict_public.py` | predict a session folder or CSV without labels |
+| `model_file.py` | compact save/load of the model file (`python model_file.py` shrinks an old full-size file) |
 
-`cache/` and `output/public_model.joblib` are large (≈180 MB, ≈160 MB) and
-are rebuilt by `train_public.py`; they are not in git (`.gitignore`).
+`output/public_model.joblib` (94 MB) is in git. It is saved compactly
+(`model_file.py`: without the training-only optimizer state, masks packed
+into bits), with exactly the same predictions as the full 168 MB file;
+`train_public.py` warns if a bigger future model nears GitHub's 100 MB limit.
+`cache/` (≈180 MB) is rebuilt by `train_public.py` and is not in git.

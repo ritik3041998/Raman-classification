@@ -1,3 +1,2 @@
 cache/
-output/*.joblib
 __pycache__/
