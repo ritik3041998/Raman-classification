@@ -1,0 +1,14 @@
+# Versions the public-data model was trained and saved with. The model file
+# (output/public_model.joblib) is a scikit-learn file: load it with the same
+# scikit-learn version, otherwise it may fail or predict differently.
+#   pip install -r public_model/requirements.txt      (Python 3.10+)
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+scikit-learn==1.7.2
+joblib==1.5.3
+threadpoolctl==3.6.0
+matplotlib==3.10.9
+# for the main ONNX model (predict.py, retrain.py)
+onnx==1.23.2
+onnxruntime==1.23.2

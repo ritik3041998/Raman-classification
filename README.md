@@ -46,6 +46,30 @@ test scans, never a wrong chemical). The public-data model recognises
 thousands of other chemicals, but of ours only the five listed in
 [Common chemicals](#common-chemicals-public-training-data-and-our-test-data).
 
+## Running on another computer
+
+Everything needed to predict, and to retrain the main model, is in this
+repository (tested on a fresh clone: same results as on the project PC).
+
+```
+git clone https://github.com/ritik3041998/Raman-classification.git
+cd Raman-classification
+pip install -r public_model/requirements.txt      # Python 3.10+; exact versions the models were saved with
+python check_install.py                            # must print PASS
+python predict.py data/test.csv results/predictions.csv
+cd public_model
+python predict_public.py ../data/test.csv
+```
+
+| Works right after cloning | Needs extra files |
+|---|---|
+| Both models: predicting sessions, CSV files, single scans | Retraining the **public-data** model: needs the `public_raman_data/` folder (1.9 GB, not in git), copied next to `public_model/` |
+| Retraining the **main** model (`python retrain.py`): all session data is in `raw_data/` | |
+| Testing both models on our labelled scans | |
+
+Use the versions in `public_model/requirements.txt`: the public-data model file
+is a scikit-learn file and may not load with another scikit-learn version.
+
 ## Step by step: from new data to prediction
 
 All commands are run in a terminal (PowerShell or Command Prompt) from the
