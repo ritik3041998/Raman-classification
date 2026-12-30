@@ -24,6 +24,7 @@ import argparse
 import glob
 import os
 import re
+import sys
 
 import numpy as np
 import pandas as pd
@@ -93,6 +94,11 @@ def read_input(path, shift_path):
 
 
 def main():
+    for stream in (sys.stdout, sys.stderr):   # chemical names with special letters
+        try:
+            stream.reconfigure(errors="replace")
+        except AttributeError:
+            pass
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("input", help="CSV file or session folder")
     ap.add_argument("--shift", help="raman_shift.csv for a CSV with Intensity_ columns "

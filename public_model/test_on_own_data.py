@@ -22,6 +22,7 @@ Outputs (public_model/results/):
 """
 import argparse
 import os
+import sys
 
 import matplotlib
 import numpy as np
@@ -223,6 +224,11 @@ def confusion_plot(df):
 
 
 def main():
+    for stream in (sys.stdout, sys.stderr):   # chemical names with special letters
+        try:
+            stream.reconfigure(errors="replace")
+        except AttributeError:
+            pass
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--sessions", nargs="*", help="only these raw_data folders")
     ap.add_argument("--model", default=None, help="model file (default output/public_model.joblib)")

@@ -39,6 +39,7 @@ import argparse
 import json
 import os
 import shutil
+import sys
 import time
 
 import numpy as np
@@ -157,6 +158,11 @@ def topk_acc(proba, y, k):
 
 
 def main():
+    for stream in (sys.stdout, sys.stderr):   # chemical names with special letters
+        try:
+            stream.reconfigure(errors="replace")
+        except AttributeError:
+            pass
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--public-only", action="store_true",
                     help="do not use our empty-holder scans (no 'No signal' class)")
