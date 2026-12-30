@@ -63,7 +63,7 @@ python predict_public.py ../data/test.csv
 
 | Works right after cloning | Needs extra files |
 |---|---|
-| Both models: predicting sessions, CSV files, single scans | Retraining the **public-data** model: needs the `public_raman_data/` folder (1.9 GB, not in git), copied next to `public_model/` |
+| Both models: predicting sessions, CSV files, single scans | Retraining the **public-data** model: needs the `public_raman_data/` dataset folders (1.9 GB, not in git), copied next to `public_model/` or into `public_model/data/` |
 | Retraining the **main** model (`python retrain.py`): all session data is in `raw_data/` | |
 | Testing both models on our labelled scans | |
 
@@ -266,6 +266,10 @@ the repository, so predicting works right after cloning. `public_raman_data/`
 (1.9 GB) is not in git; it is only needed to retrain: download it again from
 the sources listed in `public_model/README.md`, or copy the folder from the
 project PC, then run `python train_public.py` in `public_model/`.
+The dataset folders (`01_solvents_pharma_chemicals`, `03_minerals_inorganics`, ...)
+can go in `public_raman_data/` next to `public_model/`, in `public_model/data/`,
+or anywhere with `python train_public.py --data FOLDER`. Testing and predicting
+(`python test_on_own_data.py`, `python predict_public.py ../data/test.csv`) need no training.
 
 ### Common chemicals (public training data and our test data)
 

@@ -3,6 +3,12 @@
     python train_public.py                 # default: public spectra + our empty-holder scans
     python train_public.py --public-only   # strictly public spectra, nothing from our instrument
     python train_public.py --members 5     # bigger ensemble (slower)
+    python train_public.py --data D:/public_raman_data   # public datasets somewhere else
+
+Only needed to REBUILD the model: predicting and testing use the trained model
+in output/ (python predict_public.py ..., python test_on_own_data.py).
+Needs the public datasets: public_raman_data/ next to public_model/, or
+public_model/data/, or --data (see public_data.find_public_dir).
 
 What is learned from where:
   * every chemical class and every chemical spectrum: public datasets only
@@ -32,6 +38,7 @@ Outputs (public_model/output/):
 import argparse
 import json
 import os
+import shutil
 import time
 
 import numpy as np
@@ -60,9 +67,12 @@ def library_background(lib):
     """Background-removed library spectra (cached)."""
     n = len(lib["name"])
     if os.path.exists(CACHE_B):
-        z = np.load(CACHE_B)
-        if z["B"].shape[0] == n:
-            return z["B"]
+        try:
+            z = np.load(CACHE_B)
+            if z["B"].ndim == 2 and z["B"].shape[0] == n:
+                return z["B"]
+        except Exception:  # noqa: BLE001  (half-written cache: rebuild)
+            pass
     print(f"Removing background from {n} public spectra (once, then cached) ...")
     B = remove_background_many(lib["Xraw"], lib["mask"])
     np.savez_compressed(CACHE_B, B=B)
@@ -92,6 +102,8 @@ def train_network(D, train_rows, seed, epochs, per_class, hidden, n_threads, log
     n_lib = n_cls - (blanks is not None)
     by_class = [r for r in (train_rows[y_all[train_rows] == c] for c in range(n_lib))]
     active = [c for c in range(n_lib) if len(by_class[c])]
+    if not active:
+        raise ValueError("no public training spectra (is the public data folder empty?)")
     n_blank = 3 * per_class if blanks is not None else 0
     clf = MLPClassifier(hidden_layer_sizes=(hidden,), alpha=1e-4, batch_size=512,
                         learning_rate_init=1e-3, random_state=seed)
@@ -154,13 +166,15 @@ def main():
     ap.add_argument("--hidden", type=int, default=768)
     ap.add_argument("--no-dtu", action="store_true",
                     help="leave out the 377 unnamed DTU organic compounds")
+    ap.add_argument("--data", help="folder with the public datasets (default: public_raman_data/ "
+                                   "next to public_model/, or public_model/data/)")
     args = ap.parse_args()
     rng = np.random.default_rng(SEED)
     os.makedirs(os.path.join(OUT, "logs"), exist_ok=True)
     t0 = time.time()
 
     # ------------------------------------------------------------ data
-    lib = build_library()
+    lib = build_library(data_dir=args.data)
     B = library_background(lib)
     keep = np.ones(len(lib["name"]), dtype=bool)
     if args.no_dtu:
@@ -184,6 +198,16 @@ def main():
     n_lib = len(classes) - (blanks is not None)
     print(f"Public spectra: {len(names)}, classes: {len(classes)} "
           f"({sum(is_unnamed(c) for c in classes)} of them unnamed DTU compounds)")
+    try:   # warn when far less public data was found than the current model used
+        with open(os.path.join(OUT, "model_summary.json")) as f:
+            prev_n = int(json.load(f).get("n_public_spectra", 0))
+    except (OSError, ValueError):
+        prev_n = 0
+    if prev_n and len(names) < 0.9 * prev_n:
+        print(f"\nWARNING: only {len(names)} public spectra found, but the current model was "
+              f"trained on {prev_n}.\n  Some dataset folders are probably missing, so the new model "
+              f"will know fewer chemicals.\n  The current model will be kept in "
+              f"{os.path.join(OUT, 'previous')} (copy it back to undo).\n")
     D = {"B": B, "M": M, "y": y_all, "classes": classes, "blanks": blanks, "template": template}
 
     # ------------------------------------------------------------ calibration split
@@ -255,6 +279,13 @@ def main():
         "rule": {k: rule[k] for k in ("min_conf", "min_sim", "min_conf_alone")},
         "public_only": blanks is None, "holder_template": template,
     }
+    prev_dir = os.path.join(OUT, "previous")   # keep the current model before replacing it
+    for fn in ("public_model.joblib", "model_summary.json"):
+        if os.path.exists(os.path.join(OUT, fn)):
+            os.makedirs(prev_dir, exist_ok=True)
+            shutil.copy2(os.path.join(OUT, fn), os.path.join(prev_dir, fn))
+    if os.path.isdir(prev_dir):
+        print(f"Previous model kept in {prev_dir}")
     save_model(model, os.path.join(OUT, "public_model.joblib"))   # compact, < 100 MB
     summary = {
         "trained_on": "public Raman datasets" + ("" if blanks is None else

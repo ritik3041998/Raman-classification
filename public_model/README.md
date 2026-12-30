@@ -17,8 +17,26 @@ people's instruments transfers to ours.
 Run from this folder (`cd public_model`), Python 3.10+ with the main
 project's `requirements.txt` (no extra packages). The trained model
 (`output/public_model.joblib`, 94 MB) is in the repository, so predicting
-works right after cloning. Only retraining (`python train_public.py`) needs
-the public data, in a `public_raman_data/` folder next to `public_model/`.
+works right after cloning. **Testing and predicting do not need training**:
+run `python test_on_own_data.py` or `python predict_public.py ...` straight away.
+
+Only retraining (`python train_public.py`) needs the public data (not in
+git). Put the dataset folders, with their original names
+(`01_solvents_pharma_chemicals`, `03_minerals_inorganics`, `nist_ecsers_drugs`, `public_datasets`, ...), in any one of:
+
+| Where | Example |
+|---|---|
+| `public_raman_data/` next to `public_model/` | `Raman_classification/public_raman_data/03_minerals_inorganics/...` |
+| `public_model/public_raman_data/` | `Raman_classification/public_model/public_raman_data/03_minerals_inorganics/...` |
+| `public_model/data/` | `Raman_classification/public_model/data/03_minerals_inorganics/...` |
+| anywhere, given with `--data` | `python train_public.py --data D:/raman/public_raman_data` |
+
+One extra folder level in between is found too, for example
+`public_model/data/public_raman_data/03_minerals_inorganics/...`. If no datasets are found,
+training stops with a message listing the folders it looked in. If far
+fewer spectra are found than the current model used (32,330), it warns that
+some datasets are missing. Before saving a new model, the current one is
+copied to `output/previous/`; copy it back to undo a retrain.
 
 **To predict, run exactly:**
 
@@ -64,6 +82,7 @@ Options:
 | `train_public.py` | `--members 5` | networks in the ensemble (default 3) |
 | `train_public.py` | `--no-dtu` | leave out the 377 unnamed DTU organic compounds |
 | `train_public.py` | `--epochs N` | training length (default 100) |
+| `train_public.py` | `--data FOLDER` | folder holding the public dataset folders |
 | `test_on_own_data.py` | `--sessions 08-12-2026 2026-12-10` | test only these folders |
 | `test_on_own_data.py` | `--min-confidence 0.4` | looser Unknown rule: more names, more of them wrong (see trade-off table) |
 

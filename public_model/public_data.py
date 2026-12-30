@@ -41,8 +41,51 @@ import pandas as pd
 from common import AXIS, MIN_COVERAGE, canonical, preprocess_one, resample
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PUBLIC_DIR = os.environ.get("PUBLIC_RAMAN_DIR", os.path.join(HERE, "..", "public_raman_data"))
 CACHE = os.path.join(HERE, "cache", "public_library.npz")
+
+# Where the public datasets are looked for (the first folder that holds them):
+#   1. train_public.py --data DIR, or the PUBLIC_RAMAN_DIR environment variable
+#   2. public_raman_data/ next to public_model/ (as on the project PC)
+#   3. public_model/public_raman_data/
+#   4. public_model/data/
+# Inside it the dataset folders keep their names, e.g. 03_minerals_inorganics/rruff/.
+DEFAULT_DIRS = [os.path.join(HERE, "..", "public_raman_data"),
+                os.path.join(HERE, "public_raman_data"),
+                os.path.join(HERE, "data")]
+DATASET_FOLDERS = ("01_solvents_pharma_chemicals", "02_pharma_excipients", "03_minerals_inorganics",
+                   "05_organic_compounds", "06_drug_adulterants", "07_biomolecules_pigments_dyes",
+                   "nist_ecsers_drugs", "27931131", "pharmaceutical_ingredients", "public_datasets")
+PUBLIC_DIR = os.environ.get("PUBLIC_RAMAN_DIR", DEFAULT_DIRS[0])
+
+
+def _has_datasets(folder):
+    return os.path.isdir(folder) and any(os.path.isdir(os.path.join(folder, d)) for d in DATASET_FOLDERS)
+
+
+def find_public_dir(explicit=None):
+    """The folder holding the public datasets; clear error if there is none."""
+    if explicit:
+        tried = [explicit]
+    elif os.environ.get("PUBLIC_RAMAN_DIR"):
+        tried = [os.environ["PUBLIC_RAMAN_DIR"]]
+    else:
+        tried = DEFAULT_DIRS
+    for folder in tried:
+        # also accept the datasets one level down, e.g. data/public_raman_data/
+        for cand in [folder] + sorted(glob.glob(os.path.join(folder, "*"))):
+            if _has_datasets(cand):
+                return os.path.abspath(cand)
+    lines = ["No public Raman datasets found. Looked in:"]
+    for folder in tried:
+        inside = sorted(os.listdir(folder))[:12] if os.path.isdir(folder) else None
+        lines.append(f"  {os.path.abspath(folder)}  "
+                     + (f"(contains: {', '.join(inside) or 'nothing'})" if inside is not None else "(does not exist)"))
+    lines += ["The folder must contain the dataset folders with their original names, e.g.",
+              "  " + ", ".join(DATASET_FOLDERS[:7]),
+              "Copy the project PC's public_raman_data folder next to public_model/, or run",
+              "  python train_public.py --data PATH_TO_THE_FOLDER",
+              "(Predicting and testing do NOT need this data: the trained model is in output/.)"]
+    raise SystemExit("\n".join(lines))
 
 
 def _rec(name, source, wn, y, laser=None, sample=None, named=True):
@@ -310,17 +353,27 @@ def read_all(verbose=True):
     return recs
 
 
-def build_library(force=False, verbose=True):
-    """Preprocessed public library on the common axis (cached).
+def build_library(force=False, verbose=True, data_dir=None):
+    """Preprocessed public library on the common axis (cached in cache/).
 
     Returns dict with X (n, N_AXIS), mask (n, N_AXIS) bool, Xraw (resampled,
-    not preprocessed), name, source, laser, sample, named.
+    not preprocessed), name, source, laser, sample, named. An empty or broken
+    cache is ignored and rebuilt; an empty library is never cached.
     """
-    if os.path.exists(CACHE) and not force:
-        z = np.load(CACHE, allow_pickle=True)
-        return {k: z[k] for k in z.files}
+    global PUBLIC_DIR
+    if os.path.exists(CACHE) and not force and not data_dir:
+        try:
+            z = np.load(CACHE, allow_pickle=True)
+            lib = {k: z[k] for k in z.files}
+            if len(lib.get("name", [])) > 0:
+                return lib
+        except Exception:  # noqa: BLE001  (half-written cache: rebuild)
+            pass
+        if verbose:
+            print(f"Ignoring empty or broken cache {CACHE}")
+    PUBLIC_DIR = find_public_dir(data_dir)
     if verbose:
-        print(f"Reading public data from {os.path.abspath(PUBLIC_DIR)}")
+        print(f"Reading public data from {PUBLIC_DIR}")
     recs = read_all(verbose)
     X, M, R, keep = [], [], [], []
     skipped = 0
@@ -349,12 +402,17 @@ def build_library(force=False, verbose=True):
         print(f"  kept {len(keep)} spectra of {len(set(lib['name']))} chemicals "
               f"(skipped {skipped}: cover < {MIN_COVERAGE:.0%} of {AXIS[0]:.0f}-{AXIS[-1]:.0f} cm-1 "
               "or empty)")
+    if not keep:
+        raise SystemExit(f"No usable spectra in {PUBLIC_DIR}: the dataset folders are there but "
+                         "their files were not found or could not be read (see the counts above; "
+                         "the files must keep their original names and places).")
     os.makedirs(os.path.dirname(CACHE), exist_ok=True)
     np.savez_compressed(CACHE, **lib)
     return lib
 
 
 if __name__ == "__main__":
-    lib = build_library(force=True)
+    import sys
+    lib = build_library(force=True, data_dir=sys.argv[1] if len(sys.argv) > 1 else None)
     s = pd.Series(lib["source"]).value_counts()
     print(s.to_string())
