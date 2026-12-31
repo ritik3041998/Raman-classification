@@ -263,3 +263,20 @@ scikit-learn. Predictions are exactly the same as with the full 168 MB
 scikit-learn file. `python model_file.py` converts an old-format file;
 `train_public.py` warns if a bigger future model nears GitHub's 100 MB limit.
 `cache/` (≈180 MB) is rebuilt by `train_public.py` and is not in git.
+
+## Running on another computer (from the GitHub ZIP)
+
+On GitHub: **Code → Download ZIP**, right-click → **Extract All**, open a
+terminal in the extracted `Raman-classification-main` folder (the one with
+`README.md` and `predict.py`), then:
+
+```
+python check_versions.py                                 # installed vs. training versions
+python check_install.py                                  # main model, must print PASS
+python predict.py data/test.csv results/predictions.csv  # main model
+cd public_model
+python predict_public.py ../intensity.csv                # public-data model
+```
+
+The public datasets are not in the ZIP: to retrain the public model there,
+copy the dataset folders into `public_model/data/`.
