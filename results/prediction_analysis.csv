@@ -54,7 +54,7 @@ session,Test_No,label,split,reason,predicted,confidence,top3,outcome,previous_pr
 2026-11-05,54,TNT,train,,TNT,1.0,"TNT 100.0%, No signal 0.0%, PNBA 0.0%",correct,TNT,True,True
 2026-11-05,55,TNT,train,,TNT,1.0,"TNT 100.0%, No signal 0.0%, RDX 0.0%",correct,TNT,True,True
 2026-11-05,56,TNT,rejected,marked x in main.csv (near-empty); low signal (SNR 3.2); does not match TNT reference (similarity 0.72),No signal,0.663,"No signal 66.3%, DMSO 11.5%, Paracetamol 6.7%",WRONG,No signal,True,False
-2026-11-05,57,TNT,rejected,marked x in main.csv (near-empty); does not match TNT reference (similarity 0.63),Unknown,0.68,"Potassium Nitrate 68.0%, No signal 11.9%, DMSO 9.9%",unknown,No signal,True,False
+2026-11-05,57,TNT,rejected,marked x in main.csv (near-empty); does not match TNT reference (similarity 0.63),Unknown,0.68,"Potassium Nitrate 68.0%, No signal 11.9%, DMSO 9.9%",unknown,Unknown,True,False
 2026-11-05,58,TNT,train,,TNT,1.0,"TNT 100.0%, No signal 0.0%, RDX 0.0%",correct,TNT,True,True
 2026-11-05,60,TNT,test,,TNT,0.998,"TNT 99.8%, RDX 0.1%, Sodium Nitrate 0.0%",correct,TNT,True,True
 2026-11-05,61,TNT,train,,TNT,1.0,"TNT 100.0%, No signal 0.0%, Potassium Nitrate 0.0%",correct,TNT,True,True
@@ -162,7 +162,7 @@ session,Test_No,label,split,reason,predicted,confidence,top3,outcome,previous_pr
 2026-11-12,41,TNT,train,,TNT,1.0,"TNT 100.0%, No signal 0.0%, RDX 0.0%",correct,TNT,True,True
 2026-11-12,42,TNT,train,,TNT,1.0,"TNT 100.0%, No signal 0.0%, RDX 0.0%",correct,TNT,True,True
 2026-11-12,43,TNT,train,,TNT,1.0,"TNT 100.0%, PNBA 0.0%, No signal 0.0%",correct,TNT,True,True
-2026-11-12,44,Paracetamol,rejected,matches Sodium Nitrate better than Paracetamol,No signal,0.436,"No signal 43.6%, Paracetamol 24.8%, Sodium Nitrate 16.7%",WRONG,Unknown,True,False
+2026-11-12,44,Paracetamol,rejected,matches Sodium Nitrate better than Paracetamol,No signal,0.436,"No signal 43.6%, Paracetamol 24.8%, Sodium Nitrate 16.7%",WRONG,No signal,True,False
 2026-11-12,45,Paracetamol,train,,Paracetamol,1.0,"Paracetamol 100.0%, Potassium Nitrate 0.0%, Camphor 0.0%",correct,Paracetamol,True,True
 2026-11-12,46,Paracetamol,train,,Paracetamol,1.0,"Paracetamol 100.0%, Camphor 0.0%, Sodium Nitrate 0.0%",correct,Paracetamol,True,True
 2026-11-12,47,Paracetamol,train,,Paracetamol,1.0,"Paracetamol 100.0%, Camphor 0.0%, No signal 0.0%",correct,Paracetamol,True,True
@@ -243,27 +243,27 @@ session,Test_No,label,split,reason,predicted,confidence,top3,outcome,previous_pr
 2026-11-12,125,Sodium Nitrate,train,,Unknown,0.354,"Sodium Nitrate 35.4%, Potassium Nitrate 27.4%, Ammonium Nitrate 18.0%",unknown,Unknown,True,False
 2026-11-12,126,Sodium Nitrate,train,,Unknown,0.652,"Sodium Nitrate 65.2%, Camphor 12.5%, RDX 8.7%",unknown,Unknown,True,False
 2026-11-12,127,Sodium Nitrate,train,,Unknown,0.624,"Sodium Nitrate 62.4%, Urea 20.5%, Paracetamol 4.8%",unknown,Unknown,True,False
-2026-11-12,128,Sodium Nitrate,train,,Unknown,0.577,"Sodium Nitrate 57.7%, RDX 11.6%, No signal 10.8%",unknown,Sodium Nitrate,True,True
+2026-11-12,128,Sodium Nitrate,train,,Unknown,0.577,"Sodium Nitrate 57.7%, RDX 11.6%, No signal 10.8%",unknown,Unknown,True,False
 2026-11-12,129,Sodium Nitrate,train,,Sodium Nitrate,0.994,"Sodium Nitrate 99.4%, RDX 0.3%, Urea 0.1%",correct,Sodium Nitrate,True,True
 2026-11-12,130,Sodium Nitrate,train,,Sodium Nitrate,0.984,"Sodium Nitrate 98.4%, Camphor 1.0%, No signal 0.3%",correct,Sodium Nitrate,True,True
 2026-11-12,131,Sodium Nitrate,test,,Unknown,0.599,"Sodium Nitrate 59.9%, Urea 32.6%, Camphor 4.8%",unknown,Unknown,True,False
 2026-11-12,132,Sodium Nitrate,train,,Sodium Nitrate,0.952,"Sodium Nitrate 95.2%, Camphor 3.2%, Urea 0.7%",correct,Sodium Nitrate,True,True
 2026-11-12,133,Sodium Nitrate,train,,Sodium Nitrate,0.998,"Sodium Nitrate 99.8%, RDX 0.1%, Camphor 0.0%",correct,Sodium Nitrate,True,True
 2026-11-12,134,Sodium Nitrate,train,,Sodium Nitrate,0.982,"Sodium Nitrate 98.2%, No signal 0.8%, Urea 0.7%",correct,Sodium Nitrate,True,True
-2026-11-12,135,Sodium Nitrate,train,,Unknown,0.919,"Sodium Nitrate 91.9%, Camphor 5.6%, RDX 1.0%",unknown,Sodium Nitrate,True,True
+2026-11-12,135,Sodium Nitrate,train,,Unknown,0.919,"Sodium Nitrate 91.9%, Camphor 5.6%, RDX 1.0%",unknown,Unknown,True,False
 2026-11-12,136,Sodium Nitrate,train,,Sodium Nitrate,0.964,"Sodium Nitrate 96.4%, Camphor 2.8%, Urea 0.2%",correct,Sodium Nitrate,True,True
 2026-11-12,137,Sodium Nitrate,train,,Sodium Nitrate,0.98,"Sodium Nitrate 98.0%, No signal 1.8%, RDX 0.1%",correct,Sodium Nitrate,True,True
-2026-11-12,138,Sodium Nitrate,test,,Unknown,0.827,"Sodium Nitrate 82.7%, Camphor 17.0%, No signal 0.1%",unknown,Sodium Nitrate,True,True
+2026-11-12,138,Sodium Nitrate,test,,Unknown,0.827,"Sodium Nitrate 82.7%, Camphor 17.0%, No signal 0.1%",unknown,Unknown,True,False
 2026-11-12,139,Sodium Nitrate,train,,Sodium Nitrate,0.999,"Sodium Nitrate 99.9%, No signal 0.0%, Camphor 0.0%",correct,Sodium Nitrate,True,True
 2026-11-12,140,Sodium Nitrate,train,,Sodium Nitrate,0.964,"Sodium Nitrate 96.4%, No signal 1.2%, Urea 0.8%",correct,Sodium Nitrate,True,True
 2026-11-12,141,Sodium Nitrate,train,,Sodium Nitrate,0.996,"Sodium Nitrate 99.6%, No signal 0.3%, Camphor 0.0%",correct,Sodium Nitrate,True,True
-2026-11-12,142,Sodium Nitrate,train,,Unknown,0.932,"Sodium Nitrate 93.2%, Camphor 3.7%, Urea 1.1%",unknown,Sodium Nitrate,True,True
+2026-11-12,142,Sodium Nitrate,train,,Unknown,0.932,"Sodium Nitrate 93.2%, Camphor 3.7%, Urea 1.1%",unknown,Unknown,True,False
 2026-11-12,143,Sodium Nitrate,train,,Sodium Nitrate,0.969,"Sodium Nitrate 96.9%, RDX 1.8%, Camphor 0.8%",correct,Sodium Nitrate,True,True
 2026-11-12,144,Sodium Nitrate,test,,Sodium Nitrate,0.981,"Sodium Nitrate 98.1%, No signal 1.0%, Camphor 0.5%",correct,Sodium Nitrate,True,True
 2026-11-12,145,Sodium Nitrate,train,,Sodium Nitrate,0.987,"Sodium Nitrate 98.7%, RDX 0.6%, No signal 0.2%",correct,Sodium Nitrate,True,True
 2026-11-12,146,Sodium Nitrate,train,,Sodium Nitrate,0.984,"Sodium Nitrate 98.4%, RDX 1.0%, Camphor 0.3%",correct,Sodium Nitrate,True,True
 2026-11-12,147,Sodium Nitrate,train,,Sodium Nitrate,0.992,"Sodium Nitrate 99.2%, No signal 0.5%, Camphor 0.1%",correct,Sodium Nitrate,True,True
-2026-11-12,148,Sodium Nitrate,train,,Sodium Nitrate,0.986,"Sodium Nitrate 98.6%, Urea 0.7%, RDX 0.3%",correct,Unknown,True,False
+2026-11-12,148,Sodium Nitrate,train,,Sodium Nitrate,0.986,"Sodium Nitrate 98.6%, Urea 0.7%, RDX 0.3%",correct,Sodium Nitrate,True,True
 2026-11-12,149,Sodium Nitrate,train,,Sodium Nitrate,0.979,"Sodium Nitrate 97.9%, Camphor 1.4%, No signal 0.3%",correct,Sodium Nitrate,True,True
 2026-11-12,150,Sodium Nitrate,train,,Sodium Nitrate,0.954,"Sodium Nitrate 95.4%, Camphor 4.2%, RDX 0.3%",correct,Sodium Nitrate,True,True
 2026-11-12,151,Sodium Nitrate,test,,Sodium Nitrate,0.954,"Sodium Nitrate 95.4%, RDX 2.0%, No signal 0.9%",correct,Sodium Nitrate,True,True
@@ -278,19 +278,19 @@ session,Test_No,label,split,reason,predicted,confidence,top3,outcome,previous_pr
 2026-11-12,160,Sodium Nitrate,rejected,low signal (SNR 4.7); matches Zinc Dust better than Sodium Nitrate,Unknown,0.659,"Urea 65.9%, RDX 19.5%, Sodium Nitrate 3.6%",unknown,Unknown,True,False
 2026-11-12,161,Sodium Nitrate,train,,Unknown,0.911,"Sodium Nitrate 91.1%, Camphor 6.4%, Urea 1.2%",unknown,Unknown,True,False
 2026-11-12,162,Sodium Nitrate,test,,Unknown,0.671,"Camphor 67.1%, RDX 10.7%, Sodium Nitrate 8.5%",unknown,Unknown,True,False
-2026-11-12,163,Sodium Nitrate,train,,Unknown,0.914,"Sodium Nitrate 91.4%, Camphor 3.7%, Urea 1.3%",unknown,Sodium Nitrate,True,True
+2026-11-12,163,Sodium Nitrate,train,,Unknown,0.914,"Sodium Nitrate 91.4%, Camphor 3.7%, Urea 1.3%",unknown,Unknown,True,False
 2026-11-12,164,Sodium Nitrate,train,,Unknown,0.466,"Sodium Nitrate 46.6%, Ammonium Nitrate 22.9%, DMSO 16.9%",unknown,Unknown,True,False
 2026-11-12,165,Sodium Nitrate,train,,Unknown,0.887,"Sodium Nitrate 88.7%, No signal 5.1%, Urea 2.8%",unknown,Unknown,True,False
 2026-11-12,166,Sodium Nitrate,rejected,low signal (SNR 4.3),No signal,0.466,"No signal 46.6%, RDX 23.0%, Ammonium Nitrate 12.6%",WRONG,No signal,True,False
 2026-11-12,167,Sodium Nitrate,train,,Unknown,0.838,"Sodium Nitrate 83.8%, Urea 6.3%, Potassium Nitrate 5.7%",unknown,Unknown,True,False
-2026-11-12,168,Sodium Nitrate,rejected,low signal (SNR 4.5),No signal,0.304,"No signal 30.4%, TNB 15.7%, RDX 15.6%",WRONG,Unknown,True,False
+2026-11-12,168,Sodium Nitrate,rejected,low signal (SNR 4.5),No signal,0.304,"No signal 30.4%, TNB 15.7%, RDX 15.6%",WRONG,No signal,True,False
 2026-11-12,169,Sodium Nitrate,rejected,matches Zinc Dust better than Sodium Nitrate,Unknown,0.313,"TNT 31.3%, Sodium Nitrate 20.6%, Urea 11.3%",unknown,Unknown,True,False
 2026-11-12,170,Sodium Nitrate,train,,Unknown,0.711,"Sodium Nitrate 71.1%, Camphor 8.5%, Urea 7.0%",unknown,Unknown,True,False
 2026-11-12,171,Sodium Nitrate,train,,Unknown,0.876,"Sodium Nitrate 87.6%, Camphor 5.1%, RDX 3.6%",unknown,Unknown,True,False
 2026-11-12,172,Sodium Nitrate,train,,Unknown,0.694,"Sodium Nitrate 69.4%, DMSO 10.2%, RDX 7.7%",unknown,Unknown,True,False
 2026-11-12,173,Sodium Nitrate,rejected,low signal (SNR 4.0),Unknown,0.356,"Camphor 35.6%, Urea 33.1%, No signal 5.6%",unknown,Unknown,True,False
-2026-11-12,174,Sodium Nitrate,rejected,low signal (SNR 4.5),Unknown,0.601,"Sodium Nitrate 60.1%, RDX 16.3%, Camphor 10.5%",unknown,Sodium Nitrate,True,True
-07-12-2026,1,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.9)",Unknown,0.448,"RDX 44.8%, Urea 19.0%, Potassium Nitrate 9.9%",not a model class,No signal,False,False
+2026-11-12,174,Sodium Nitrate,rejected,low signal (SNR 4.5),Unknown,0.601,"Sodium Nitrate 60.1%, RDX 16.3%, Camphor 10.5%",unknown,Unknown,True,False
+07-12-2026,1,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.9)",Unknown,0.448,"RDX 44.8%, Urea 19.0%, Potassium Nitrate 9.9%",not a model class,Unknown,False,False
 07-12-2026,2,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 4.5)",No signal,0.411,"No signal 41.1%, Sodium Nitrate 20.8%, Urea 18.9%",not a model class,No signal,False,False
 07-12-2026,3,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1)",Unknown,0.544,"RDX 54.4%, Potassium Nitrate 31.2%, Urea 7.4%",not a model class,Unknown,False,False
 07-12-2026,4,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.7)",Unknown,0.886,"RDX 88.6%, Sodium Nitrate 5.9%, DMSO 2.4%",not a model class,Unknown,False,False
@@ -300,34 +300,34 @@ session,Test_No,label,split,reason,predicted,confidence,top3,outcome,previous_pr
 07-12-2026,8,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.6)",Unknown,0.662,"Sodium Nitrate 66.2%, No signal 11.6%, RDX 6.4%",not a model class,Unknown,False,False
 07-12-2026,9,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.1)",Unknown,0.42,"DMSO 42.0%, No signal 24.9%, TNT 11.1%",not a model class,Unknown,False,False
 07-12-2026,10,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.6)",No signal,0.736,"No signal 73.6%, Sodium Nitrate 8.8%, RDX 5.3%",not a model class,No signal,False,False
-07-12-2026,11,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.6)",Unknown,0.528,"Potassium Nitrate 52.8%, Sodium Nitrate 23.7%, No signal 14.7%",not a model class,No signal,False,False
-07-12-2026,12,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.2)",No signal,0.858,"No signal 85.8%, Paracetamol 5.5%, PNBA 4.9%",not a model class,Unknown,False,False
+07-12-2026,11,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.6)",Unknown,0.528,"Potassium Nitrate 52.8%, Sodium Nitrate 23.7%, No signal 14.7%",not a model class,Unknown,False,False
+07-12-2026,12,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.2)",No signal,0.858,"No signal 85.8%, Paracetamol 5.5%, PNBA 4.9%",not a model class,No signal,False,False
 07-12-2026,13,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1)",No signal,0.464,"No signal 46.4%, Sodium Nitrate 19.8%, Potassium Nitrate 14.0%",not a model class,No signal,False,False
 07-12-2026,14,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 2.7)",No signal,0.636,"No signal 63.6%, TNT 30.5%, Camphor 3.1%",not a model class,No signal,False,False
 07-12-2026,15,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 2.7)",Unknown,0.35,"DMSO 35.0%, No signal 32.4%, Camphor 17.6%",not a model class,Unknown,False,False
-07-12-2026,16,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 2.7)",No signal,0.414,"No signal 41.4%, Potassium Nitrate 19.3%, DMSO 16.3%",not a model class,Unknown,False,False
+07-12-2026,16,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 2.7)",No signal,0.414,"No signal 41.4%, Potassium Nitrate 19.3%, DMSO 16.3%",not a model class,No signal,False,False
 07-12-2026,17,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.2)",No signal,0.829,"No signal 82.9%, DMSO 6.7%, Sodium Nitrate 6.5%",not a model class,No signal,False,False
 07-12-2026,18,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.7)",Unknown,0.404,"TNT 40.4%, RDX 20.7%, Potassium Nitrate 15.5%",not a model class,Unknown,False,False
-07-12-2026,19,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.3)",Unknown,0.491,"Potassium Nitrate 49.1%, TNT 15.1%, No signal 11.7%",not a model class,No signal,False,False
+07-12-2026,19,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.3)",Unknown,0.491,"Potassium Nitrate 49.1%, TNT 15.1%, No signal 11.7%",not a model class,Unknown,False,False
 07-12-2026,20,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.3)",No signal,0.498,"No signal 49.8%, Sodium Nitrate 13.7%, DMSO 6.1%",not a model class,No signal,False,False
 07-12-2026,21,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.3)",Unknown,0.549,"Ammonium Nitrate 54.9%, No signal 13.0%, RDX 12.5%",not a model class,Unknown,False,False
 07-12-2026,22,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.848,"Urea 84.8%, Sodium Nitrate 7.0%, RDX 5.5%",not a model class,Unknown,False,False
 07-12-2026,23,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.488,"Camphor 48.8%, Potassium Nitrate 32.0%, RDX 8.0%",not a model class,Unknown,False,False
 07-12-2026,24,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.667,"Urea 66.7%, RDX 12.3%, Camphor 11.4%",not a model class,Unknown,False,False
-07-12-2026,25,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.896,"Urea 89.6%, Sodium Nitrate 5.7%, Camphor 2.4%",not a model class,Urea,False,False
+07-12-2026,25,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.896,"Urea 89.6%, Sodium Nitrate 5.7%, Camphor 2.4%",not a model class,Unknown,False,False
 07-12-2026,26,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.67,"RDX 67.0%, Urea 14.5%, Camphor 12.9%",not a model class,Unknown,False,False
 07-12-2026,27,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.569,"Sodium Nitrate 56.9%, Urea 17.9%, No signal 10.9%",not a model class,Unknown,False,False
 07-12-2026,28,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.845,"Camphor 84.5%, Sodium Nitrate 10.1%, Urea 2.4%",not a model class,Unknown,False,False
 07-12-2026,29,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.67,"Urea 67.0%, RDX 8.7%, Sodium Nitrate 6.2%",not a model class,Unknown,False,False
-07-12-2026,30,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Camphor,0.951,"Camphor 95.1%, Paracetamol 1.3%, Potassium Nitrate 1.2%",not a model class,Unknown,False,False
+07-12-2026,30,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Camphor,0.951,"Camphor 95.1%, Paracetamol 1.3%, Potassium Nitrate 1.2%",not a model class,Camphor,False,False
 07-12-2026,31,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.262,"Sodium Nitrate 26.2%, Urea 25.9%, Potassium Nitrate 17.7%",not a model class,Unknown,False,False
 07-12-2026,32,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.768,"RDX 76.8%, Camphor 13.1%, Urea 6.5%",not a model class,Unknown,False,False
 07-12-2026,33,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.522,"Camphor 52.2%, Urea 28.9%, Sodium Nitrate 10.5%",not a model class,Unknown,False,False
-07-12-2026,34,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.514,"Urea 51.4%, Sodium Nitrate 38.2%, No signal 3.5%",not a model class,No signal,False,False
+07-12-2026,34,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.514,"Urea 51.4%, Sodium Nitrate 38.2%, No signal 3.5%",not a model class,Unknown,False,False
 07-12-2026,35,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.475,"Camphor 47.5%, RDX 13.4%, Urea 11.6%",not a model class,Unknown,False,False
 07-12-2026,36,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.345,"Ammonium Nitrate 34.5%, Potassium Nitrate 23.2%, Camphor 17.8%",not a model class,Unknown,False,False
 07-12-2026,37,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.341,"Sodium Nitrate 34.1%, Camphor 30.8%, RDX 13.9%",not a model class,Unknown,False,False
-07-12-2026,38,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.453,"Camphor 45.3%, RDX 22.1%, No signal 9.2%",not a model class,No signal,False,False
+07-12-2026,38,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.453,"Camphor 45.3%, RDX 22.1%, No signal 9.2%",not a model class,Unknown,False,False
 07-12-2026,39,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.706,"RDX 70.6%, Ammonium Nitrate 11.2%, Potassium Nitrate 6.1%",not a model class,Unknown,False,False
 07-12-2026,40,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.332,"Urea 33.2%, RDX 29.1%, Camphor 21.4%",not a model class,Unknown,False,False
 07-12-2026,41,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.344,"Camphor 34.4%, RDX 25.7%, Urea 19.2%",not a model class,Unknown,False,False
@@ -338,30 +338,30 @@ session,Test_No,label,split,reason,predicted,confidence,top3,outcome,previous_pr
 07-12-2026,46,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.346,"RDX 34.6%, Urea 31.9%, Camphor 20.2%",not a model class,Unknown,False,False
 07-12-2026,47,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.272,"Urea 27.2%, RDX 26.8%, Camphor 26.7%",not a model class,Unknown,False,False
 07-12-2026,48,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.609,"RDX 60.9%, Camphor 16.8%, Sodium Nitrate 13.0%",not a model class,Unknown,False,False
-07-12-2026,49,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Camphor 0.0%, No signal 0.0%",correct,Unknown,False,False
-07-12-2026,50,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, RDX 0.0%",correct,Unknown,False,False
-07-12-2026,51,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Unknown,False,False
-07-12-2026,52,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, No signal 0.0%",correct,Unknown,False,False
-07-12-2026,53,Potassium Nitrate,test,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Unknown,False,False
-07-12-2026,54,Potassium Nitrate,train,,Potassium Nitrate,0.998,"Potassium Nitrate 99.8%, Ammonium Nitrate 0.1%, Camphor 0.0%",correct,Unknown,False,False
-07-12-2026,55,Potassium Nitrate,train,,Potassium Nitrate,0.999,"Potassium Nitrate 99.9%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Unknown,False,False
-07-12-2026,56,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Unknown,False,False
-07-12-2026,57,Potassium Nitrate,test,,Potassium Nitrate,0.997,"Potassium Nitrate 99.7%, Camphor 0.1%, Ammonium Nitrate 0.1%",correct,Unknown,False,False
-07-12-2026,58,Potassium Nitrate,train,,Potassium Nitrate,0.998,"Potassium Nitrate 99.8%, Camphor 0.1%, No signal 0.0%",correct,Unknown,False,False
-07-12-2026,59,Potassium Nitrate,train,,Potassium Nitrate,0.998,"Potassium Nitrate 99.8%, Camphor 0.2%, No signal 0.0%",correct,Unknown,False,False
-07-12-2026,60,Potassium Nitrate,train,,Potassium Nitrate,0.997,"Potassium Nitrate 99.7%, Camphor 0.2%, Ammonium Nitrate 0.0%",correct,Unknown,False,False
-07-12-2026,61,Potassium Nitrate,test,,Potassium Nitrate,0.999,"Potassium Nitrate 99.9%, Urea 0.0%, Camphor 0.0%",correct,Unknown,False,False
-07-12-2026,62,Potassium Nitrate,train,,Potassium Nitrate,0.999,"Potassium Nitrate 99.9%, Ammonium Nitrate 0.1%, No signal 0.0%",correct,Unknown,False,False
-07-12-2026,63,Potassium Nitrate,train,,Potassium Nitrate,0.996,"Potassium Nitrate 99.6%, No signal 0.2%, Camphor 0.1%",correct,Unknown,False,False
-07-12-2026,64,Potassium Nitrate,test,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Camphor 0.0%, Ammonium Nitrate 0.0%",correct,Unknown,False,False
-07-12-2026,65,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Unknown,False,False
-07-12-2026,66,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Unknown,False,False
-07-12-2026,67,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Camphor 0.0%, Ammonium Nitrate 0.0%",correct,Unknown,False,False
-07-12-2026,68,Potassium Nitrate,test,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Unknown,False,False
-07-12-2026,69,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Unknown,False,False
-07-12-2026,70,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Camphor 0.0%, Ammonium Nitrate 0.0%",correct,Unknown,False,False
-07-12-2026,71,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Unknown,False,False
-07-12-2026,72,Potassium Nitrate,train,,Potassium Nitrate,0.999,"Potassium Nitrate 99.9%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Unknown,False,False
+07-12-2026,49,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Camphor 0.0%, No signal 0.0%",correct,Potassium Nitrate,True,True
+07-12-2026,50,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, RDX 0.0%",correct,Potassium Nitrate,True,True
+07-12-2026,51,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+07-12-2026,52,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, No signal 0.0%",correct,Potassium Nitrate,True,True
+07-12-2026,53,Potassium Nitrate,test,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+07-12-2026,54,Potassium Nitrate,train,,Potassium Nitrate,0.998,"Potassium Nitrate 99.8%, Ammonium Nitrate 0.1%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+07-12-2026,55,Potassium Nitrate,train,,Potassium Nitrate,0.999,"Potassium Nitrate 99.9%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+07-12-2026,56,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+07-12-2026,57,Potassium Nitrate,test,,Potassium Nitrate,0.997,"Potassium Nitrate 99.7%, Camphor 0.1%, Ammonium Nitrate 0.1%",correct,Potassium Nitrate,True,True
+07-12-2026,58,Potassium Nitrate,train,,Potassium Nitrate,0.998,"Potassium Nitrate 99.8%, Camphor 0.1%, No signal 0.0%",correct,Potassium Nitrate,True,True
+07-12-2026,59,Potassium Nitrate,train,,Potassium Nitrate,0.998,"Potassium Nitrate 99.8%, Camphor 0.2%, No signal 0.0%",correct,Potassium Nitrate,True,True
+07-12-2026,60,Potassium Nitrate,train,,Potassium Nitrate,0.997,"Potassium Nitrate 99.7%, Camphor 0.2%, Ammonium Nitrate 0.0%",correct,Potassium Nitrate,True,True
+07-12-2026,61,Potassium Nitrate,test,,Potassium Nitrate,0.999,"Potassium Nitrate 99.9%, Urea 0.0%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+07-12-2026,62,Potassium Nitrate,train,,Potassium Nitrate,0.999,"Potassium Nitrate 99.9%, Ammonium Nitrate 0.1%, No signal 0.0%",correct,Potassium Nitrate,True,True
+07-12-2026,63,Potassium Nitrate,train,,Potassium Nitrate,0.996,"Potassium Nitrate 99.6%, No signal 0.2%, Camphor 0.1%",correct,Potassium Nitrate,True,True
+07-12-2026,64,Potassium Nitrate,test,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Camphor 0.0%, Ammonium Nitrate 0.0%",correct,Potassium Nitrate,True,True
+07-12-2026,65,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+07-12-2026,66,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+07-12-2026,67,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Camphor 0.0%, Ammonium Nitrate 0.0%",correct,Potassium Nitrate,True,True
+07-12-2026,68,Potassium Nitrate,test,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+07-12-2026,69,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+07-12-2026,70,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Camphor 0.0%, Ammonium Nitrate 0.0%",correct,Potassium Nitrate,True,True
+07-12-2026,71,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+07-12-2026,72,Potassium Nitrate,train,,Potassium Nitrate,0.999,"Potassium Nitrate 99.9%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Potassium Nitrate,True,True
 07-12-2026,73,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",Unknown,0.439,"RDX 43.9%, Sodium Nitrate 29.3%, Urea 18.3%",not a model class,Unknown,False,False
 07-12-2026,74,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",Unknown,0.584,"RDX 58.4%, Camphor 27.5%, Potassium Nitrate 10.9%",not a model class,Unknown,False,False
 07-12-2026,75,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",Unknown,0.578,"Camphor 57.8%, Potassium Nitrate 12.6%, Urea 10.1%",not a model class,Unknown,False,False
@@ -377,27 +377,27 @@ session,Test_No,label,split,reason,predicted,confidence,top3,outcome,previous_pr
 07-12-2026,85,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); matches Paracetamol better than Zinc Dust",Unknown,0.403,"Sodium Nitrate 40.3%, No signal 33.8%, Potassium Nitrate 11.9%",not a model class,Unknown,False,False
 07-12-2026,86,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); matches Paracetamol better than Zinc Dust",Unknown,0.828,"Potassium Nitrate 82.8%, Camphor 6.5%, Urea 5.9%",not a model class,Unknown,False,False
 07-12-2026,87,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); matches Paracetamol better than Zinc Dust",Unknown,0.772,"Sodium Nitrate 77.2%, No signal 7.9%, Camphor 5.0%",not a model class,Unknown,False,False
-07-12-2026,88,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); matches Paracetamol better than Zinc Dust",Unknown,0.544,"Sodium Nitrate 54.4%, No signal 21.0%, Potassium Nitrate 6.8%",not a model class,No signal,False,False
-07-12-2026,89,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); matches Sodium Nitrate better than Zinc Dust",No signal,0.245,"No signal 24.5%, Potassium Nitrate 17.5%, Camphor 16.0%",not a model class,Unknown,False,False
-07-12-2026,90,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); matches Sodium Nitrate better than Zinc Dust",No signal,0.379,"No signal 37.9%, Camphor 21.8%, Urea 20.0%",not a model class,Unknown,False,False
+07-12-2026,88,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); matches Paracetamol better than Zinc Dust",Unknown,0.544,"Sodium Nitrate 54.4%, No signal 21.0%, Potassium Nitrate 6.8%",not a model class,Unknown,False,False
+07-12-2026,89,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); matches Sodium Nitrate better than Zinc Dust",No signal,0.245,"No signal 24.5%, Potassium Nitrate 17.5%, Camphor 16.0%",not a model class,No signal,False,False
+07-12-2026,90,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); matches Sodium Nitrate better than Zinc Dust",No signal,0.379,"No signal 37.9%, Camphor 21.8%, Urea 20.0%",not a model class,No signal,False,False
 07-12-2026,91,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",Unknown,0.661,"Camphor 66.1%, Potassium Nitrate 23.2%, Sodium Nitrate 6.1%",not a model class,Unknown,False,False
 07-12-2026,92,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",Unknown,0.586,"RDX 58.6%, No signal 14.8%, Camphor 10.6%",not a model class,Unknown,False,False
 07-12-2026,93,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",Unknown,0.34,"Camphor 34.0%, Paracetamol 19.2%, Potassium Nitrate 15.5%",not a model class,Unknown,False,False
-07-12-2026,94,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); matches Sodium Nitrate better than Zinc Dust",Unknown,0.814,"Camphor 81.4%, No signal 9.8%, Potassium Nitrate 4.2%",not a model class,No signal,False,False
+07-12-2026,94,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); matches Sodium Nitrate better than Zinc Dust",Unknown,0.814,"Camphor 81.4%, No signal 9.8%, Potassium Nitrate 4.2%",not a model class,Unknown,False,False
 07-12-2026,95,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",Unknown,0.773,"Urea 77.3%, No signal 6.9%, Camphor 6.6%",not a model class,Unknown,False,False
 07-12-2026,96,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",Unknown,0.392,"Camphor 39.2%, Sodium Nitrate 26.6%, Urea 26.6%",not a model class,Unknown,False,False
 07-12-2026,97,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",Unknown,0.435,"RDX 43.5%, No signal 30.0%, Camphor 9.4%",not a model class,Unknown,False,False
 07-12-2026,98,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 4.3)",Unknown,0.611,"Camphor 61.1%, Urea 36.2%, No signal 1.0%",not a model class,Unknown,False,False
 07-12-2026,99,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",Unknown,0.457,"Sodium Nitrate 45.7%, No signal 21.7%, Potassium Nitrate 12.5%",not a model class,Unknown,False,False
 07-12-2026,100,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",Unknown,0.617,"RDX 61.7%, Sodium Nitrate 18.8%, Camphor 14.8%",not a model class,Unknown,False,False
-07-12-2026,101,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 4.8)",Unknown,0.549,"Camphor 54.9%, Urea 21.9%, Potassium Nitrate 9.1%",not a model class,No signal,False,False
-07-12-2026,102,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 4.0)",No signal,0.702,"No signal 70.2%, Potassium Nitrate 16.4%, Camphor 3.7%",not a model class,Unknown,False,False
+07-12-2026,101,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 4.8)",Unknown,0.549,"Camphor 54.9%, Urea 21.9%, Potassium Nitrate 9.1%",not a model class,Unknown,False,False
+07-12-2026,102,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 4.0)",No signal,0.702,"No signal 70.2%, Potassium Nitrate 16.4%, Camphor 3.7%",not a model class,No signal,False,False
 07-12-2026,103,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 4.8)",Unknown,0.845,"Urea 84.5%, Camphor 12.8%, Ammonium Nitrate 0.5%",not a model class,Unknown,False,False
-07-12-2026,104,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 4.2)",Unknown,0.443,"Potassium Nitrate 44.3%, No signal 14.6%, Napthalene 9.0%",not a model class,No signal,False,False
-07-12-2026,105,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 4.8)",No signal,0.41,"No signal 41.0%, Sodium Nitrate 15.3%, DMSO 14.1%",not a model class,Unknown,False,False
+07-12-2026,104,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 4.2)",Unknown,0.443,"Potassium Nitrate 44.3%, No signal 14.6%, Napthalene 9.0%",not a model class,Unknown,False,False
+07-12-2026,105,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 4.8)",No signal,0.41,"No signal 41.0%, Sodium Nitrate 15.3%, DMSO 14.1%",not a model class,No signal,False,False
 07-12-2026,106,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 5.0)",Unknown,0.439,"RDX 43.9%, Urea 26.2%, Sodium Nitrate 25.9%",not a model class,Unknown,False,False
-07-12-2026,107,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.5)",No signal,0.545,"No signal 54.5%, Urea 22.8%, Ammonium Nitrate 5.4%",not a model class,Unknown,False,False
-07-12-2026,108,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 2.9)",No signal,0.902,"No signal 90.2%, Camphor 4.0%, Sodium Nitrate 3.4%",not a model class,Unknown,False,False
+07-12-2026,107,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.5)",No signal,0.545,"No signal 54.5%, Urea 22.8%, Ammonium Nitrate 5.4%",not a model class,No signal,False,False
+07-12-2026,108,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 2.9)",No signal,0.902,"No signal 90.2%, Camphor 4.0%, Sodium Nitrate 3.4%",not a model class,No signal,False,False
 07-12-2026,109,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.418,"Camphor 41.8%, RDX 37.2%, Urea 12.7%",not a model class,Unknown,False,False
 07-12-2026,110,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.572,"Urea 57.2%, Potassium Nitrate 18.6%, No signal 16.9%",not a model class,Unknown,False,False
 07-12-2026,111,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.773,"RDX 77.3%, Camphor 11.8%, Sodium Nitrate 4.5%",not a model class,Unknown,False,False
@@ -432,7 +432,7 @@ session,Test_No,label,split,reason,predicted,confidence,top3,outcome,previous_pr
 08-12-2026,4,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",Unknown,0.508,"Urea 50.8%, Camphor 22.3%, Potassium Nitrate 6.7%",not a model class,Unknown,False,False
 08-12-2026,5,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",Unknown,0.917,"RDX 91.7%, Camphor 5.4%, Urea 1.5%",not a model class,Unknown,False,False
 08-12-2026,6,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",Unknown,0.77,"RDX 77.0%, Camphor 10.0%, No signal 3.9%",not a model class,Unknown,False,False
-08-12-2026,7,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",Unknown,0.676,"Camphor 67.6%, RDX 22.4%, No signal 4.9%",not a model class,No signal,False,False
+08-12-2026,7,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",Unknown,0.676,"Camphor 67.6%, RDX 22.4%, No signal 4.9%",not a model class,Unknown,False,False
 08-12-2026,8,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",No signal,0.487,"No signal 48.7%, Camphor 16.0%, RDX 10.8%",not a model class,No signal,False,False
 08-12-2026,9,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",Unknown,0.393,"Urea 39.3%, No signal 15.7%, Camphor 11.7%",not a model class,Unknown,False,False
 08-12-2026,10,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); matches Sodium Nitrate better than Zinc Dust",Unknown,0.488,"RDX 48.8%, Sodium Nitrate 22.9%, Camphor 8.9%",not a model class,Unknown,False,False
@@ -446,25 +446,25 @@ session,Test_No,label,split,reason,predicted,confidence,top3,outcome,previous_pr
 08-12-2026,18,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",Unknown,0.744,"RDX 74.4%, Urea 13.4%, Camphor 5.3%",not a model class,Unknown,False,False
 08-12-2026,19,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 4.1)",No signal,0.338,"No signal 33.8%, RDX 20.7%, Sodium Nitrate 20.5%",not a model class,No signal,False,False
 08-12-2026,20,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.6)",Unknown,0.256,"Camphor 25.6%, Urea 19.7%, Sodium Nitrate 19.6%",not a model class,Unknown,False,False
-08-12-2026,21,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 4.8)",Unknown,0.274,"PNBA 27.4%, Sodium Nitrate 22.9%, No signal 18.1%",not a model class,No signal,False,False
+08-12-2026,21,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 4.8)",Unknown,0.274,"PNBA 27.4%, Sodium Nitrate 22.9%, No signal 18.1%",not a model class,Unknown,False,False
 08-12-2026,22,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.9)",Unknown,0.456,"Potassium Nitrate 45.6%, Camphor 22.6%, No signal 10.4%",not a model class,Unknown,False,False
 08-12-2026,23,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 4.1)",Unknown,0.532,"RDX 53.2%, Camphor 22.4%, No signal 6.4%",not a model class,Unknown,False,False
-08-12-2026,24,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",Unknown,0.514,"Sodium Nitrate 51.4%, No signal 37.6%, RDX 4.3%",not a model class,No signal,False,False
+08-12-2026,24,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",Unknown,0.514,"Sodium Nitrate 51.4%, No signal 37.6%, RDX 4.3%",not a model class,Unknown,False,False
 08-12-2026,25,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",No signal,0.636,"No signal 63.6%, Urea 10.1%, TNT 9.1%",not a model class,No signal,False,False
-08-12-2026,26,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",Unknown,0.528,"Camphor 52.8%, Potassium Nitrate 13.3%, No signal 13.0%",not a model class,No signal,False,False
+08-12-2026,26,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",Unknown,0.528,"Camphor 52.8%, Potassium Nitrate 13.3%, No signal 13.0%",not a model class,Unknown,False,False
 08-12-2026,27,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",Unknown,0.61,"RDX 61.0%, Ammonium Nitrate 23.3%, No signal 7.9%",not a model class,Unknown,False,False
 08-12-2026,28,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.6)",Unknown,0.472,"Sodium Nitrate 47.2%, No signal 28.0%, RDX 10.7%",not a model class,Unknown,False,False
 08-12-2026,29,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.5)",Unknown,0.409,"Camphor 40.9%, No signal 31.4%, Paracetamol 8.8%",not a model class,Unknown,False,False
 08-12-2026,30,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.7)",No signal,0.404,"No signal 40.4%, Sodium Nitrate 16.5%, Camphor 15.0%",not a model class,No signal,False,False
-08-12-2026,31,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 5.0)",Unknown,0.353,"Potassium Nitrate 35.3%, No signal 25.5%, Camphor 12.2%",not a model class,No signal,False,False
+08-12-2026,31,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 5.0)",Unknown,0.353,"Potassium Nitrate 35.3%, No signal 25.5%, Camphor 12.2%",not a model class,Unknown,False,False
 08-12-2026,32,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.6)",Unknown,0.906,"Potassium Nitrate 90.6%, RDX 6.4%, Sodium Nitrate 0.9%",not a model class,Unknown,False,False
 08-12-2026,33,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.1)",Unknown,0.712,"RDX 71.2%, DMSO 15.6%, TNT 3.2%",not a model class,Unknown,False,False
-08-12-2026,34,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.8)",Camphor,0.992,"Camphor 99.2%, RDX 0.3%, TNT 0.2%",not a model class,Unknown,False,False
+08-12-2026,34,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.8)",Camphor,0.992,"Camphor 99.2%, RDX 0.3%, TNT 0.2%",not a model class,Camphor,False,False
 08-12-2026,35,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.5)",Unknown,0.639,"Camphor 63.9%, TNB 21.3%, RDX 4.5%",not a model class,Unknown,False,False
 08-12-2026,36,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.5)",Unknown,0.696,"Camphor 69.6%, Paracetamol 8.3%, RDX 5.0%",not a model class,Unknown,False,False
-08-12-2026,37,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.4)",Unknown,0.33,"Urea 33.0%, No signal 31.9%, PNBA 10.3%",not a model class,No signal,False,False
-08-12-2026,38,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.5)",Unknown,0.845,"Potassium Nitrate 84.5%, Urea 5.1%, TNT 3.5%",not a model class,No signal,False,False
-08-12-2026,39,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.6)",No signal,0.613,"No signal 61.3%, DMSO 12.0%, Potassium Nitrate 11.4%",not a model class,Unknown,False,False
+08-12-2026,37,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.4)",Unknown,0.33,"Urea 33.0%, No signal 31.9%, PNBA 10.3%",not a model class,Unknown,False,False
+08-12-2026,38,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.5)",Unknown,0.845,"Potassium Nitrate 84.5%, Urea 5.1%, TNT 3.5%",not a model class,Unknown,False,False
+08-12-2026,39,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.6)",No signal,0.613,"No signal 61.3%, DMSO 12.0%, Potassium Nitrate 11.4%",not a model class,No signal,False,False
 08-12-2026,40,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.0)",No signal,0.464,"No signal 46.4%, Camphor 34.8%, TNB 8.7%",not a model class,No signal,False,False
 08-12-2026,41,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.6)",No signal,0.738,"No signal 73.8%, Camphor 12.1%, TNT 4.2%",not a model class,No signal,False,False
 08-12-2026,42,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.7)",Unknown,0.342,"Paracetamol 34.2%, No signal 24.4%, Sodium Nitrate 21.5%",not a model class,Unknown,False,False
@@ -473,11 +473,11 @@ session,Test_No,label,split,reason,predicted,confidence,top3,outcome,previous_pr
 08-12-2026,45,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",Unknown,0.432,"DMSO 43.2%, Sodium Nitrate 28.1%, No signal 23.2%",not a model class,Unknown,False,False
 08-12-2026,46,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.5)",No signal,0.32,"No signal 32.0%, Camphor 31.5%, Potassium Nitrate 19.9%",not a model class,No signal,False,False
 08-12-2026,47,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 4.0)",Unknown,0.487,"Ammonium Nitrate 48.7%, No signal 24.1%, TNB 7.7%",not a model class,Unknown,False,False
-08-12-2026,48,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.1)",Unknown,0.254,"Urea 25.4%, No signal 24.5%, Sodium Nitrate 19.2%",not a model class,No signal,False,False
+08-12-2026,48,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.1)",Unknown,0.254,"Urea 25.4%, No signal 24.5%, Sodium Nitrate 19.2%",not a model class,Unknown,False,False
 08-12-2026,49,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.1)",Unknown,0.359,"Paracetamol 35.9%, No signal 31.4%, Potassium Nitrate 15.1%",not a model class,Unknown,False,False
-08-12-2026,50,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.2)",Unknown,0.298,"Potassium Nitrate 29.8%, No signal 21.9%, Camphor 16.7%",not a model class,No signal,False,False
+08-12-2026,50,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.2)",Unknown,0.298,"Potassium Nitrate 29.8%, No signal 21.9%, Camphor 16.7%",not a model class,Unknown,False,False
 08-12-2026,51,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.8)",Unknown,0.872,"Urea 87.2%, No signal 3.4%, Sodium Nitrate 3.1%",not a model class,Unknown,False,False
-08-12-2026,52,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.3)",No signal,0.678,"No signal 67.8%, Sodium Nitrate 23.5%, Paracetamol 4.1%",not a model class,Unknown,False,False
+08-12-2026,52,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 3.3)",No signal,0.678,"No signal 67.8%, Sodium Nitrate 23.5%, Paracetamol 4.1%",not a model class,No signal,False,False
 08-12-2026,53,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 4.2)",Unknown,0.22,"Ammonium Nitrate 22.0%, Urea 15.9%, Potassium Nitrate 13.4%",not a model class,Unknown,False,False
 08-12-2026,54,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",Unknown,0.392,"RDX 39.2%, Camphor 32.9%, Urea 16.6%",not a model class,Unknown,False,False
 08-12-2026,55,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",No signal,0.412,"No signal 41.2%, Camphor 28.7%, Paracetamol 7.7%",not a model class,No signal,False,False
@@ -493,40 +493,40 @@ session,Test_No,label,split,reason,predicted,confidence,top3,outcome,previous_pr
 08-12-2026,65,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 4.8)",Unknown,0.483,"RDX 48.3%, Camphor 40.1%, Urea 4.9%",not a model class,Unknown,False,False
 08-12-2026,66,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 4.7)",Unknown,0.859,"Camphor 85.9%, Potassium Nitrate 5.5%, No signal 3.9%",not a model class,Unknown,False,False
 08-12-2026,67,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1)",Unknown,0.779,"Urea 77.9%, Sodium Nitrate 10.4%, Ammonium Nitrate 6.1%",not a model class,Unknown,False,False
-08-12-2026,68,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 4.7)",Unknown,0.901,"Camphor 90.1%, Potassium Nitrate 4.1%, Urea 3.0%",not a model class,No signal,False,False
-08-12-2026,69,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 4.4)",No signal,0.417,"No signal 41.7%, RDX 23.6%, Potassium Nitrate 14.3%",not a model class,Unknown,False,False
-08-12-2026,70,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 4.8)",Unknown,0.538,"Camphor 53.8%, No signal 20.9%, Potassium Nitrate 9.1%",not a model class,No signal,False,False
-08-12-2026,71,Camphor,train,,Camphor,0.997,"Camphor 99.7%, No signal 0.2%, Urea 0.1%",correct,No signal,False,False
-08-12-2026,72,Camphor,rejected,low signal (SNR 4.6),Camphor,0.999,"Camphor 99.9%, Potassium Nitrate 0.1%, RDX 0.0%",correct,Unknown,False,False
-08-12-2026,73,Camphor,train,,Camphor,0.986,"Camphor 98.6%, Urea 0.7%, Paracetamol 0.4%",correct,Unknown,False,False
-08-12-2026,74,Camphor,train,,Camphor,0.998,"Camphor 99.8%, Urea 0.1%, Potassium Nitrate 0.1%",correct,Unknown,False,False
-08-12-2026,75,Camphor,rejected,low signal (SNR 4.9),Camphor,0.991,"Camphor 99.1%, No signal 0.4%, Urea 0.2%",correct,No signal,False,False
-08-12-2026,76,Camphor,rejected,low signal (SNR 4.4),Camphor,0.986,"Camphor 98.6%, No signal 0.9%, Paracetamol 0.1%",correct,No signal,False,False
-08-12-2026,77,Camphor,rejected,low signal (SNR 4.1),Camphor,0.997,"Camphor 99.7%, Urea 0.2%, RDX 0.0%",correct,Unknown,False,False
-08-12-2026,78,Camphor,train,,Camphor,0.997,"Camphor 99.7%, Paracetamol 0.2%, Urea 0.0%",correct,Unknown,False,False
-08-12-2026,79,Camphor,test,,Camphor,0.999,"Camphor 99.9%, Urea 0.0%, Paracetamol 0.0%",correct,No signal,False,False
-08-12-2026,80,Camphor,rejected,low signal (SNR 4.6),Camphor,0.995,"Camphor 99.5%, Paracetamol 0.1%, No signal 0.1%",correct,Unknown,False,False
-08-12-2026,81,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Urea 0.0%, Potassium Nitrate 0.0%",correct,Unknown,False,False
-08-12-2026,82,Camphor,train,,Camphor,0.999,"Camphor 99.9%, No signal 0.0%, Urea 0.0%",correct,Unknown,False,False
-08-12-2026,83,Camphor,test,,Camphor,0.998,"Camphor 99.8%, Urea 0.1%, Paracetamol 0.1%",correct,Unknown,False,False
-08-12-2026,84,Camphor,train,,Camphor,0.958,"Camphor 95.8%, Urea 3.8%, RDX 0.1%",correct,Unknown,False,False
-08-12-2026,85,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Urea 0.0%, Paracetamol 0.0%",correct,Unknown,False,False
-08-12-2026,86,Camphor,test,,Camphor,0.999,"Camphor 99.9%, Urea 0.1%, Potassium Nitrate 0.0%",correct,Unknown,False,False
-08-12-2026,87,Camphor,train,,Camphor,0.999,"Camphor 99.9%, RDX 0.0%, Sodium Nitrate 0.0%",correct,Unknown,False,False
-08-12-2026,88,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Urea 0.1%, RDX 0.0%",correct,Unknown,False,False
-08-12-2026,89,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Urea 0.0%, Paracetamol 0.0%",correct,Unknown,False,False
-08-12-2026,90,Camphor,test,,Camphor,1.0,"Camphor 100.0%, Urea 0.0%, Potassium Nitrate 0.0%",correct,Unknown,False,False
-08-12-2026,91,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Urea 0.0%, Paracetamol 0.0%",correct,Unknown,False,False
-08-12-2026,92,Camphor,rejected,low signal (SNR 4.8),Unknown,0.912,"Camphor 91.2%, Ammonium Nitrate 2.5%, No signal 1.9%",unknown,No signal,False,False
-08-12-2026,93,Camphor,rejected,low signal (SNR 4.7),Camphor,0.996,"Camphor 99.6%, No signal 0.2%, PNBA 0.1%",correct,No signal,False,False
-08-12-2026,94,Camphor,train,,Unknown,0.793,"Camphor 79.3%, Urea 8.8%, Sodium Nitrate 8.6%",unknown,Unknown,False,False
-08-12-2026,95,Camphor,train,,Camphor,0.959,"Camphor 95.9%, RDX 2.6%, Sodium Nitrate 1.0%",correct,Unknown,False,False
-08-12-2026,96,Camphor,test,,Camphor,0.997,"Camphor 99.7%, Napthalene 0.1%, Paracetamol 0.1%",correct,No signal,False,False
-08-12-2026,97,Camphor,rejected,low signal (SNR 4.0); matches Zinc Dust better than Camphor,Unknown,0.865,"Camphor 86.5%, No signal 5.2%, PNBA 3.0%",unknown,Unknown,False,False
-08-12-2026,98,Camphor,rejected,low signal (SNR 4.2),Camphor,0.957,"Camphor 95.7%, Sodium Nitrate 3.4%, Potassium Nitrate 0.4%",correct,Unknown,False,False
-08-12-2026,99,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Urea 0.0%, Potassium Nitrate 0.0%",correct,Unknown,False,False
-08-12-2026,100,Camphor,train,,Camphor,0.997,"Camphor 99.7%, Urea 0.2%, Paracetamol 0.0%",correct,Unknown,False,False
-08-12-2026,101,Camphor,train,,Camphor,0.998,"Camphor 99.8%, Potassium Nitrate 0.1%, Urea 0.1%",correct,Unknown,False,False
+08-12-2026,68,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 4.7)",Unknown,0.901,"Camphor 90.1%, Potassium Nitrate 4.1%, Urea 3.0%",not a model class,Unknown,False,False
+08-12-2026,69,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 4.4)",No signal,0.417,"No signal 41.7%, RDX 23.6%, Potassium Nitrate 14.3%",not a model class,No signal,False,False
+08-12-2026,70,Zinc Dust,rejected,"Zinc Dust: a metal gives no Raman spectrum, indistinguishable from the empty holder; Zinc Dust has only 0 good scans (need 1); low signal (SNR 4.8)",Unknown,0.538,"Camphor 53.8%, No signal 20.9%, Potassium Nitrate 9.1%",not a model class,Unknown,False,False
+08-12-2026,71,Camphor,train,,Camphor,0.997,"Camphor 99.7%, No signal 0.2%, Urea 0.1%",correct,Camphor,True,True
+08-12-2026,72,Camphor,rejected,low signal (SNR 4.6),Camphor,0.999,"Camphor 99.9%, Potassium Nitrate 0.1%, RDX 0.0%",correct,Camphor,True,True
+08-12-2026,73,Camphor,train,,Camphor,0.986,"Camphor 98.6%, Urea 0.7%, Paracetamol 0.4%",correct,Camphor,True,True
+08-12-2026,74,Camphor,train,,Camphor,0.998,"Camphor 99.8%, Urea 0.1%, Potassium Nitrate 0.1%",correct,Camphor,True,True
+08-12-2026,75,Camphor,rejected,low signal (SNR 4.9),Camphor,0.991,"Camphor 99.1%, No signal 0.4%, Urea 0.2%",correct,Camphor,True,True
+08-12-2026,76,Camphor,rejected,low signal (SNR 4.4),Camphor,0.986,"Camphor 98.6%, No signal 0.9%, Paracetamol 0.1%",correct,Camphor,True,True
+08-12-2026,77,Camphor,rejected,low signal (SNR 4.1),Camphor,0.997,"Camphor 99.7%, Urea 0.2%, RDX 0.0%",correct,Camphor,True,True
+08-12-2026,78,Camphor,train,,Camphor,0.997,"Camphor 99.7%, Paracetamol 0.2%, Urea 0.0%",correct,Camphor,True,True
+08-12-2026,79,Camphor,test,,Camphor,0.999,"Camphor 99.9%, Urea 0.0%, Paracetamol 0.0%",correct,Camphor,True,True
+08-12-2026,80,Camphor,rejected,low signal (SNR 4.6),Camphor,0.995,"Camphor 99.5%, Paracetamol 0.1%, No signal 0.1%",correct,Camphor,True,True
+08-12-2026,81,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Urea 0.0%, Potassium Nitrate 0.0%",correct,Camphor,True,True
+08-12-2026,82,Camphor,train,,Camphor,0.999,"Camphor 99.9%, No signal 0.0%, Urea 0.0%",correct,Camphor,True,True
+08-12-2026,83,Camphor,test,,Camphor,0.998,"Camphor 99.8%, Urea 0.1%, Paracetamol 0.1%",correct,Camphor,True,True
+08-12-2026,84,Camphor,train,,Camphor,0.958,"Camphor 95.8%, Urea 3.8%, RDX 0.1%",correct,Camphor,True,True
+08-12-2026,85,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Urea 0.0%, Paracetamol 0.0%",correct,Camphor,True,True
+08-12-2026,86,Camphor,test,,Camphor,0.999,"Camphor 99.9%, Urea 0.1%, Potassium Nitrate 0.0%",correct,Camphor,True,True
+08-12-2026,87,Camphor,train,,Camphor,0.999,"Camphor 99.9%, RDX 0.0%, Sodium Nitrate 0.0%",correct,Camphor,True,True
+08-12-2026,88,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Urea 0.1%, RDX 0.0%",correct,Camphor,True,True
+08-12-2026,89,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Urea 0.0%, Paracetamol 0.0%",correct,Camphor,True,True
+08-12-2026,90,Camphor,test,,Camphor,1.0,"Camphor 100.0%, Urea 0.0%, Potassium Nitrate 0.0%",correct,Camphor,True,True
+08-12-2026,91,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Urea 0.0%, Paracetamol 0.0%",correct,Camphor,True,True
+08-12-2026,92,Camphor,rejected,low signal (SNR 4.8),Unknown,0.912,"Camphor 91.2%, Ammonium Nitrate 2.5%, No signal 1.9%",unknown,Unknown,True,False
+08-12-2026,93,Camphor,rejected,low signal (SNR 4.7),Camphor,0.996,"Camphor 99.6%, No signal 0.2%, PNBA 0.1%",correct,Camphor,True,True
+08-12-2026,94,Camphor,train,,Unknown,0.793,"Camphor 79.3%, Urea 8.8%, Sodium Nitrate 8.6%",unknown,Unknown,True,False
+08-12-2026,95,Camphor,train,,Camphor,0.959,"Camphor 95.9%, RDX 2.6%, Sodium Nitrate 1.0%",correct,Camphor,True,True
+08-12-2026,96,Camphor,test,,Camphor,0.997,"Camphor 99.7%, Napthalene 0.1%, Paracetamol 0.1%",correct,Camphor,True,True
+08-12-2026,97,Camphor,rejected,low signal (SNR 4.0); matches Zinc Dust better than Camphor,Unknown,0.865,"Camphor 86.5%, No signal 5.2%, PNBA 3.0%",unknown,Unknown,True,False
+08-12-2026,98,Camphor,rejected,low signal (SNR 4.2),Camphor,0.957,"Camphor 95.7%, Sodium Nitrate 3.4%, Potassium Nitrate 0.4%",correct,Camphor,True,True
+08-12-2026,99,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Urea 0.0%, Potassium Nitrate 0.0%",correct,Camphor,True,True
+08-12-2026,100,Camphor,train,,Camphor,0.997,"Camphor 99.7%, Urea 0.2%, Paracetamol 0.0%",correct,Camphor,True,True
+08-12-2026,101,Camphor,train,,Camphor,0.998,"Camphor 99.8%, Potassium Nitrate 0.1%, Urea 0.1%",correct,Camphor,True,True
 08-12-2026,102,Potassium Dichromate,train,,Potassium Dichromate,1.0,"Potassium Dichromate 100.0%, No signal 0.0%, TNB 0.0%",correct,Potassium Dichromate,True,True
 08-12-2026,103,Potassium Dichromate,train,,Potassium Dichromate,1.0,"Potassium Dichromate 100.0%, Camphor 0.0%, TNB 0.0%",correct,Potassium Dichromate,True,True
 08-12-2026,104,Potassium Dichromate,train,,Potassium Dichromate,1.0,"Potassium Dichromate 100.0%, No signal 0.0%, Camphor 0.0%",correct,Potassium Dichromate,True,True
@@ -575,7 +575,7 @@ session,Test_No,label,split,reason,predicted,confidence,top3,outcome,previous_pr
 08-12-2026,147,DMSO,rejected,low signal (SNR 3.3),Unknown,0.883,"DMSO 88.3%, TNB 6.0%, No signal 2.9%",unknown,Unknown,True,False
 08-12-2026,148,DMSO,rejected,low signal (SNR 3.7),Unknown,0.978,"DMSO 97.8%, No signal 1.5%, Potassium Nitrate 0.6%",unknown,Unknown,True,False
 08-12-2026,149,DMSO,rejected,low signal (SNR 3.9),Unknown,0.649,"DMSO 64.9%, RDX 34.1%, No signal 0.2%",unknown,Unknown,True,False
-08-12-2026,150,DMSO,rejected,low signal (SNR 3.4); matches DNT better than DMSO,Unknown,0.727,"DMSO 72.7%, RDX 15.9%, Potassium Nitrate 6.9%",unknown,DMSO,True,True
+08-12-2026,150,DMSO,rejected,low signal (SNR 3.4); matches DNT better than DMSO,Unknown,0.727,"DMSO 72.7%, RDX 15.9%, Potassium Nitrate 6.9%",unknown,Unknown,True,False
 08-12-2026,151,DMSO,rejected,low signal (SNR 3.6),Unknown,0.663,"DMSO 66.3%, Sodium Nitrate 10.9%, No signal 9.8%",unknown,Unknown,True,False
 08-12-2026,152,DMSO,train,,DMSO,0.998,"DMSO 99.8%, RDX 0.1%, Ammonium Nitrate 0.0%",correct,DMSO,True,True
 08-12-2026,153,DMSO,train,,DMSO,1.0,"DMSO 100.0%, Sodium Nitrate 0.0%, Napthalene 0.0%",correct,DMSO,True,True
@@ -588,7 +588,7 @@ session,Test_No,label,split,reason,predicted,confidence,top3,outcome,previous_pr
 08-12-2026,160,DMSO,test,,Unknown,0.9,"DMSO 90.0%, Potassium Nitrate 8.8%, RDX 0.6%",unknown,Unknown,True,False
 08-12-2026,161,DMSO,train,,DMSO,0.999,"DMSO 99.9%, Sodium Nitrate 0.0%, RDX 0.0%",correct,DMSO,True,True
 08-12-2026,162,DMSO,rejected,low signal (SNR 4.6),DMSO,0.993,"DMSO 99.3%, Sodium Nitrate 0.4%, Paracetamol 0.2%",correct,DMSO,True,True
-08-12-2026,163,DMSO,rejected,low signal (SNR 4.8),DMSO,0.976,"DMSO 97.6%, RDX 0.8%, Urea 0.5%",correct,Unknown,True,False
+08-12-2026,163,DMSO,rejected,low signal (SNR 4.8),DMSO,0.976,"DMSO 97.6%, RDX 0.8%, Urea 0.5%",correct,DMSO,True,True
 08-12-2026,164,DMSO,train,,DMSO,0.998,"DMSO 99.8%, No signal 0.1%, RDX 0.0%",correct,DMSO,True,True
 08-12-2026,165,DMSO,test,,DMSO,0.999,"DMSO 99.9%, No signal 0.0%, Sodium Nitrate 0.0%",correct,DMSO,True,True
 08-12-2026,166,DMSO,train,,DMSO,1.0,"DMSO 100.0%, RDX 0.0%, Sodium Nitrate 0.0%",correct,DMSO,True,True
@@ -714,18 +714,18 @@ session,Test_No,label,split,reason,predicted,confidence,top3,outcome,previous_pr
 08-12-2026,286,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.0)",Unknown,0.536,"RDX 53.6%, No signal 37.4%, Urea 6.0%",not a model class,Unknown,False,False
 08-12-2026,287,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1)",Unknown,0.501,"RDX 50.1%, Camphor 23.8%, Urea 9.0%",not a model class,Unknown,False,False
 08-12-2026,288,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.7)",Unknown,0.865,"Sodium Nitrate 86.5%, Potassium Nitrate 7.4%, RDX 1.7%",not a model class,Unknown,False,False
-08-12-2026,289,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.5)",No signal,0.264,"No signal 26.4%, DMSO 24.7%, Urea 16.4%",not a model class,Unknown,False,False
+08-12-2026,289,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.5)",No signal,0.264,"No signal 26.4%, DMSO 24.7%, Urea 16.4%",not a model class,No signal,False,False
 08-12-2026,290,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.7)",RDX,0.967,"RDX 96.7%, Sodium Nitrate 1.2%, No signal 0.8%",not a model class,RDX,False,False
 08-12-2026,291,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.6)",Unknown,0.44,"DMSO 44.0%, Potassium Nitrate 31.7%, No signal 8.7%",not a model class,Unknown,False,False
-08-12-2026,292,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.8)",Unknown,0.93,"RDX 93.0%, Camphor 2.1%, Potassium Nitrate 1.5%",not a model class,RDX,False,False
+08-12-2026,292,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.8)",Unknown,0.93,"RDX 93.0%, Camphor 2.1%, Potassium Nitrate 1.5%",not a model class,Unknown,False,False
 08-12-2026,293,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.2)",Unknown,0.4,"RDX 40.0%, Potassium Nitrate 26.6%, Camphor 7.8%",not a model class,Unknown,False,False
 08-12-2026,294,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.9)",Unknown,0.553,"Ammonium Nitrate 55.3%, RDX 36.0%, Potassium Nitrate 5.4%",not a model class,Unknown,False,False
 08-12-2026,295,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.5)",Unknown,0.71,"Ammonium Nitrate 71.0%, Sodium Nitrate 11.0%, Potassium Nitrate 5.1%",not a model class,Unknown,False,False
-08-12-2026,296,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.8)",Unknown,0.588,"RDX 58.8%, No signal 17.2%, Potassium Nitrate 13.7%",not a model class,No signal,False,False
+08-12-2026,296,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.8)",Unknown,0.588,"RDX 58.8%, No signal 17.2%, Potassium Nitrate 13.7%",not a model class,Unknown,False,False
 08-12-2026,297,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.1)",Unknown,0.474,"RDX 47.4%, Ammonium Nitrate 39.4%, No signal 6.4%",not a model class,Unknown,False,False
-08-12-2026,298,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.7)",RDX,0.961,"RDX 96.1%, No signal 1.6%, Sodium Nitrate 1.1%",not a model class,Unknown,False,False
+08-12-2026,298,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.7)",RDX,0.961,"RDX 96.1%, No signal 1.6%, Sodium Nitrate 1.1%",not a model class,RDX,False,False
 08-12-2026,299,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 4.1)",Unknown,0.54,"Sodium Nitrate 54.0%, No signal 12.0%, RDX 7.8%",not a model class,Unknown,False,False
-08-12-2026,300,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.9)",No signal,0.405,"No signal 40.5%, Urea 22.7%, RDX 19.2%",not a model class,Unknown,False,False
+08-12-2026,300,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.9)",No signal,0.405,"No signal 40.5%, Urea 22.7%, RDX 19.2%",not a model class,No signal,False,False
 08-12-2026,301,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.8)",No signal,0.319,"No signal 31.9%, RDX 25.2%, Camphor 18.0%",not a model class,No signal,False,False
 08-12-2026,302,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.5)",Unknown,0.8,"RDX 80.0%, TNT 9.4%, Urea 7.0%",not a model class,Unknown,False,False
 08-12-2026,303,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.4)",Unknown,0.65,"Potassium Nitrate 65.0%, DMSO 13.0%, TNT 8.0%",not a model class,Unknown,False,False
@@ -738,47 +738,47 @@ session,Test_No,label,split,reason,predicted,confidence,top3,outcome,previous_pr
 08-12-2026,310,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.0)",Unknown,0.373,"TNB 37.3%, Sodium Nitrate 29.6%, Camphor 8.7%",not a model class,Unknown,False,False
 08-12-2026,311,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.0)",No signal,0.543,"No signal 54.3%, Urea 22.3%, Camphor 8.9%",not a model class,No signal,False,False
 08-12-2026,312,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.3)",No signal,0.728,"No signal 72.8%, RDX 15.0%, TNT 9.3%",not a model class,No signal,False,False
-08-12-2026,313,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.3)",Unknown,0.367,"Camphor 36.7%, Ammonium Nitrate 26.4%, No signal 22.7%",not a model class,No signal,False,False
+08-12-2026,313,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.3)",Unknown,0.367,"Camphor 36.7%, Ammonium Nitrate 26.4%, No signal 22.7%",not a model class,Unknown,False,False
 08-12-2026,314,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.5)",Unknown,0.367,"Camphor 36.7%, No signal 17.8%, TNT 16.6%",not a model class,Unknown,False,False
 08-12-2026,315,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 2.7)",No signal,0.594,"No signal 59.4%, Camphor 16.5%, RDX 7.8%",not a model class,No signal,False,False
-08-12-2026,316,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.0)",Unknown,0.376,"RDX 37.6%, No signal 29.4%, TNB 12.4%",not a model class,No signal,False,False
+08-12-2026,316,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.0)",Unknown,0.376,"RDX 37.6%, No signal 29.4%, TNB 12.4%",not a model class,Unknown,False,False
 08-12-2026,317,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 2.7)",No signal,0.534,"No signal 53.4%, TNT 28.3%, Potassium Nitrate 5.3%",not a model class,No signal,False,False
 08-12-2026,318,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.4)",No signal,0.578,"No signal 57.8%, Sodium Nitrate 15.7%, Potassium Nitrate 6.4%",not a model class,No signal,False,False
-08-12-2026,319,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 2.9)",Unknown,0.522,"RDX 52.2%, TNT 19.2%, Camphor 12.7%",not a model class,No signal,False,False
+08-12-2026,319,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 2.9)",Unknown,0.522,"RDX 52.2%, TNT 19.2%, Camphor 12.7%",not a model class,Unknown,False,False
 08-12-2026,320,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 2.8)",Unknown,0.768,"DMSO 76.8%, Potassium Nitrate 11.1%, No signal 3.7%",not a model class,Unknown,False,False
 08-12-2026,321,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.2)",No signal,0.523,"No signal 52.3%, RDX 32.9%, DMSO 8.8%",not a model class,No signal,False,False
 08-12-2026,322,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 2.9)",No signal,0.626,"No signal 62.6%, TNB 19.2%, RDX 7.4%",not a model class,No signal,False,False
 08-12-2026,323,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 2.8)",No signal,0.794,"No signal 79.4%, RDX 6.9%, Sodium Nitrate 4.3%",not a model class,No signal,False,False
 08-12-2026,324,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.2)",No signal,0.704,"No signal 70.4%, RDX 15.3%, TNT 6.6%",not a model class,No signal,False,False
-08-12-2026,325,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 2.9)",Unknown,0.516,"Urea 51.6%, RDX 21.6%, DMSO 9.9%",not a model class,No signal,False,False
-08-12-2026,326,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 4.3)",Unknown,0.468,"Urea 46.8%, DMSO 12.8%, No signal 10.8%",not a model class,No signal,False,False
-08-12-2026,327,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 2.9)",No signal,0.309,"No signal 30.9%, Potassium Nitrate 29.2%, Camphor 17.2%",not a model class,Unknown,False,False
+08-12-2026,325,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 2.9)",Unknown,0.516,"Urea 51.6%, RDX 21.6%, DMSO 9.9%",not a model class,Unknown,False,False
+08-12-2026,326,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 4.3)",Unknown,0.468,"Urea 46.8%, DMSO 12.8%, No signal 10.8%",not a model class,Unknown,False,False
+08-12-2026,327,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 2.9)",No signal,0.309,"No signal 30.9%, Potassium Nitrate 29.2%, Camphor 17.2%",not a model class,No signal,False,False
 08-12-2026,328,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 2.6)",No signal,0.27,"No signal 27.0%, Sodium Nitrate 25.2%, RDX 18.3%",not a model class,No signal,False,False
 08-12-2026,329,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.0)",Unknown,0.271,"DMSO 27.1%, RDX 26.3%, TNT 16.7%",not a model class,Unknown,False,False
 08-12-2026,330,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.3)",Unknown,0.336,"Urea 33.6%, No signal 25.3%, RDX 19.9%",not a model class,Unknown,False,False
 08-12-2026,331,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.3)",Unknown,0.93,"RDX 93.0%, Camphor 3.6%, Urea 2.1%",not a model class,Unknown,False,False
 08-12-2026,332,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.1)",Unknown,0.432,"RDX 43.2%, Camphor 32.6%, No signal 14.2%",not a model class,Unknown,False,False
-08-12-2026,333,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 4.0)",Unknown,0.834,"Urea 83.4%, No signal 7.1%, RDX 5.0%",not a model class,No signal,False,False
-08-12-2026,334,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.6)",Unknown,0.856,"RDX 85.6%, No signal 11.6%, TNT 1.0%",not a model class,No signal,False,False
+08-12-2026,333,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 4.0)",Unknown,0.834,"Urea 83.4%, No signal 7.1%, RDX 5.0%",not a model class,Unknown,False,False
+08-12-2026,334,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.6)",Unknown,0.856,"RDX 85.6%, No signal 11.6%, TNT 1.0%",not a model class,Unknown,False,False
 08-12-2026,335,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.8)",Unknown,0.841,"RDX 84.1%, TNB 3.5%, Camphor 3.5%",not a model class,Unknown,False,False
 08-12-2026,336,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 4.2)",Unknown,0.629,"RDX 62.9%, Potassium Nitrate 17.6%, TNB 7.1%",not a model class,Unknown,False,False
-08-12-2026,337,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.4)",Unknown,0.44,"Sodium Nitrate 44.0%, No signal 22.0%, Camphor 13.9%",not a model class,No signal,False,False
+08-12-2026,337,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.4)",Unknown,0.44,"Sodium Nitrate 44.0%, No signal 22.0%, Camphor 13.9%",not a model class,Unknown,False,False
 08-12-2026,338,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.0)",Unknown,0.471,"RDX 47.1%, Camphor 13.9%, TNB 12.0%",not a model class,Unknown,False,False
 08-12-2026,339,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.4)",No signal,0.498,"No signal 49.8%, Potassium Nitrate 13.6%, Sodium Nitrate 13.3%",not a model class,No signal,False,False
 08-12-2026,340,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 4.6)",Unknown,0.35,"RDX 35.0%, Urea 20.6%, Camphor 15.8%",not a model class,Unknown,False,False
 08-12-2026,341,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.9)",Unknown,0.504,"Camphor 50.4%, Potassium Nitrate 45.7%, Urea 1.2%",not a model class,Unknown,False,False
 08-12-2026,342,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 4.7)",Unknown,0.422,"Camphor 42.2%, Urea 27.3%, Sodium Nitrate 8.7%",not a model class,Unknown,False,False
-08-12-2026,343,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.3)",Unknown,0.62,"Potassium Nitrate 62.0%, No signal 14.3%, Paracetamol 7.7%",not a model class,No signal,False,False
+08-12-2026,343,DNT,rejected,"DNT: no Raman peaks (expected ~1350 cm-1), indistinguishable from the empty holder; re-measure; DNT has only 0 good scans (need 1); low signal (SNR 3.3)",Unknown,0.62,"Potassium Nitrate 62.0%, No signal 14.3%, Paracetamol 7.7%",not a model class,Unknown,False,False
 08-12-2026,344,Sodium Nitrate,rejected,Sodium Nitrate without the 1068 cm-1 nitrate peak; peaks at 828 and 1329 cm-1 match sodium nitrite (as 2026-12-10 tests 61-75); check the bottle; matches Camphor better than Sodium Nitrate,Unknown,0.508,"RDX 50.8%, Urea 18.7%, Camphor 11.3%",unknown,Unknown,True,False
 08-12-2026,345,Sodium Nitrate,rejected,Sodium Nitrate without the 1068 cm-1 nitrate peak; peaks at 828 and 1329 cm-1 match sodium nitrite (as 2026-12-10 tests 61-75); check the bottle; matches Potassium Chlorate better than Sodium Nitrate,Unknown,0.781,"Camphor 78.1%, Potassium Nitrate 8.2%, Urea 8.1%",unknown,Unknown,True,False
 08-12-2026,346,Sodium Nitrate,rejected,Sodium Nitrate without the 1068 cm-1 nitrate peak; peaks at 828 and 1329 cm-1 match sodium nitrite (as 2026-12-10 tests 61-75); check the bottle; matches Potassium Chlorate better than Sodium Nitrate,Unknown,0.782,"Urea 78.2%, Sodium Nitrate 9.1%, Camphor 5.5%",unknown,Unknown,True,False
-08-12-2026,347,Sodium Nitrate,rejected,Sodium Nitrate without the 1068 cm-1 nitrate peak; peaks at 828 and 1329 cm-1 match sodium nitrite (as 2026-12-10 tests 61-75); check the bottle; low signal (SNR 4.1); matches Zinc Dust better than Sodium Nitrate,RDX,0.953,"RDX 95.3%, Sodium Nitrate 1.9%, Camphor 1.1%",WRONG,Unknown,True,False
+08-12-2026,347,Sodium Nitrate,rejected,Sodium Nitrate without the 1068 cm-1 nitrate peak; peaks at 828 and 1329 cm-1 match sodium nitrite (as 2026-12-10 tests 61-75); check the bottle; low signal (SNR 4.1); matches Zinc Dust better than Sodium Nitrate,RDX,0.953,"RDX 95.3%, Sodium Nitrate 1.9%, Camphor 1.1%",WRONG,RDX,True,False
 08-12-2026,348,Sodium Nitrate,rejected,Sodium Nitrate without the 1068 cm-1 nitrate peak; peaks at 828 and 1329 cm-1 match sodium nitrite (as 2026-12-10 tests 61-75); check the bottle; matches Zinc Dust better than Sodium Nitrate,Unknown,0.792,"Camphor 79.2%, Potassium Nitrate 9.9%, Urea 3.1%",unknown,Unknown,True,False
 08-12-2026,349,Sodium Nitrate,rejected,Sodium Nitrate without the 1068 cm-1 nitrate peak; peaks at 828 and 1329 cm-1 match sodium nitrite (as 2026-12-10 tests 61-75); check the bottle; low signal (SNR 4.4); matches Zinc Dust better than Sodium Nitrate,Unknown,0.58,"Potassium Nitrate 58.0%, Urea 14.1%, Sodium Nitrate 12.7%",unknown,Unknown,True,False
-08-12-2026,350,Sodium Nitrate,rejected,Sodium Nitrate without the 1068 cm-1 nitrate peak; peaks at 828 and 1329 cm-1 match sodium nitrite (as 2026-12-10 tests 61-75); check the bottle,Unknown,0.41,"Urea 41.0%, RDX 21.8%, Sodium Nitrate 11.2%",unknown,No signal,True,False
+08-12-2026,350,Sodium Nitrate,rejected,Sodium Nitrate without the 1068 cm-1 nitrate peak; peaks at 828 and 1329 cm-1 match sodium nitrite (as 2026-12-10 tests 61-75); check the bottle,Unknown,0.41,"Urea 41.0%, RDX 21.8%, Sodium Nitrate 11.2%",unknown,Unknown,True,False
 08-12-2026,351,Sodium Nitrate,rejected,Sodium Nitrate without the 1068 cm-1 nitrate peak; peaks at 828 and 1329 cm-1 match sodium nitrite (as 2026-12-10 tests 61-75); check the bottle; low signal (SNR 4.3); matches Zinc Dust better than Sodium Nitrate,Unknown,0.377,"Camphor 37.7%, Urea 37.1%, Sodium Nitrate 10.2%",unknown,Unknown,True,False
 08-12-2026,352,Sodium Nitrate,rejected,Sodium Nitrate without the 1068 cm-1 nitrate peak; peaks at 828 and 1329 cm-1 match sodium nitrite (as 2026-12-10 tests 61-75); check the bottle; matches Zinc Dust better than Sodium Nitrate,Unknown,0.503,"Urea 50.3%, RDX 30.3%, Camphor 17.8%",unknown,Unknown,True,False
-08-12-2026,353,Sodium Nitrate,rejected,Sodium Nitrate without the 1068 cm-1 nitrate peak; peaks at 828 and 1329 cm-1 match sodium nitrite (as 2026-12-10 tests 61-75); check the bottle; matches Zinc Dust better than Sodium Nitrate,Unknown,0.825,"Potassium Nitrate 82.5%, Camphor 7.8%, RDX 4.2%",unknown,No signal,True,False
+08-12-2026,353,Sodium Nitrate,rejected,Sodium Nitrate without the 1068 cm-1 nitrate peak; peaks at 828 and 1329 cm-1 match sodium nitrite (as 2026-12-10 tests 61-75); check the bottle; matches Zinc Dust better than Sodium Nitrate,Unknown,0.825,"Potassium Nitrate 82.5%, Camphor 7.8%, RDX 4.2%",unknown,Unknown,True,False
 08-12-2026,354,Sodium Nitrate,rejected,Sodium Nitrate without the 1068 cm-1 nitrate peak; peaks at 828 and 1329 cm-1 match sodium nitrite (as 2026-12-10 tests 61-75); check the bottle; matches Zinc Dust better than Sodium Nitrate,Unknown,0.565,"Camphor 56.5%, Potassium Nitrate 15.1%, Urea 11.0%",unknown,Unknown,True,False
 08-12-2026,355,Sodium Nitrate,rejected,Sodium Nitrate without the 1068 cm-1 nitrate peak; peaks at 828 and 1329 cm-1 match sodium nitrite (as 2026-12-10 tests 61-75); check the bottle; matches Potassium Chlorate better than Sodium Nitrate,Unknown,0.795,"Camphor 79.5%, Urea 17.3%, Sodium Nitrate 1.4%",unknown,Unknown,True,False
 08-12-2026,356,Sodium Nitrate,rejected,Sodium Nitrate without the 1068 cm-1 nitrate peak; peaks at 828 and 1329 cm-1 match sodium nitrite (as 2026-12-10 tests 61-75); check the bottle; matches Potassium Chlorate better than Sodium Nitrate,Unknown,0.489,"RDX 48.9%, Camphor 30.3%, Sodium Nitrate 7.9%",unknown,Unknown,True,False
@@ -790,56 +790,56 @@ session,Test_No,label,split,reason,predicted,confidence,top3,outcome,previous_pr
 08-12-2026,362,Sodium Nitrate,rejected,Sodium Nitrate without the 1068 cm-1 nitrate peak; peaks at 828 and 1329 cm-1 match sodium nitrite (as 2026-12-10 tests 61-75); check the bottle; matches Zinc Dust better than Sodium Nitrate,Unknown,0.811,"Camphor 81.1%, Sodium Nitrate 5.8%, Urea 5.5%",unknown,Unknown,True,False
 08-12-2026,363,Sodium Nitrate,rejected,Sodium Nitrate without the 1068 cm-1 nitrate peak; peaks at 828 and 1329 cm-1 match sodium nitrite (as 2026-12-10 tests 61-75); check the bottle; matches Potassium Chlorate better than Sodium Nitrate,Unknown,0.719,"Camphor 71.9%, Sodium Nitrate 16.6%, RDX 3.9%",unknown,Unknown,True,False
 08-12-2026,364,Sodium Nitrate,rejected,Sodium Nitrate without the 1068 cm-1 nitrate peak; peaks at 828 and 1329 cm-1 match sodium nitrite (as 2026-12-10 tests 61-75); check the bottle; matches Potassium Chlorate better than Sodium Nitrate,Unknown,0.646,"Urea 64.6%, Camphor 20.0%, Sodium Nitrate 8.7%",unknown,Unknown,True,False
-08-12-2026,365,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, No signal 0.0%",correct,Unknown,False,False
-08-12-2026,366,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Unknown,False,False
-08-12-2026,367,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Urea 0.0%",correct,Unknown,False,False
-08-12-2026,368,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, RDX 0.0%",correct,Unknown,False,False
-08-12-2026,369,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Unknown,False,False
-08-12-2026,370,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, No signal 0.0%",correct,Unknown,False,False
-08-12-2026,371,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Unknown,False,False
-08-12-2026,372,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, RDX 0.0%",correct,Unknown,False,False
-08-12-2026,373,Potassium Nitrate,test,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Urea 0.0%",correct,Unknown,False,False
-08-12-2026,374,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Unknown,False,False
-08-12-2026,375,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Urea 0.0%",correct,Unknown,False,False
-08-12-2026,376,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Unknown,False,False
-08-12-2026,377,Potassium Nitrate,train,,Potassium Nitrate,0.996,"Potassium Nitrate 99.6%, Ammonium Nitrate 0.4%, Camphor 0.0%",correct,Unknown,False,False
-08-12-2026,378,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Unknown,False,False
-08-12-2026,379,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Camphor 0.0%, Ammonium Nitrate 0.0%",correct,Unknown,False,False
-08-12-2026,380,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Camphor 0.0%, Ammonium Nitrate 0.0%",correct,Unknown,False,False
-08-12-2026,381,Potassium Nitrate,test,,Potassium Nitrate,0.999,"Potassium Nitrate 99.9%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Unknown,False,False
-08-12-2026,382,Potassium Nitrate,train,,Potassium Nitrate,0.994,"Potassium Nitrate 99.4%, Ammonium Nitrate 0.5%, Camphor 0.0%",correct,Unknown,False,False
-08-12-2026,383,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Camphor 0.0%, Ammonium Nitrate 0.0%",correct,Unknown,False,False
-08-12-2026,384,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Unknown,False,False
-08-12-2026,385,Potassium Nitrate,train,,Potassium Nitrate,0.998,"Potassium Nitrate 99.8%, RDX 0.2%, Ammonium Nitrate 0.0%",correct,Unknown,False,False
-08-12-2026,386,Potassium Nitrate,train,,Potassium Nitrate,0.998,"Potassium Nitrate 99.8%, Ammonium Nitrate 0.1%, Camphor 0.0%",correct,Unknown,False,False
-08-12-2026,387,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Unknown,False,False
-08-12-2026,388,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, No signal 0.0%",correct,Unknown,False,False
-08-12-2026,389,Potassium Nitrate,test,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Unknown,False,False
-08-12-2026,390,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Camphor 0.0%, Ammonium Nitrate 0.0%",correct,Unknown,False,False
-08-12-2026,391,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Unknown,False,False
-08-12-2026,392,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Camphor 0.0%, Ammonium Nitrate 0.0%",correct,Unknown,False,False
-08-12-2026,393,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Unknown,False,False
-08-12-2026,394,Potassium Nitrate,train,,Potassium Nitrate,0.999,"Potassium Nitrate 99.9%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Ammonium Nitrate,False,False
-08-12-2026,395,Potassium Nitrate,train,,Potassium Nitrate,0.99,"Potassium Nitrate 99.0%, Urea 0.4%, Camphor 0.4%",correct,Unknown,False,False
-08-12-2026,396,Potassium Nitrate,train,,Potassium Nitrate,0.977,"Potassium Nitrate 97.7%, Ammonium Nitrate 1.7%, Urea 0.2%",correct,Unknown,False,False
-08-12-2026,397,Potassium Nitrate,train,,Potassium Nitrate,0.997,"Potassium Nitrate 99.7%, Ammonium Nitrate 0.2%, No signal 0.0%",correct,Unknown,False,False
-08-12-2026,398,Potassium Nitrate,test,,Potassium Nitrate,0.971,"Potassium Nitrate 97.1%, RDX 2.0%, Ammonium Nitrate 0.5%",correct,Unknown,False,False
-08-12-2026,399,Potassium Nitrate,train,,Potassium Nitrate,0.974,"Potassium Nitrate 97.4%, Ammonium Nitrate 2.0%, No signal 0.2%",correct,Unknown,False,False
-08-12-2026,400,Potassium Nitrate,train,,Potassium Nitrate,0.999,"Potassium Nitrate 99.9%, Ammonium Nitrate 0.0%, Urea 0.0%",correct,Unknown,False,False
-08-12-2026,401,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Unknown,False,False
-08-12-2026,402,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Camphor 0.0%, Ammonium Nitrate 0.0%",correct,Unknown,False,False
-08-12-2026,403,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Camphor 0.0%, Ammonium Nitrate 0.0%",correct,Unknown,False,False
-08-12-2026,404,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, No signal 0.0%",correct,Unknown,False,False
-08-12-2026,405,Potassium Nitrate,train,,Potassium Nitrate,0.999,"Potassium Nitrate 99.9%, Ammonium Nitrate 0.1%, Camphor 0.0%",correct,Unknown,False,False
-08-12-2026,406,Potassium Nitrate,test,,Potassium Nitrate,0.999,"Potassium Nitrate 99.9%, Ammonium Nitrate 0.1%, Camphor 0.0%",correct,Unknown,False,False
-08-12-2026,407,Potassium Nitrate,train,,Potassium Nitrate,0.999,"Potassium Nitrate 99.9%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Unknown,False,False
-08-12-2026,408,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Camphor 0.0%, Ammonium Nitrate 0.0%",correct,Unknown,False,False
-08-12-2026,409,Potassium Nitrate,train,,Potassium Nitrate,0.999,"Potassium Nitrate 99.9%, Ammonium Nitrate 0.0%, No signal 0.0%",correct,Unknown,False,False
-08-12-2026,410,Potassium Nitrate,train,,Potassium Nitrate,0.995,"Potassium Nitrate 99.5%, Ammonium Nitrate 0.5%, Camphor 0.0%",correct,Ammonium Nitrate,False,False
-08-12-2026,411,Potassium Nitrate,train,,Potassium Nitrate,0.999,"Potassium Nitrate 99.9%, Ammonium Nitrate 0.1%, Camphor 0.0%",correct,Unknown,False,False
-08-12-2026,412,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, No signal 0.0%",correct,Unknown,False,False
-08-12-2026,413,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, No signal 0.0%",correct,No signal,False,False
-08-12-2026,414,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Ammonium Nitrate,False,False
+08-12-2026,365,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, No signal 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,366,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,367,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Urea 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,368,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, RDX 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,369,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,370,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, No signal 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,371,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,372,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, RDX 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,373,Potassium Nitrate,test,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Urea 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,374,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,375,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Urea 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,376,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,377,Potassium Nitrate,train,,Potassium Nitrate,0.996,"Potassium Nitrate 99.6%, Ammonium Nitrate 0.4%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,378,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,379,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Camphor 0.0%, Ammonium Nitrate 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,380,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Camphor 0.0%, Ammonium Nitrate 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,381,Potassium Nitrate,test,,Potassium Nitrate,0.999,"Potassium Nitrate 99.9%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,382,Potassium Nitrate,train,,Potassium Nitrate,0.994,"Potassium Nitrate 99.4%, Ammonium Nitrate 0.5%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,383,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Camphor 0.0%, Ammonium Nitrate 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,384,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,385,Potassium Nitrate,train,,Potassium Nitrate,0.998,"Potassium Nitrate 99.8%, RDX 0.2%, Ammonium Nitrate 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,386,Potassium Nitrate,train,,Potassium Nitrate,0.998,"Potassium Nitrate 99.8%, Ammonium Nitrate 0.1%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,387,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,388,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, No signal 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,389,Potassium Nitrate,test,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,390,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Camphor 0.0%, Ammonium Nitrate 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,391,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,392,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Camphor 0.0%, Ammonium Nitrate 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,393,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,394,Potassium Nitrate,train,,Potassium Nitrate,0.999,"Potassium Nitrate 99.9%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,395,Potassium Nitrate,train,,Potassium Nitrate,0.99,"Potassium Nitrate 99.0%, Urea 0.4%, Camphor 0.4%",correct,Potassium Nitrate,True,True
+08-12-2026,396,Potassium Nitrate,train,,Potassium Nitrate,0.977,"Potassium Nitrate 97.7%, Ammonium Nitrate 1.7%, Urea 0.2%",correct,Potassium Nitrate,True,True
+08-12-2026,397,Potassium Nitrate,train,,Potassium Nitrate,0.997,"Potassium Nitrate 99.7%, Ammonium Nitrate 0.2%, No signal 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,398,Potassium Nitrate,test,,Potassium Nitrate,0.971,"Potassium Nitrate 97.1%, RDX 2.0%, Ammonium Nitrate 0.5%",correct,Potassium Nitrate,True,True
+08-12-2026,399,Potassium Nitrate,train,,Potassium Nitrate,0.974,"Potassium Nitrate 97.4%, Ammonium Nitrate 2.0%, No signal 0.2%",correct,Potassium Nitrate,True,True
+08-12-2026,400,Potassium Nitrate,train,,Potassium Nitrate,0.999,"Potassium Nitrate 99.9%, Ammonium Nitrate 0.0%, Urea 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,401,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,402,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Camphor 0.0%, Ammonium Nitrate 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,403,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Camphor 0.0%, Ammonium Nitrate 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,404,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, No signal 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,405,Potassium Nitrate,train,,Potassium Nitrate,0.999,"Potassium Nitrate 99.9%, Ammonium Nitrate 0.1%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,406,Potassium Nitrate,test,,Potassium Nitrate,0.999,"Potassium Nitrate 99.9%, Ammonium Nitrate 0.1%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,407,Potassium Nitrate,train,,Potassium Nitrate,0.999,"Potassium Nitrate 99.9%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,408,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Camphor 0.0%, Ammonium Nitrate 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,409,Potassium Nitrate,train,,Potassium Nitrate,0.999,"Potassium Nitrate 99.9%, Ammonium Nitrate 0.0%, No signal 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,410,Potassium Nitrate,train,,Potassium Nitrate,0.995,"Potassium Nitrate 99.5%, Ammonium Nitrate 0.5%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,411,Potassium Nitrate,train,,Potassium Nitrate,0.999,"Potassium Nitrate 99.9%, Ammonium Nitrate 0.1%, Camphor 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,412,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, No signal 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,413,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, No signal 0.0%",correct,Potassium Nitrate,True,True
+08-12-2026,414,Potassium Nitrate,train,,Potassium Nitrate,1.0,"Potassium Nitrate 100.0%, Ammonium Nitrate 0.0%, Camphor 0.0%",correct,Potassium Nitrate,True,True
 08-12-2026,415,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.709,"RDX 70.9%, Sodium Nitrate 12.5%, Camphor 11.5%",not a model class,Unknown,False,False
 08-12-2026,416,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.607,"Urea 60.7%, Camphor 19.9%, RDX 15.6%",not a model class,Unknown,False,False
 08-12-2026,417,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.487,"Camphor 48.7%, Urea 31.8%, RDX 11.1%",not a model class,Unknown,False,False
@@ -859,7 +859,7 @@ session,Test_No,label,split,reason,predicted,confidence,top3,outcome,previous_pr
 08-12-2026,431,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.655,"Camphor 65.5%, Urea 12.0%, RDX 5.6%",not a model class,Unknown,False,False
 08-12-2026,432,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.473,"Camphor 47.3%, Urea 19.9%, Potassium Nitrate 14.2%",not a model class,Unknown,False,False
 08-12-2026,433,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.618,"Urea 61.8%, Camphor 17.3%, RDX 7.7%",not a model class,Unknown,False,False
-08-12-2026,434,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Urea,0.951,"Urea 95.1%, RDX 2.1%, Camphor 0.7%",not a model class,Unknown,False,False
+08-12-2026,434,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Urea,0.951,"Urea 95.1%, RDX 2.1%, Camphor 0.7%",not a model class,Urea,False,False
 08-12-2026,435,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.308,"Urea 30.8%, Sodium Nitrate 20.5%, Camphor 19.6%",not a model class,Unknown,False,False
 08-12-2026,436,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.54,"Camphor 54.0%, Urea 25.3%, Potassium Nitrate 8.5%",not a model class,Unknown,False,False
 08-12-2026,437,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.786,"Urea 78.6%, Sodium Nitrate 8.8%, Camphor 5.6%",not a model class,Unknown,False,False
@@ -902,32 +902,32 @@ session,Test_No,label,split,reason,predicted,confidence,top3,outcome,previous_pr
 08-12-2026,474,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.308,"Sodium Nitrate 30.8%, Potassium Nitrate 28.9%, Camphor 13.4%",not a model class,Unknown,False,False
 08-12-2026,475,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.572,"Camphor 57.2%, RDX 17.9%, Urea 16.0%",not a model class,Unknown,False,False
 08-12-2026,476,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.378,"Urea 37.8%, Camphor 36.8%, Potassium Nitrate 10.9%",not a model class,Unknown,False,False
-08-12-2026,477,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.873,"Urea 87.3%, RDX 6.8%, Camphor 4.2%",not a model class,Urea,False,False
+08-12-2026,477,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.873,"Urea 87.3%, RDX 6.8%, Camphor 4.2%",not a model class,Unknown,False,False
 08-12-2026,478,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.51,"Urea 51.0%, Camphor 38.0%, Potassium Nitrate 3.9%",not a model class,Unknown,False,False
 08-12-2026,479,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.404,"Camphor 40.4%, Sodium Nitrate 19.2%, Potassium Nitrate 11.2%",not a model class,Unknown,False,False
 08-12-2026,480,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.616,"Urea 61.6%, RDX 26.8%, Camphor 6.6%",not a model class,Unknown,False,False
 08-12-2026,481,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.482,"Camphor 48.2%, Urea 29.4%, RDX 15.8%",not a model class,Unknown,False,False
 08-12-2026,482,Potassium Chlorate,rejected,"Potassium Chlorate: no chlorate peak (933 cm-1), spectrum is the empty-holder background; trained as a class it takes empty scans and lowers other chemicals' confidence; re-measure; Potassium Chlorate has only 0 good scans (need 1)",Unknown,0.467,"Urea 46.7%, RDX 18.5%, Camphor 17.5%",not a model class,Unknown,False,False
-08-12-2026,483,No signal,train,,No signal,0.961,"No signal 96.1%, RDX 1.3%, Sodium Nitrate 1.2%",correct,Unknown,True,False
+08-12-2026,483,No signal,train,,No signal,0.961,"No signal 96.1%, RDX 1.3%, Sodium Nitrate 1.2%",correct,No signal,True,True
 08-12-2026,484,No signal,train,,No signal,0.967,"No signal 96.7%, Camphor 1.5%, Sodium Nitrate 0.9%",correct,No signal,True,True
-08-12-2026,485,No signal,train,,No signal,0.954,"No signal 95.4%, TNB 2.1%, RDX 1.2%",correct,Unknown,True,False
+08-12-2026,485,No signal,train,,No signal,0.954,"No signal 95.4%, TNB 2.1%, RDX 1.2%",correct,No signal,True,True
 08-12-2026,486,No signal,test,,No signal,0.551,"No signal 55.1%, TNT 16.3%, DMSO 8.5%",correct,No signal,True,True
-08-12-2026,487,No signal,train,,No signal,0.972,"No signal 97.2%, Potassium Nitrate 0.8%, RDX 0.7%",correct,Unknown,True,False
-08-12-2026,488,No signal,train,,No signal,0.9,"No signal 90.0%, Urea 2.6%, Sodium Nitrate 2.6%",correct,Unknown,True,False
+08-12-2026,487,No signal,train,,No signal,0.972,"No signal 97.2%, Potassium Nitrate 0.8%, RDX 0.7%",correct,No signal,True,True
+08-12-2026,488,No signal,train,,No signal,0.9,"No signal 90.0%, Urea 2.6%, Sodium Nitrate 2.6%",correct,No signal,True,True
 08-12-2026,489,No signal,test,,No signal,0.848,"No signal 84.8%, Camphor 8.0%, Ammonium Nitrate 1.5%",correct,No signal,True,True
-08-12-2026,490,No signal,train,,No signal,0.932,"No signal 93.2%, Potassium Nitrate 2.0%, Camphor 1.9%",correct,Unknown,True,False
+08-12-2026,490,No signal,train,,No signal,0.932,"No signal 93.2%, Potassium Nitrate 2.0%, Camphor 1.9%",correct,No signal,True,True
 08-12-2026,491,No signal,test,,Unknown,0.563,"Urea 56.3%, TNB 29.7%, No signal 7.9%",unknown,Unknown,True,False
 08-12-2026,492,No signal,train,,No signal,0.961,"No signal 96.1%, Sodium Nitrate 1.2%, Camphor 0.7%",correct,No signal,True,True
 08-12-2026,493,No signal,train,,No signal,0.973,"No signal 97.3%, TNT 0.9%, RDX 0.7%",correct,No signal,True,True
 08-12-2026,494,No signal,test,,Unknown,0.575,"Camphor 57.5%, No signal 32.8%, Potassium Nitrate 7.0%",unknown,Unknown,True,False
 08-12-2026,495,No signal,train,,No signal,0.977,"No signal 97.7%, Urea 0.6%, DMSO 0.6%",correct,No signal,True,True
-08-12-2026,496,No signal,train,,No signal,0.951,"No signal 95.1%, Napthalene 1.3%, Camphor 0.9%",correct,Unknown,True,False
+08-12-2026,496,No signal,train,,No signal,0.951,"No signal 95.1%, Napthalene 1.3%, Camphor 0.9%",correct,No signal,True,True
 08-12-2026,497,No signal,test,,No signal,0.715,"No signal 71.5%, Potassium Nitrate 10.5%, TNB 6.7%",correct,No signal,True,True
-08-12-2026,498,No signal,train,,No signal,0.974,"No signal 97.4%, TNB 1.0%, RDX 0.3%",correct,Unknown,True,False
+08-12-2026,498,No signal,train,,No signal,0.974,"No signal 97.4%, TNB 1.0%, RDX 0.3%",correct,No signal,True,True
 08-12-2026,499,No signal,train,,No signal,0.963,"No signal 96.3%, Urea 1.3%, Paracetamol 0.9%",correct,No signal,True,True
-08-12-2026,500,No signal,train,,No signal,0.943,"No signal 94.3%, Urea 0.9%, Camphor 0.9%",correct,Unknown,True,False
+08-12-2026,500,No signal,train,,No signal,0.943,"No signal 94.3%, Urea 0.9%, Camphor 0.9%",correct,No signal,True,True
 2026-12-10,1,RDX,train,,RDX,0.997,"RDX 99.7%, Camphor 0.2%, Urea 0.1%",correct,RDX,True,True
-2026-12-10,2,RDX,train,,RDX,0.996,"RDX 99.6%, Urea 0.4%, Camphor 0.0%",correct,Unknown,True,False
+2026-12-10,2,RDX,train,,RDX,0.996,"RDX 99.6%, Urea 0.4%, Camphor 0.0%",correct,RDX,True,True
 2026-12-10,3,RDX,test,,RDX,0.996,"RDX 99.6%, Camphor 0.2%, Urea 0.1%",correct,RDX,True,True
 2026-12-10,4,RDX,train,,RDX,0.998,"RDX 99.8%, Urea 0.1%, Camphor 0.0%",correct,RDX,True,True
 2026-12-10,5,RDX,train,,RDX,0.997,"RDX 99.7%, Urea 0.2%, Camphor 0.1%",correct,RDX,True,True
@@ -1063,12 +1063,12 @@ session,Test_No,label,split,reason,predicted,confidence,top3,outcome,previous_pr
 2026-12-10,135,TNB,train,,TNB,1.0,"TNB 100.0%, Urea 0.0%, PNBA 0.0%",correct,TNB,True,True
 2026-12-10,136,No signal,train,,No signal,0.967,"No signal 96.7%, Potassium Nitrate 0.7%, Camphor 0.7%",correct,No signal,True,True
 2026-12-10,137,No signal,train,,No signal,0.943,"No signal 94.3%, RDX 1.9%, Potassium Nitrate 1.3%",correct,No signal,True,True
-2026-12-10,138,No signal,test,,Unknown,0.497,"Camphor 49.7%, Urea 18.9%, Potassium Nitrate 16.3%",unknown,No signal,True,True
+2026-12-10,138,No signal,test,,Unknown,0.497,"Camphor 49.7%, Urea 18.9%, Potassium Nitrate 16.3%",unknown,Unknown,True,False
 2026-12-10,139,No signal,train,,No signal,0.882,"No signal 88.2%, Camphor 2.8%, Sodium Nitrate 2.0%",correct,No signal,True,True
 2026-12-10,140,No signal,train,,No signal,0.944,"No signal 94.4%, Camphor 1.9%, RDX 1.5%",correct,No signal,True,True
 2026-12-10,141,No signal,test,,Unknown,0.713,"Potassium Nitrate 71.3%, Camphor 16.6%, Ammonium Nitrate 9.2%",unknown,Unknown,True,False
 2026-12-10,142,No signal,train,,No signal,0.98,"No signal 98.0%, Urea 1.1%, Sodium Nitrate 0.5%",correct,No signal,True,True
-2026-12-10,143,No signal,test,,Unknown,0.444,"Urea 44.4%, Camphor 28.9%, No signal 16.4%",unknown,No signal,True,True
+2026-12-10,143,No signal,test,,Unknown,0.444,"Urea 44.4%, Camphor 28.9%, No signal 16.4%",unknown,Unknown,True,False
 2026-12-10,144,No signal,train,,No signal,0.951,"No signal 95.1%, Camphor 1.0%, Ammonium Nitrate 0.9%",correct,No signal,True,True
 2026-12-10,145,No signal,test,,No signal,0.491,"No signal 49.1%, Camphor 25.9%, Potassium Nitrate 8.7%",correct,No signal,True,True
 2026-12-10,146,No signal,train,,No signal,0.955,"No signal 95.5%, Ammonium Nitrate 1.5%, Potassium Nitrate 1.2%",correct,No signal,True,True
@@ -1131,7 +1131,7 @@ session,Test_No,label,split,reason,predicted,confidence,top3,outcome,previous_pr
 2026-12-10,203,DMSO,train,,DMSO,0.985,"DMSO 98.5%, RDX 0.8%, Ammonium Nitrate 0.4%",correct,DMSO,True,True
 2026-12-10,204,DMSO,train,,DMSO,1.0,"DMSO 100.0%, RDX 0.0%, Napthalene 0.0%",correct,DMSO,True,True
 2026-12-10,205,DMSO,train,,DMSO,0.983,"DMSO 98.3%, RDX 0.7%, Potassium Nitrate 0.4%",correct,DMSO,True,True
-2026-12-10,206,DMSO,test,,Unknown,0.881,"DMSO 88.1%, Sodium Nitrate 4.0%, RDX 3.6%",unknown,DMSO,True,True
+2026-12-10,206,DMSO,test,,Unknown,0.881,"DMSO 88.1%, Sodium Nitrate 4.0%, RDX 3.6%",unknown,Unknown,True,False
 2026-12-10,207,DMSO,train,,DMSO,0.993,"DMSO 99.3%, RDX 0.3%, No signal 0.2%",correct,DMSO,True,True
 2026-12-10,208,DMSO,train,,DMSO,1.0,"DMSO 100.0%, Ammonium Nitrate 0.0%, Potassium Nitrate 0.0%",correct,DMSO,True,True
 2026-12-10,209,DMSO,train,,DMSO,1.0,"DMSO 100.0%, RDX 0.0%, No signal 0.0%",correct,DMSO,True,True
@@ -1140,7 +1140,7 @@ session,Test_No,label,split,reason,predicted,confidence,top3,outcome,previous_pr
 2026-12-10,212,No signal,train,,No signal,0.961,"No signal 96.1%, Camphor 1.5%, Potassium Nitrate 0.9%",correct,No signal,True,True
 2026-12-10,213,No signal,test,,Unknown,0.718,"RDX 71.8%, Camphor 14.3%, Ammonium Nitrate 6.3%",unknown,Unknown,True,False
 2026-12-10,214,No signal,train,,No signal,0.97,"No signal 97.0%, Sodium Nitrate 1.3%, Camphor 0.8%",correct,No signal,True,True
-2026-12-10,215,No signal,test,,No signal,0.291,"No signal 29.1%, Potassium Nitrate 20.8%, RDX 18.4%",correct,Unknown,True,False
+2026-12-10,215,No signal,test,,No signal,0.291,"No signal 29.1%, Potassium Nitrate 20.8%, RDX 18.4%",correct,No signal,True,True
 2026-12-10,216,No signal,train,,No signal,0.953,"No signal 95.3%, Sodium Nitrate 1.0%, Paracetamol 1.0%",correct,No signal,True,True
 2026-12-10,217,No signal,train,,No signal,0.959,"No signal 95.9%, Sodium Nitrate 1.8%, RDX 1.0%",correct,No signal,True,True
 2026-12-10,218,No signal,test,,No signal,0.755,"No signal 75.5%, DMSO 10.0%, Sodium Nitrate 8.5%",correct,No signal,True,True
@@ -1241,12 +1241,12 @@ session,Test_No,label,split,reason,predicted,confidence,top3,outcome,previous_pr
 2026-12-10,313,Urea,test,,Urea,1.0,"Urea 100.0%, Camphor 0.0%, RDX 0.0%",correct,Urea,True,True
 2026-12-10,314,Urea,train,,Urea,0.999,"Urea 99.9%, Camphor 0.1%, Potassium Nitrate 0.0%",correct,Urea,True,True
 2026-12-10,315,Urea,train,,Urea,0.999,"Urea 99.9%, Camphor 0.0%, RDX 0.0%",correct,Urea,True,True
-2026-12-10,316,Ammonium Nitrate,train,,Unknown,0.942,"Ammonium Nitrate 94.2%, Potassium Nitrate 5.2%, RDX 0.2%",unknown,Ammonium Nitrate,True,True
+2026-12-10,316,Ammonium Nitrate,train,,Unknown,0.942,"Ammonium Nitrate 94.2%, Potassium Nitrate 5.2%, RDX 0.2%",unknown,Unknown,True,False
 2026-12-10,317,Ammonium Nitrate,train,,Ammonium Nitrate,0.988,"Ammonium Nitrate 98.8%, Potassium Nitrate 1.2%, RDX 0.0%",correct,Ammonium Nitrate,True,True
-2026-12-10,318,Ammonium Nitrate,test,,Unknown,0.717,"Ammonium Nitrate 71.7%, Potassium Nitrate 27.2%, Camphor 0.6%",unknown,Ammonium Nitrate,True,True
-2026-12-10,319,Ammonium Nitrate,train,,Unknown,0.936,"Ammonium Nitrate 93.6%, Potassium Nitrate 5.9%, Camphor 0.3%",unknown,Ammonium Nitrate,True,True
+2026-12-10,318,Ammonium Nitrate,test,,Unknown,0.717,"Ammonium Nitrate 71.7%, Potassium Nitrate 27.2%, Camphor 0.6%",unknown,Unknown,True,False
+2026-12-10,319,Ammonium Nitrate,train,,Unknown,0.936,"Ammonium Nitrate 93.6%, Potassium Nitrate 5.9%, Camphor 0.3%",unknown,Unknown,True,False
 2026-12-10,320,Ammonium Nitrate,train,,Ammonium Nitrate,0.972,"Ammonium Nitrate 97.2%, Potassium Nitrate 2.7%, Camphor 0.0%",correct,Ammonium Nitrate,True,True
-2026-12-10,321,Ammonium Nitrate,test,,Unknown,0.784,"Ammonium Nitrate 78.4%, Potassium Nitrate 21.4%, Urea 0.1%",unknown,Ammonium Nitrate,True,True
+2026-12-10,321,Ammonium Nitrate,test,,Unknown,0.784,"Ammonium Nitrate 78.4%, Potassium Nitrate 21.4%, Urea 0.1%",unknown,Unknown,True,False
 2026-12-10,322,Ammonium Nitrate,train,,Ammonium Nitrate,1.0,"Ammonium Nitrate 100.0%, Potassium Nitrate 0.0%, Camphor 0.0%",correct,Ammonium Nitrate,True,True
 2026-12-10,323,Ammonium Nitrate,test,,Ammonium Nitrate,1.0,"Ammonium Nitrate 100.0%, Potassium Nitrate 0.0%, Camphor 0.0%",correct,Ammonium Nitrate,True,True
 2026-12-10,324,Ammonium Nitrate,train,,Ammonium Nitrate,1.0,"Ammonium Nitrate 100.0%, Potassium Nitrate 0.0%, Camphor 0.0%",correct,Ammonium Nitrate,True,True
@@ -1352,14 +1352,14 @@ session,Test_No,label,split,reason,predicted,confidence,top3,outcome,previous_pr
 2026-12-10,424,No signal,train,,No signal,0.961,"No signal 96.1%, Urea 1.0%, TNT 0.8%",correct,No signal,True,True
 11-12-2026,1,No signal,train,,No signal,0.993,"No signal 99.3%, Sodium Nitrate 0.2%, Camphor 0.1%",correct,No signal,True,True
 11-12-2026,2,No signal,train,,No signal,0.989,"No signal 98.9%, Urea 0.2%, Potassium Nitrate 0.2%",correct,No signal,True,True
-11-12-2026,3,No signal,test,,Unknown,0.52,"Camphor 52.0%, No signal 30.0%, RDX 7.3%",unknown,No signal,True,True
+11-12-2026,3,No signal,test,,Unknown,0.52,"Camphor 52.0%, No signal 30.0%, RDX 7.3%",unknown,Unknown,True,False
 11-12-2026,4,No signal,train,,No signal,0.93,"No signal 93.0%, Urea 2.3%, Potassium Nitrate 1.4%",correct,No signal,True,True
 11-12-2026,5,No signal,test,,No signal,0.458,"No signal 45.8%, Potassium Nitrate 28.4%, DMSO 10.6%",correct,No signal,True,True
 11-12-2026,6,No signal,train,,No signal,0.951,"No signal 95.1%, Ammonium Nitrate 1.5%, Urea 1.3%",correct,No signal,True,True
 11-12-2026,7,No signal,train,,No signal,0.956,"No signal 95.6%, Camphor 1.6%, RDX 1.2%",correct,No signal,True,True
 11-12-2026,8,No signal,test,,Unknown,0.215,"DMSO 21.5%, TNB 19.5%, RDX 18.8%",unknown,Unknown,True,False
 11-12-2026,9,No signal,train,,No signal,0.958,"No signal 95.8%, Potassium Nitrate 1.5%, Camphor 0.8%",correct,No signal,True,True
-11-12-2026,10,No signal,train,,No signal,0.933,"No signal 93.3%, Sodium Nitrate 2.6%, RDX 1.7%",correct,Unknown,True,False
+11-12-2026,10,No signal,train,,No signal,0.933,"No signal 93.3%, Sodium Nitrate 2.6%, RDX 1.7%",correct,No signal,True,True
 11-12-2026,11,Ammonium Nitrate,train,,Ammonium Nitrate,1.0,"Ammonium Nitrate 100.0%, Potassium Nitrate 0.0%, Camphor 0.0%",correct,Ammonium Nitrate,True,True
 11-12-2026,12,Ammonium Nitrate,train,,Ammonium Nitrate,1.0,"Ammonium Nitrate 100.0%, Potassium Nitrate 0.0%, Camphor 0.0%",correct,Ammonium Nitrate,True,True
 11-12-2026,13,Ammonium Nitrate,train,,Ammonium Nitrate,1.0,"Ammonium Nitrate 100.0%, Potassium Nitrate 0.0%, Camphor 0.0%",correct,Ammonium Nitrate,True,True
@@ -1393,61 +1393,61 @@ session,Test_No,label,split,reason,predicted,confidence,top3,outcome,previous_pr
 11-12-2026,41,PNBA,test,,PNBA,1.0,"PNBA 100.0%, TNB 0.0%, TNT 0.0%",correct,PNBA,True,True
 11-12-2026,42,PNBA,train,,PNBA,1.0,"PNBA 100.0%, TNB 0.0%, TNT 0.0%",correct,PNBA,True,True
 11-12-2026,43,PNBA,train,,PNBA,1.0,"PNBA 100.0%, TNB 0.0%, TNT 0.0%",correct,PNBA,True,True
-11-12-2026,44,Camphor,train,,Camphor,0.987,"Camphor 98.7%, Urea 0.7%, Potassium Nitrate 0.2%",correct,Unknown,False,False
-11-12-2026,45,Camphor,train,,Camphor,0.981,"Camphor 98.1%, Urea 1.4%, RDX 0.2%",correct,Unknown,False,False
-11-12-2026,46,Camphor,train,,Camphor,0.968,"Camphor 96.8%, Urea 1.4%, RDX 1.2%",correct,Unknown,False,False
-11-12-2026,47,Camphor,train,,Camphor,0.989,"Camphor 98.9%, Urea 1.0%, RDX 0.1%",correct,Unknown,False,False
-11-12-2026,48,Camphor,train,,Camphor,0.985,"Camphor 98.5%, Urea 0.8%, Sodium Nitrate 0.4%",correct,Unknown,False,False
-11-12-2026,49,Camphor,train,,Camphor,0.992,"Camphor 99.2%, Urea 0.3%, RDX 0.2%",correct,Unknown,False,False
-11-12-2026,50,Camphor,train,,Camphor,0.994,"Camphor 99.4%, Urea 0.3%, RDX 0.2%",correct,Unknown,False,False
-11-12-2026,51,Camphor,train,,Camphor,0.994,"Camphor 99.4%, Sodium Nitrate 0.3%, Urea 0.2%",correct,Unknown,False,False
-11-12-2026,52,Camphor,train,,Camphor,0.995,"Camphor 99.5%, Potassium Nitrate 0.2%, RDX 0.1%",correct,Unknown,False,False
-11-12-2026,53,Camphor,test,,Camphor,0.996,"Camphor 99.6%, Potassium Nitrate 0.2%, Urea 0.1%",correct,Unknown,False,False
-11-12-2026,54,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Sodium Nitrate 0.0%, Urea 0.0%",correct,Unknown,False,False
-11-12-2026,55,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Urea 0.0%, Potassium Nitrate 0.0%",correct,Unknown,False,False
-11-12-2026,56,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Sodium Nitrate 0.0%, Urea 0.0%",correct,Unknown,False,False
-11-12-2026,57,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Urea 0.0%, Potassium Nitrate 0.0%",correct,Unknown,False,False
-11-12-2026,58,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Urea 0.0%, Potassium Nitrate 0.0%",correct,Unknown,False,False
-11-12-2026,59,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Potassium Nitrate 0.1%, Urea 0.0%",correct,Unknown,False,False
-11-12-2026,60,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Urea 0.0%, Potassium Nitrate 0.0%",correct,Unknown,False,False
-11-12-2026,61,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Sodium Nitrate 0.0%, Urea 0.0%",correct,Unknown,False,False
-11-12-2026,62,Camphor,test,,Camphor,1.0,"Camphor 100.0%, Urea 0.0%, RDX 0.0%",correct,Unknown,False,False
-11-12-2026,63,Camphor,train,,Camphor,0.998,"Camphor 99.8%, Urea 0.2%, No signal 0.0%",correct,Unknown,False,False
-11-12-2026,64,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Paracetamol 0.0%, Urea 0.0%",correct,Unknown,False,False
-11-12-2026,65,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Paracetamol 0.0%, Urea 0.0%",correct,Unknown,False,False
-11-12-2026,66,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Paracetamol 0.1%, Potassium Nitrate 0.0%",correct,Unknown,False,False
-11-12-2026,67,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Paracetamol 0.0%, No signal 0.0%",correct,Unknown,False,False
-11-12-2026,68,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Paracetamol 0.0%, Potassium Nitrate 0.0%",correct,Unknown,False,False
-11-12-2026,69,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Urea 0.0%, Paracetamol 0.0%",correct,Unknown,False,False
-11-12-2026,70,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Paracetamol 0.0%, Urea 0.0%",correct,Unknown,False,False
-11-12-2026,71,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Paracetamol 0.0%, Urea 0.0%",correct,Unknown,False,False
-11-12-2026,72,Camphor,test,,Camphor,1.0,"Camphor 100.0%, Paracetamol 0.0%, Potassium Nitrate 0.0%",correct,Unknown,False,False
-11-12-2026,73,Camphor,train,,Camphor,0.994,"Camphor 99.4%, Urea 0.6%, Paracetamol 0.0%",correct,Unknown,False,False
-11-12-2026,74,Camphor,train,,Camphor,0.99,"Camphor 99.0%, Urea 0.9%, Sodium Nitrate 0.0%",correct,Unknown,False,False
-11-12-2026,75,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Urea 0.1%, Sodium Nitrate 0.0%",correct,Unknown,False,False
-11-12-2026,76,Camphor,rejected,does not match Camphor reference (similarity 0.56),Unknown,0.244,"Camphor 24.4%, No signal 22.9%, RDX 20.2%",unknown,Unknown,False,False
-11-12-2026,77,Camphor,rejected,does not match Camphor reference (similarity 0.56),Unknown,0.292,"No signal 29.2%, Ammonium Nitrate 20.9%, Camphor 16.2%",unknown,Unknown,False,False
-11-12-2026,78,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Paracetamol 0.0%, Sodium Nitrate 0.0%",correct,Unknown,False,False
-11-12-2026,79,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Potassium Nitrate 0.0%, Paracetamol 0.0%",correct,Unknown,False,False
-11-12-2026,80,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Potassium Nitrate 0.0%, Paracetamol 0.0%",correct,Unknown,False,False
-11-12-2026,81,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Paracetamol 0.0%, Urea 0.0%",correct,Unknown,False,False
-11-12-2026,82,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Paracetamol 0.0%, Urea 0.0%",correct,Unknown,False,False
-11-12-2026,83,Camphor,test,,Camphor,0.999,"Camphor 99.9%, Paracetamol 0.0%, Urea 0.0%",correct,Unknown,False,False
-11-12-2026,84,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Urea 0.0%, RDX 0.0%",correct,Unknown,False,False
-11-12-2026,85,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Urea 0.0%, RDX 0.0%",correct,Unknown,False,False
-11-12-2026,86,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Paracetamol 0.0%, Potassium Nitrate 0.0%",correct,Unknown,False,False
-11-12-2026,87,Camphor,train,,Camphor,0.998,"Camphor 99.8%, Urea 0.2%, Paracetamol 0.0%",correct,Unknown,False,False
-11-12-2026,88,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Paracetamol 0.0%, RDX 0.0%",correct,Unknown,False,False
-11-12-2026,89,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Paracetamol 0.0%, Potassium Nitrate 0.0%",correct,Unknown,False,False
-11-12-2026,90,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Paracetamol 0.0%, Urea 0.0%",correct,Unknown,False,False
-11-12-2026,91,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Urea 0.1%, Paracetamol 0.0%",correct,Unknown,False,False
-11-12-2026,92,Camphor,test,,Camphor,1.0,"Camphor 100.0%, Potassium Nitrate 0.0%, Paracetamol 0.0%",correct,Unknown,False,False
-11-12-2026,93,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Urea 0.0%, No signal 0.0%",correct,Unknown,False,False
-11-12-2026,94,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Urea 0.0%, TNT 0.0%",correct,Unknown,False,False
-11-12-2026,95,Camphor,train,,Camphor,0.993,"Camphor 99.3%, Urea 0.5%, RDX 0.1%",correct,Unknown,False,False
-11-12-2026,96,Camphor,train,,Camphor,0.996,"Camphor 99.6%, Urea 0.4%, Potassium Nitrate 0.0%",correct,Unknown,False,False
-11-12-2026,97,Camphor,train,,Camphor,0.994,"Camphor 99.4%, Sodium Nitrate 0.3%, Urea 0.2%",correct,Unknown,False,False
-11-12-2026,98,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Urea 0.1%, Sodium Nitrate 0.0%",correct,Unknown,False,False
-11-12-2026,99,Camphor,train,,Camphor,0.996,"Camphor 99.6%, Urea 0.3%, Potassium Nitrate 0.1%",correct,Unknown,False,False
-11-12-2026,100,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Potassium Nitrate 0.0%, Paracetamol 0.0%",correct,Unknown,False,False
-11-12-2026,101,Camphor,train,,Camphor,0.998,"Camphor 99.8%, RDX 0.1%, Potassium Nitrate 0.1%",correct,Unknown,False,False
+11-12-2026,44,Camphor,train,,Camphor,0.987,"Camphor 98.7%, Urea 0.7%, Potassium Nitrate 0.2%",correct,Camphor,True,True
+11-12-2026,45,Camphor,train,,Camphor,0.981,"Camphor 98.1%, Urea 1.4%, RDX 0.2%",correct,Camphor,True,True
+11-12-2026,46,Camphor,train,,Camphor,0.968,"Camphor 96.8%, Urea 1.4%, RDX 1.2%",correct,Camphor,True,True
+11-12-2026,47,Camphor,train,,Camphor,0.989,"Camphor 98.9%, Urea 1.0%, RDX 0.1%",correct,Camphor,True,True
+11-12-2026,48,Camphor,train,,Camphor,0.985,"Camphor 98.5%, Urea 0.8%, Sodium Nitrate 0.4%",correct,Camphor,True,True
+11-12-2026,49,Camphor,train,,Camphor,0.992,"Camphor 99.2%, Urea 0.3%, RDX 0.2%",correct,Camphor,True,True
+11-12-2026,50,Camphor,train,,Camphor,0.994,"Camphor 99.4%, Urea 0.3%, RDX 0.2%",correct,Camphor,True,True
+11-12-2026,51,Camphor,train,,Camphor,0.994,"Camphor 99.4%, Sodium Nitrate 0.3%, Urea 0.2%",correct,Camphor,True,True
+11-12-2026,52,Camphor,train,,Camphor,0.995,"Camphor 99.5%, Potassium Nitrate 0.2%, RDX 0.1%",correct,Camphor,True,True
+11-12-2026,53,Camphor,test,,Camphor,0.996,"Camphor 99.6%, Potassium Nitrate 0.2%, Urea 0.1%",correct,Camphor,True,True
+11-12-2026,54,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Sodium Nitrate 0.0%, Urea 0.0%",correct,Camphor,True,True
+11-12-2026,55,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Urea 0.0%, Potassium Nitrate 0.0%",correct,Camphor,True,True
+11-12-2026,56,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Sodium Nitrate 0.0%, Urea 0.0%",correct,Camphor,True,True
+11-12-2026,57,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Urea 0.0%, Potassium Nitrate 0.0%",correct,Camphor,True,True
+11-12-2026,58,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Urea 0.0%, Potassium Nitrate 0.0%",correct,Camphor,True,True
+11-12-2026,59,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Potassium Nitrate 0.1%, Urea 0.0%",correct,Camphor,True,True
+11-12-2026,60,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Urea 0.0%, Potassium Nitrate 0.0%",correct,Camphor,True,True
+11-12-2026,61,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Sodium Nitrate 0.0%, Urea 0.0%",correct,Camphor,True,True
+11-12-2026,62,Camphor,test,,Camphor,1.0,"Camphor 100.0%, Urea 0.0%, RDX 0.0%",correct,Camphor,True,True
+11-12-2026,63,Camphor,train,,Camphor,0.998,"Camphor 99.8%, Urea 0.2%, No signal 0.0%",correct,Camphor,True,True
+11-12-2026,64,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Paracetamol 0.0%, Urea 0.0%",correct,Camphor,True,True
+11-12-2026,65,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Paracetamol 0.0%, Urea 0.0%",correct,Camphor,True,True
+11-12-2026,66,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Paracetamol 0.1%, Potassium Nitrate 0.0%",correct,Camphor,True,True
+11-12-2026,67,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Paracetamol 0.0%, No signal 0.0%",correct,Camphor,True,True
+11-12-2026,68,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Paracetamol 0.0%, Potassium Nitrate 0.0%",correct,Camphor,True,True
+11-12-2026,69,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Urea 0.0%, Paracetamol 0.0%",correct,Camphor,True,True
+11-12-2026,70,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Paracetamol 0.0%, Urea 0.0%",correct,Camphor,True,True
+11-12-2026,71,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Paracetamol 0.0%, Urea 0.0%",correct,Camphor,True,True
+11-12-2026,72,Camphor,test,,Camphor,1.0,"Camphor 100.0%, Paracetamol 0.0%, Potassium Nitrate 0.0%",correct,Camphor,True,True
+11-12-2026,73,Camphor,train,,Camphor,0.994,"Camphor 99.4%, Urea 0.6%, Paracetamol 0.0%",correct,Camphor,True,True
+11-12-2026,74,Camphor,train,,Camphor,0.99,"Camphor 99.0%, Urea 0.9%, Sodium Nitrate 0.0%",correct,Camphor,True,True
+11-12-2026,75,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Urea 0.1%, Sodium Nitrate 0.0%",correct,Camphor,True,True
+11-12-2026,76,Camphor,rejected,does not match Camphor reference (similarity 0.56),Unknown,0.244,"Camphor 24.4%, No signal 22.9%, RDX 20.2%",unknown,Unknown,True,False
+11-12-2026,77,Camphor,rejected,does not match Camphor reference (similarity 0.56),Unknown,0.292,"No signal 29.2%, Ammonium Nitrate 20.9%, Camphor 16.2%",unknown,Unknown,True,False
+11-12-2026,78,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Paracetamol 0.0%, Sodium Nitrate 0.0%",correct,Camphor,True,True
+11-12-2026,79,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Potassium Nitrate 0.0%, Paracetamol 0.0%",correct,Camphor,True,True
+11-12-2026,80,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Potassium Nitrate 0.0%, Paracetamol 0.0%",correct,Camphor,True,True
+11-12-2026,81,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Paracetamol 0.0%, Urea 0.0%",correct,Camphor,True,True
+11-12-2026,82,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Paracetamol 0.0%, Urea 0.0%",correct,Camphor,True,True
+11-12-2026,83,Camphor,test,,Camphor,0.999,"Camphor 99.9%, Paracetamol 0.0%, Urea 0.0%",correct,Camphor,True,True
+11-12-2026,84,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Urea 0.0%, RDX 0.0%",correct,Camphor,True,True
+11-12-2026,85,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Urea 0.0%, RDX 0.0%",correct,Camphor,True,True
+11-12-2026,86,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Paracetamol 0.0%, Potassium Nitrate 0.0%",correct,Camphor,True,True
+11-12-2026,87,Camphor,train,,Camphor,0.998,"Camphor 99.8%, Urea 0.2%, Paracetamol 0.0%",correct,Camphor,True,True
+11-12-2026,88,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Paracetamol 0.0%, RDX 0.0%",correct,Camphor,True,True
+11-12-2026,89,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Paracetamol 0.0%, Potassium Nitrate 0.0%",correct,Camphor,True,True
+11-12-2026,90,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Paracetamol 0.0%, Urea 0.0%",correct,Camphor,True,True
+11-12-2026,91,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Urea 0.1%, Paracetamol 0.0%",correct,Camphor,True,True
+11-12-2026,92,Camphor,test,,Camphor,1.0,"Camphor 100.0%, Potassium Nitrate 0.0%, Paracetamol 0.0%",correct,Camphor,True,True
+11-12-2026,93,Camphor,train,,Camphor,1.0,"Camphor 100.0%, Urea 0.0%, No signal 0.0%",correct,Camphor,True,True
+11-12-2026,94,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Urea 0.0%, TNT 0.0%",correct,Camphor,True,True
+11-12-2026,95,Camphor,train,,Camphor,0.993,"Camphor 99.3%, Urea 0.5%, RDX 0.1%",correct,Camphor,True,True
+11-12-2026,96,Camphor,train,,Camphor,0.996,"Camphor 99.6%, Urea 0.4%, Potassium Nitrate 0.0%",correct,Camphor,True,True
+11-12-2026,97,Camphor,train,,Camphor,0.994,"Camphor 99.4%, Sodium Nitrate 0.3%, Urea 0.2%",correct,Camphor,True,True
+11-12-2026,98,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Urea 0.1%, Sodium Nitrate 0.0%",correct,Camphor,True,True
+11-12-2026,99,Camphor,train,,Camphor,0.996,"Camphor 99.6%, Urea 0.3%, Potassium Nitrate 0.1%",correct,Camphor,True,True
+11-12-2026,100,Camphor,train,,Camphor,0.999,"Camphor 99.9%, Potassium Nitrate 0.0%, Paracetamol 0.0%",correct,Camphor,True,True
+11-12-2026,101,Camphor,train,,Camphor,0.998,"Camphor 99.8%, RDX 0.1%, Potassium Nitrate 0.1%",correct,Camphor,True,True

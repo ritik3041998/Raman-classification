@@ -1,5 +1,5 @@
 chemical,group,scans,final_unknown,final_no_signal,final_wrong,most_common_other_answers,model_top1_acc,model_top3_acc,library_search_top1_acc,library_search_top3_acc,final_correct
-DMSO,in public library,85,0.965,,0.000,,0.600,0.776,0.000,0.035,0.035
+DMSO,in public library,85,0.965,,0.000,,0.588,0.776,0.000,0.035,0.035
 No signal,in public library,67,0.015,,0.000,,0.985,0.985,0.000,0.000,0.985
 Paracetamol,in public library,50,0.060,,0.000,,0.940,0.960,0.940,0.940,0.940
 Potassium Dichromate,in public library,68,0.015,,0.000,,1.000,1.000,0.868,1.000,0.985

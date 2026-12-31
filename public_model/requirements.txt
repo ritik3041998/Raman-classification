@@ -1,12 +1,15 @@
-# Versions the public-data model was trained with. Predicting with the model
-# file (output/public_model.joblib) works with any numpy 1.x/2.x and does not
-# need scikit-learn; these exact versions matter for retraining.
-#   pip install -r public_model/requirements.txt      (Python 3.10+)
-numpy==2.2.6
+# Exact versions both models were trained with (Python 3.10), the same as on
+# the lab computer: numpy 1.26.4, SciPy 1.15.3, scikit-learn 1.7.2, joblib 1.6.0.
+# Check a computer with:  python check_versions.py
+# Install (only if that computer's other programs allow these versions):
+#   pip install -r public_model/requirements.txt
+# Predicting works with other versions too: the model files do not depend on
+# the numpy or scikit-learn version.
+numpy==1.26.4
 scipy==1.15.3
-pandas==2.3.3
 scikit-learn==1.7.2
-joblib==1.5.3
+joblib==1.6.0
+pandas==2.3.3
 threadpoolctl==3.6.0
 matplotlib==3.10.9
 # for the main ONNX model (predict.py, retrain.py)

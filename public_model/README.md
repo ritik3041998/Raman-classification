@@ -15,7 +15,10 @@ people's instruments transfers to ours.
 ## Commands
 
 Run from this folder (`cd public_model`), Python 3.10+ with the main
-project's `requirements.txt` (no extra packages). The trained model
+project's `requirements.txt` (no extra packages). The model was trained with
+the versions in `requirements.txt` here (numpy 1.26.4, SciPy 1.15.3,
+scikit-learn 1.7.2, joblib 1.6.0, as on the lab computer); check a computer
+with `python ../check_versions.py`. The trained model
 (`output/public_model.joblib`, 62 MB) is in the repository, so predicting
 works right after cloning. **Testing and predicting do not need training**:
 run `python test_on_own_data.py` or `python predict_public.py ...` straight away.
@@ -184,7 +187,7 @@ simple thresholds), results kept in `results/previous_v1/`.
 | Potassium Dichromate | 68 | 100 % | 100 % | 87 % | 99 / 1 / 0 % |
 | Paracetamol | 50 | 94 % | 96 % | 94 % | 94 / 6 / 0 % |
 | Potassium Nitrate | 74 | 65 % (v1 49 %) | 85 % (v1 78 %) | 64 % | 0 / 100 / 0 % |
-| DMSO | 85 | 60 % | 78 % | 0 % | 4 / 96 / 0 % |
+| DMSO | 85 | 59 % | 78 % | 0 % | 4 / 96 / 0 % |
 | Sodium Nitrate | 88 | 2 % | 10 % | 27 % | 0 / 100 / 0 % |
 | All 365 | | **59 %** (v1 56 %) | **70 %** (v1 67 %) | 48 % | **32 / 68 / 0 %** (v1 53 / 35 / 13 %) |
 
@@ -204,7 +207,7 @@ used in training).
 117 were right (**81 %**). v1 gave a name 772 times and 192 were right (25 %).
 
 **Trade-off.** The strict default names only what it is sure of: Potassium
-Nitrate and DMSO are usually the first choice (65 %, 60 %) but end as Unknown,
+Nitrate and DMSO are usually the first choice (65 %, 59 %) but end as Unknown,
 because they are not confident enough (Potassium Nitrate is split with other
 nitrates/carbonates) or library search does not agree (DMSO). The top 3 still
 shows them. A looser threshold names more, with more wrong names

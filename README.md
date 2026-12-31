@@ -54,7 +54,8 @@ repository (tested on a fresh clone: same results as on the project PC).
 ```
 git clone https://github.com/ritik3041998/Raman-classification.git
 cd Raman-classification
-pip install -r public_model/requirements.txt      # Python 3.10+; exact versions the models were saved with
+python check_versions.py                           # compare installed packages with the training versions
+pip install -r public_model/requirements.txt      # only if needed, see below
 python check_install.py                            # must print PASS
 python predict.py data/test.csv results/predictions.csv
 cd public_model
@@ -67,11 +68,24 @@ python predict_public.py ../data/test.csv
 | Retraining the **main** model (`python retrain.py`): all session data is in `raw_data/` | |
 | Testing both models on our labelled scans | |
 
-The public-data model file loads with any numpy (1.x or 2.x) and needs no
-scikit-learn to predict. If you see `MT19937 is not a known BitGenerator` or
-`Could not read ... public_model.joblib`, the computer has the old model file:
-run `git pull`. For retraining, and for the main ONNX model, use the versions in
-`public_model/requirements.txt`.
+**Package versions.** Both models were trained with Python 3.10 and exactly
+the versions of the lab computer, pinned in `public_model/requirements.txt`:
+
+| Package | Version | | Package | Version |
+|---|---|---|---|---|
+| numpy | 1.26.4 | | pandas | 2.3.3 |
+| SciPy | 1.15.3 | | matplotlib | 3.10.9 |
+| scikit-learn | 1.7.2 | | threadpoolctl | 3.6.0 |
+| joblib | 1.6.0 | | onnx / onnxruntime | 1.23.2 |
+
+`python check_versions.py` prints installed vs. pinned versions. If numpy,
+SciPy, scikit-learn and joblib match, retraining on that computer gives the
+same model. On a computer whose other programs need different versions, do
+not run `pip install -r ...`: predicting does not need matching versions. The
+public-data model file loads with any numpy (1.x or 2.x) and needs no
+scikit-learn; the main ONNX model (IR 8, opset 17) runs on onnxruntime 1.10+.
+If you see `MT19937 is not a known BitGenerator` or `Could not read ...
+public_model.joblib`, that computer has the old model file: run `git pull`.
 
 ## Step by step: from new data to prediction
 
@@ -298,7 +312,7 @@ Ammonium Nitrate, Napthalene, Camphor, Potassium Chlorate.
 | Potassium Dichromate | 100 % | 100 % | 99 / 1 / 0 % |
 | Paracetamol | 94 % | 96 % | 94 / 6 / 0 % |
 | Potassium Nitrate | 65 % | 85 % | 0 / 100 / 0 % |
-| DMSO | 60 % | 78 % | 4 / 96 / 0 % |
+| DMSO | 59 % | 78 % | 4 / 96 / 0 % |
 | Sodium Nitrate | 2 % | 10 % | 0 / 100 / 0 % |
 | **5 common chemicals (365 scans)** | **59 %** | **70 %** | **32 / 68 / 0 %** |
 | **10 chemicals not in the public data (914 scans)** | | | **97 % Unknown (right), 3 % wrongly named** |
@@ -331,6 +345,7 @@ spectra of our chemicals, especially the explosives.
 | `predict.py` | Command-line prediction from CSV, Test_No or pasted row |
 | `example_spec.py` | Example of predicting from a `spec` array variable |
 | `check_install.py` | Checks the model on a device using `models/sample_spectra.csv` |
+| `check_versions.py` | Compares installed package versions with the ones both models were trained with |
 | `data/` | `train.csv`, `test.csv`, `rejected.csv` (rejected scans with the reason) |
 | `models/raman_model.onnx` | Trained model |
 | `models/model_info.json` | Input/output description, class list, Unknown thresholds |

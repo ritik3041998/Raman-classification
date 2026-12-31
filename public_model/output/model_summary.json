@@ -10289,15 +10289,16 @@
   "epochs": 100,
   "per_class": 6,
   "hidden": 768,
-  "no_dtu": false
+  "no_dtu": false,
+  "data": null
  },
  "validation": {
-  "val_instrument_like_top1": 0.5509598876229125,
-  "val_instrument_like_top5": 0.7000156079288279,
-  "val_clean_top1": 0.6773841111284532,
+  "val_instrument_like_top1": 0.5506477290463555,
+  "val_instrument_like_top5": 0.7004838457936632,
+  "val_clean_top1": 0.6775401904167317,
   "val_clean_top5": 0.79818948025597,
   "calibrated_known_correct": 0.17636959575464337,
-  "calibrated_known_wrong": 0.026845637583892617,
+  "calibrated_known_wrong": 0.027001716872171063,
   "calibrated_unseen_named": 0.09775524981897175
  },
  "rule": {
@@ -10800,5 +10801,5 @@
   "Hydroxylpyromorphite",
   "Thorite"
  ],
- "train_seconds": 1278
+ "train_seconds": 1376
 }
