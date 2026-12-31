@@ -51,6 +51,34 @@ python predict_public.py ../data/test.csv                       # a CSV file
 python predict_public.py my_scans.csv --shift my_raman_shift.csv
 ```
 
+**ONNX version** (`output/public_model.onnx`, 80 MB): the same model as one ONNX
+file, raw spectrum in, chemical name out. It needs only numpy + onnxruntime
+(no SciPy, no scikit-learn), for devices or other programs:
+
+```
+cd public_model
+python predict_public_onnx.py ../intensity.csv                  # a CSV with Intensity_ columns
+python predict_public_onnx.py ../raw_data/2026-12-10            # a session folder
+python export_public_onnx.py                                    # rebuild the ONNX file and check it
+```
+
+Input `spec`: float32 `[N, 3594]`, the `Intensity_1..Intensity_3594` values of
+our instrument (its Raman-shift axis; other instruments: use `predict_public.py`).
+Outputs: `label`, `class_index` (-1 = Unknown), `model_top1`, `confidence`,
+`similarity` (NaN for No signal), `library_agrees`, `top3_labels`, `top3_percent`,
+`top3_index`, `library_top3_labels`, `library_top3_similarity`, `probabilities`
+(3,290 classes). Details: `output/public_model_onnx_info.json`.
+
+The whole pipeline is inside the graph (standard ONNX ops, opset 17, IR 8):
+interpolation onto 480-1750 cm-1, the ALS background (its banded linear system
+solved exactly by two `Scan` loops per round, in float64), derivative, holder
+removal, the 3 networks, the library search over the 32,330 public spectra and
+the Unknown rule. Checked on all 1,452 of our scans: the same answer, top 3 and
+library top 3 as the Python model for every scan (confidence within 0.0001),
+with onnxruntime 1.23 + numpy 2.2 and with onnxruntime 1.16 + numpy 1.26; about
+4x faster (2 s for all scans). `train_public.py` re-exports and checks it after
+every retrain.
+
 A CSV can have any of these layouts:
 
 | Layout | Example | Raman-shift axis from |
@@ -255,6 +283,8 @@ clean spectra.
 | `public_predictor.py` | `PublicRamanModel` class: predict any spectra on any axis |
 | `test_on_own_data.py` | test on our scans → `results/` (with comparison to `results/previous_v1/`) |
 | `predict_public.py` | predict a session folder or CSV without labels |
+| `export_public_onnx.py` | builds `output/public_model.onnx` (+ `public_model_onnx_info.json`) from the trained model, then compares it with the Python model on every scan |
+| `predict_public_onnx.py` | predict a CSV or session folder with the ONNX file (numpy + onnxruntime only) |
 | `model_file.py` | portable save/load of the model file (`python model_file.py` converts an old-format file) |
 
 `output/public_model.joblib` (62 MB) is in git. It is saved compactly and

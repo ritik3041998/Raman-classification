@@ -312,6 +312,13 @@ def main():
         print(f"Saved {os.path.join(OUT, 'training_chemicals.csv')}")
     except Exception as e:  # noqa: BLE001  (a report only: never fail training for it)
         print(f"note: training_chemicals.csv not written ({e})")
+    try:   # ONNX version of the new model (same answers; needs only onnxruntime to run)
+        from export_public_onnx import build as export_onnx, check as check_onnx
+        m_onnx, axis = export_onnx(verbose=True)
+        if not check_onnx(m_onnx, axis):
+            print("WARNING: the ONNX model differs from the Python model (see above)")
+    except (Exception, SystemExit) as e:  # noqa: BLE001  (never fail training for it)
+        print(f"note: ONNX model not exported ({e}); run  python export_public_onnx.py")
 
 
 if __name__ == "__main__":

@@ -38,6 +38,8 @@ ready to use; run the commands from inside `public_model/`):**
 | Predict every scan of a session | `cd public_model` then `python predict_public.py ../raw_data/08-12-2026` |
 | Predict some scans | `python predict_public.py ../raw_data/08-12-2026 --test-no 13 14` |
 | Predict a CSV file (our `Intensity_` layout, wavenumber headers, or 2 columns shift/intensity; prints accuracy if it has a `label` column) | `python predict_public.py ../data/test.csv` |
+| Predict with the ONNX version (`output/public_model.onnx`; numpy + onnxruntime only, same answers) | `python predict_public_onnx.py ../intensity.csv` |
+| Rebuild the ONNX version from the trained model (and check it) | `python export_public_onnx.py` |
 | Test on all our labelled scans | `python test_on_own_data.py` |
 | Retrain (only after adding public data; ~25 min, needs `public_raman_data/`) | `python train_public.py` |
 
