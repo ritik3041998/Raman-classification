@@ -67,8 +67,11 @@ python predict_public.py ../data/test.csv
 | Retraining the **main** model (`python retrain.py`): all session data is in `raw_data/` | |
 | Testing both models on our labelled scans | |
 
-Use the versions in `public_model/requirements.txt`: the public-data model file
-is a scikit-learn file and may not load with another scikit-learn version.
+The public-data model file loads with any numpy (1.x or 2.x) and needs no
+scikit-learn to predict. If you see `MT19937 is not a known BitGenerator` or
+`Could not read ... public_model.joblib`, the computer has the old model file:
+run `git pull`. For retraining, and for the main ONNX model, use the versions in
+`public_model/requirements.txt`.
 
 ## Step by step: from new data to prediction
 
@@ -261,7 +264,7 @@ NIST drugs, biomolecules, ...; 32,330 spectra of 3,290 chemicals) and tested
 on **all our scans**, none of which it saw in training. Full details:
 [`public_model/README.md`](public_model/README.md).
 
-The trained model (`public_model/output/public_model.joblib`, 94 MB) is in
+The trained model (`public_model/output/public_model.joblib`, 62 MB) is in
 the repository, so predicting works right after cloning. `public_raman_data/`
 (1.9 GB) is not in git; it is only needed to retrain: download it again from
 the sources listed in `public_model/README.md`, or copy the folder from the

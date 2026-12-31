@@ -1,6 +1,6 @@
-# Versions the public-data model was trained and saved with. The model file
-# (output/public_model.joblib) is a scikit-learn file: load it with the same
-# scikit-learn version, otherwise it may fail or predict differently.
+# Versions the public-data model was trained with. Predicting with the model
+# file (output/public_model.joblib) works with any numpy 1.x/2.x and does not
+# need scikit-learn; these exact versions matter for retraining.
 #   pip install -r public_model/requirements.txt      (Python 3.10+)
 numpy==2.2.6
 scipy==1.15.3

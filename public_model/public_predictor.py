@@ -21,7 +21,7 @@ import numpy as np
 from common import resample
 from decision import UNKNOWN, decide, is_unnamed
 from features import features, remove_background, remove_holder
-from model_file import load as load_model
+from model_file import load as load_model, net_proba
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DEFAULT_MODEL = os.path.join(HERE, "output", "public_model.joblib")
@@ -32,7 +32,13 @@ class PublicRamanModel:
         if not os.path.exists(path):
             raise FileNotFoundError(f"{path} not found: run  python train_public.py  first")
         m = load_model(path)
-        self.mlps = m["mlps"] if "mlps" in m else [m["mlp"]]
+        if "nets" in m:          # current format: plain weight arrays
+            self.nets = m["nets"]
+        else:                    # older files: scikit-learn networks
+            mlps = m["mlps"] if "mlps" in m else [m["mlp"]]
+            self.nets = None
+            self.mlps = mlps
+        self.n_networks = len(self.nets if self.nets is not None else self.mlps)
         self.classes = list(m["classes"])
         self.no_signal = m["no_signal_label"]
         self.rule = dict(m["rule"]) if "rule" in m else {
@@ -70,6 +76,8 @@ class PublicRamanModel:
         return dot / norm
 
     def proba(self, F):
+        if self.nets is not None:
+            return np.mean([net_proba(n, F) for n in self.nets], axis=0)
         return np.mean([m.predict_proba(F) for m in self.mlps], axis=0)
 
     # ------------------------------------------------------------ predict
@@ -87,12 +95,12 @@ class PublicRamanModel:
         best_ref = S.argmax(axis=1)
         out = []
         for i in range(len(F)):
-            order = np.argsort(-P[i])[:top]
+            order = np.argsort(-P[i], kind="stable")[:top]
             labs = [self.classes[k] for k in order]
             conf = float(P[i, order[0]])
             j = self._lib_pos.get(labs[0])
             sim = float(S_cls[i, j]) if j is not None else float("nan")
-            lib_order = np.argsort(-S_cls[i])[:top]
+            lib_order = np.argsort(-S_cls[i], kind="stable")[:top]   # stable: same tie order on every numpy
             lib_top = [str(self.lib_classes[k]) for k in lib_order]
             agree = labs[0] in lib_top
             label = decide(labs[0], conf, sim, agree, self.rule, self.no_signal)

@@ -16,7 +16,7 @@ people's instruments transfers to ours.
 
 Run from this folder (`cd public_model`), Python 3.10+ with the main
 project's `requirements.txt` (no extra packages). The trained model
-(`output/public_model.joblib`, 94 MB) is in the repository, so predicting
+(`output/public_model.joblib`, 62 MB) is in the repository, so predicting
 works right after cloning. **Testing and predicting do not need training**:
 run `python test_on_own_data.py` or `python predict_public.py ...` straight away.
 
@@ -250,10 +250,13 @@ clean spectra.
 | `public_predictor.py` | `PublicRamanModel` class: predict any spectra on any axis |
 | `test_on_own_data.py` | test on our scans → `results/` (with comparison to `results/previous_v1/`) |
 | `predict_public.py` | predict a session folder or CSV without labels |
-| `model_file.py` | compact save/load of the model file (`python model_file.py` shrinks an old full-size file) |
+| `model_file.py` | portable save/load of the model file (`python model_file.py` converts an old-format file) |
 
-`output/public_model.joblib` (94 MB) is in git. It is saved compactly
-(`model_file.py`: without the training-only optimizer state, masks packed
-into bits), with exactly the same predictions as the full 168 MB file;
+`output/public_model.joblib` (62 MB) is in git. It is saved compactly and
+portably (`model_file.py`): each network as plain weight arrays, names as plain
+strings, masks packed into bits, no scikit-learn objects. So it loads with any
+numpy (tested with 1.26 and 2.2, identical output) and predicting needs no
+scikit-learn. Predictions are exactly the same as with the full 168 MB
+scikit-learn file. `python model_file.py` converts an old-format file;
 `train_public.py` warns if a bigger future model nears GitHub's 100 MB limit.
 `cache/` (≈180 MB) is rebuilt by `train_public.py` and is not in git.

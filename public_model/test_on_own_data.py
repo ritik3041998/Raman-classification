@@ -108,7 +108,7 @@ def print_report(df, summ, model):
     print(f"\nModel: {len(model.classes)} classes, trained on "
           f"{'public data only' if model.public_only else 'public data + our empty-holder scans'}")
     r = model.rule
-    print(f"{len(model.mlps)} network(s). A chemical is named if confidence >= {r['min_conf']:.2f}, "
+    print(f"{model.n_networks} network(s). A chemical is named if confidence >= {r['min_conf']:.2f}, "
           f"similarity >= {r['min_sim']:.2f} and (library search agrees or confidence >= "
           f"{r['min_conf_alone']:.2f}); unnamed public compounds -> Unknown\n")
 
