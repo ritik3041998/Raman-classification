@@ -306,6 +306,12 @@ def main():
     with open(os.path.join(OUT, "model_summary.json"), "w") as f:
         json.dump(summary, f, indent=1, default=str)
     print(f"Saved {os.path.join(OUT, 'public_model.joblib')}  ({time.time() - t0:.0f}s)")
+    try:   # list of trained chemicals with their number of spectra
+        from training_chemicals import build as list_chemicals
+        list_chemicals(verbose=False)
+        print(f"Saved {os.path.join(OUT, 'training_chemicals.csv')}")
+    except Exception as e:  # noqa: BLE001  (a report only: never fail training for it)
+        print(f"note: training_chemicals.csv not written ({e})")
 
 
 if __name__ == "__main__":

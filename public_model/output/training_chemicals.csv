@@ -1,0 +1,3291 @@
+﻿chemical,public_spectra,sources,type,our_scans
+(Na2.23 Ca0.49 Ce0.09) (Ca0.95 Ce0.69 Sr0.55 Ba0.50 Na0.44) (C O3)5,2,ROD 2,named chemical,0
+(Pb1.924 Ba0.018 Ca0.007) (Fe0.965 Cu0.034 Zn0.009 Al0.004) ((V1.836 Si0.085 As0.016 P0.003) O7.506 (O H)1.494),4,ROD 4,named chemical,0
+(Sr0.48 Ce0.48 Ca0.02 Ba0.01) (Sr0.5 Ce0.5) (C O3)2 ((O H)0.84 F0.14) (H2 O)0.9,1,ROD 1,named chemical,0
+"1,3-Dimethyl-2-imidazolidinone",109,API_figshare 109,named chemical,0
+12-methyltetradecanoic acid,1,RamanBioLib 1,named chemical,0
+13-methylmyristicacid,1,RamanBioLib 1,named chemical,0
+14-methylhexadecanoic acid,1,RamanBioLib 1,named chemical,0
+14-methylpentadecanoic acid,1,RamanBioLib 1,named chemical,0
+15-methylpalmiticacid,1,RamanBioLib 1,named chemical,0
+"2,2-Dimethoxy Propane",107,API_figshare 107,named chemical,0
+2-deoxy-d-ribose,1,RamanBioLib 1,named chemical,0
+2-Propanol,109,API_figshare 109,named chemical,0
+4-ANPP,1,NIST_ECSERS 1,named chemical,0
+4-Methyl-2-pentanone,100,API_figshare 100,named chemical,0
+A-dna,1,RamanBioLib 1,named chemical,0
+Abellaite,2,RRUFF 2,named chemical,0
+Abelsonite,4,RRUFF 4,named chemical,0
+Abhurite,6,"RRUFF 4, ROD 2",named chemical,0
+Abramovite,4,RRUFF 4,named chemical,0
+Acanthite,8,RRUFF 8,named chemical,0
+Acetic acid,113,API_figshare 113,named chemical,0
+Acetildenafil,2,"Adulterants_FT 1, Adulterants_MISA 1",named chemical,0
+Acetoacetate,1,RamanBioLib 1,named chemical,0
+Acetone,120,API_figshare 120,named chemical,0
+Acetonitrile,104,API_figshare 104,named chemical,0
+Acetyl coenzyme a,1,RamanBioLib 1,named chemical,0
+Acetyl fentanyl,1,NIST_ECSERS 1,named chemical,0
+Acryl fentanyl,1,NIST_ECSERS 1,named chemical,0
+Actinolite,127,"RRUFF 119, ROD 8",named chemical,0
+Adachiite,2,RRUFF 2,named chemical,0
+Adamite,40,"RRUFF 38, ROD 2",named chemical,0
+Adamsite-(Y),3,RRUFF 3,named chemical,0
+Adanite,4,RRUFF 4,named chemical,0
+Adelite,7,RRUFF 7,named chemical,0
+Adenine,1,RamanBioLib 1,named chemical,0
+Aegirine,62,RRUFF 62,named chemical,0
+Aegirine-augite,2,ROD 2,named chemical,0
+Aenigmatite,32,RRUFF 32,named chemical,0
+Aerinite,1,RRUFF 1,named chemical,0
+Aeschynite-(Y),8,RRUFF 8,named chemical,0
+Afghanite,9,"RRUFF 7, ROD 2",named chemical,0
+Afmite,3,RRUFF 3,named chemical,0
+Afwillite,14,"RRUFF 12, ROD 2",named chemical,0
+Ag O6 U V,2,ROD 2,named chemical,0
+Agaite,2,RRUFF 2,named chemical,0
+Agakhanovite-(Y),1,RRUFF 1,named chemical,0
+Agardite-(Y),16,RRUFF 16,named chemical,0
+Agrellite,3,RRUFF 3,named chemical,0
+Agrinierite,4,RRUFF 4,named chemical,0
+Aheylite,7,RRUFF 7,named chemical,0
+Ahlfeldite,4,RRUFF 4,named chemical,0
+Ahrensite,2,RRUFF 2,named chemical,0
+Aikinite,4,RRUFF 4,named chemical,0
+Ajoite,8,RRUFF 8,named chemical,0
+Akaganeite,1,ROD 1,named chemical,0
+Akatoreite,6,"RRUFF 4, ROD 2",named chemical,0
+Akermanite,23,RRUFF 23,named chemical,0
+Akrochordite,4,RRUFF 4,named chemical,0
+Alabandite,6,"RRUFF 4, ROD 2",named chemical,0
+Alacranite,10,"RRUFF 8, ROD 2",named chemical,0
+Alamosite,6,"RRUFF 4, ROD 2",named chemical,0
+Albite,134,"RRUFF 126, ROD 8",named chemical,0
+Albumin,3,RamanBioLib 3,named chemical,0
+Aldermanite,4,RRUFF 4,named chemical,0
+Aldomarinoite,1,RRUFF 1,named chemical,0
+Aleksite,4,RRUFF 4,named chemical,0
+Alforsite,3,RRUFF 3,named chemical,0
+Alfredopetrovite,4,RRUFF 4,named chemical,0
+Alginic acid,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Allabogdanite,4,RRUFF 4,named chemical,0
+Allactite,12,"RRUFF 8, ROD 4",named chemical,0
+Allanite-(Ce),16,RRUFF 16,named chemical,0
+Allanite-(La),4,RRUFF 4,named chemical,0
+Allanpringite,4,RRUFF 4,named chemical,0
+Allantoin,2,RRUFF 2,named chemical,0
+Alleghanyite,8,RRUFF 8,named chemical,0
+Alloclasite,4,RRUFF 4,named chemical,0
+Allophane,8,RRUFF 8,named chemical,0
+Alloriite,4,"RRUFF 3, ROD 1",named chemical,0
+Alluaudite,20,RRUFF 20,named chemical,0
+Almandine,90,"RRUFF 76, ROD 14",named chemical,0
+Alpha propylene glycol,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Alpha-Dlactosemonohydrate,6,RRUFF 6,named chemical,0
+AlPO4 moganite,1,ROD 1,named chemical,0
+Alprazolam,13,NIST_ECSERS 13,named chemical,0
+AlSO4(OH),3,RRUFF 3,named chemical,0
+Alstonite,8,RRUFF 8,named chemical,0
+Altaite,4,RRUFF 4,named chemical,0
+Alterite,4,RRUFF 4,named chemical,0
+Althausite,4,RRUFF 4,named chemical,0
+Alum-(K),16,"RRUFF 13, ROD 3",named chemical,0
+Alum-(Na),6,"RRUFF 4, ROD 2",named chemical,0
+Aluminite,4,RRUFF 4,named chemical,0
+Aluminium,4,RRUFF 4,named chemical,0
+Aluminium(III) oxide,1,ROD 1,named chemical,0
+Aluminum carbide,1,ROD 1,named chemical,0
+Alumohydrocalcite,8,RRUFF 8,named chemical,0
+Alumoklyuchevskite,4,RRUFF 4,named chemical,0
+Alumolukrahnite,2,RRUFF 2,named chemical,0
+Alunite,13,"RRUFF 8, ROD 5",named chemical,0
+Alunogen,12,"RRUFF 8, ROD 4",named chemical,0
+Amarantite,7,"RRUFF 5, ROD 2",named chemical,0
+Amber,4,RRUFF 4,named chemical,0
+Amblygonite,35,RRUFF 35,named chemical,0
+Ameghinite,6,"RRUFF 4, ROD 2",named chemical,0
+Amesite,16,RRUFF 16,named chemical,0
+Amicite,6,"RRUFF 4, ROD 2",named chemical,0
+Aminoffite,5,"RRUFF 4, ROD 1",named chemical,0
+Ammineite,12,"RRUFF 8, ROD 4",named chemical,0
+Ammonioalunite,4,RRUFF 4,named chemical,0
+Ammoniojarosite,1,RRUFF 1,named chemical,0
+Ammonioleucite,1,RRUFF 1,named chemical,0
+Ammoniomathesiusite,6,RRUFF 6,named chemical,0
+Ammoniozippeite,1,RRUFF 1,named chemical,0
+Ammonium paratungstate,2,ROD 2,named chemical,0
+Amphibole,4,RRUFF 4,named chemical,0
+Amurselite,1,RRUFF 1,named chemical,0
+Amylopectin,2,RamanBioLib 2,named chemical,0
+Amylose,2,RamanBioLib 2,named chemical,0
+Analcime,45,"RRUFF 40, ROD 5",named chemical,0
+Anapaite,9,"RRUFF 8, ROD 1",named chemical,0
+Anatase,34,"RRUFF 23, ROD 11",named chemical,0
+Ancylite-(Ce),3,RRUFF 3,named chemical,0
+Andalusite,104,"RRUFF 98, ROD 6",named chemical,0
+Andersonite,4,RRUFF 4,named chemical,0
+Andradite,112,"RRUFF 90, ROD 22",named chemical,0
+Andreybulakhite,5,RRUFF 5,named chemical,0
+Anglesite,55,"RRUFF 51, ROD 4",named chemical,0
+Anhydrite,40,"RRUFF 38, ROD 2",named chemical,0
+Anhydrous sodium thiosulphate,1,ROD 1,named chemical,0
+Anilite,8,RRUFF 8,named chemical,0
+Ankerite,28,RRUFF 28,named chemical,0
+Ankinovichite,6,"RRUFF 4, ROD 2",named chemical,0
+Annabergite,8,RRUFF 8,named chemical,0
+Annite,44,"RRUFF 42, ROD 2",named chemical,0
+Anorpiment,6,"RRUFF 4, ROD 2",named chemical,0
+Anorthite,98,"RRUFF 83, ROD 15",named chemical,0
+Anorthoroselite,4,RRUFF 4,named chemical,0
+Anthoinite,5,RRUFF 5,named chemical,0
+Anthophyllite,5,RRUFF 5,named chemical,0
+Anthraxolite,1,RRUFF 1,named chemical,0
+Antigorite,4,RRUFF 4,named chemical,0
+Antimony,8,RRUFF 8,named chemical,0
+Antipinite,4,RRUFF 4,named chemical,0
+Antlerite,9,RRUFF 9,named chemical,0
+Apachite,4,RRUFF 4,named chemical,0
+Aphthitalite,6,"RRUFF 4, ROD 2",named chemical,0
+Apjohnite,6,"RRUFF 4, ROD 2",named chemical,0
+Apuanite,5,"RRUFF 4, ROD 1",named chemical,0
+Aqualite,3,RRUFF 3,named chemical,0
+Arachidic acid,1,RamanBioLib 1,named chemical,0
+Arachidonic acid,1,RamanBioLib 1,named chemical,0
+Aragonite,49,"RRUFF 42, ROD 7",named chemical,0
+Arakiite,9,"RRUFF 7, ROD 2",named chemical,0
+Aramayoite,4,RRUFF 4,named chemical,0
+Arapovite,3,RRUFF 3,named chemical,0
+Aravaipaite,10,"RRUFF 8, ROD 2",named chemical,0
+Ardealite,4,RRUFF 4,named chemical,0
+Ardennite-(As),4,RRUFF 4,named chemical,0
+Arfvedsonite,29,"RRUFF 27, ROD 2",named chemical,0
+Argentobaumhauerite,4,RRUFF 4,named chemical,0
+Argentojarosite,10,"RRUFF 8, ROD 2",named chemical,0
+Argentopyrite,14,"RRUFF 12, ROD 2",named chemical,0
+Argutite,3,ROD 3,named chemical,0
+Argyrodite,4,RRUFF 4,named chemical,0
+Arhbarite,4,RRUFF 4,named chemical,0
+Arisite-(La),4,RRUFF 4,named chemical,0
+Armalcolite,17,"RRUFF 12, ROD 5",named chemical,0
+Armangite,12,"RRUFF 8, ROD 4",named chemical,0
+Arrojadite-(KFe),4,RRUFF 4,named chemical,0
+Arrojadite-(KNa),5,RRUFF 5,named chemical,0
+Arrojadite-(NaFe),4,RRUFF 4,named chemical,0
+Arsenbrackebuschite,6,"RRUFF 4, ROD 2",named chemical,0
+Arsendescloizite,10,"RRUFF 8, ROD 2",named chemical,0
+Arsenic,4,RRUFF 4,named chemical,0
+Arsenic trioxide,4,ROD 4,named chemical,0
+Arseniopleite,7,RRUFF 7,named chemical,0
+Arseniosiderite,8,RRUFF 8,named chemical,0
+Arsenogorceixite,4,RRUFF 4,named chemical,0
+Arsenohauchecornite,4,RRUFF 4,named chemical,0
+Arsenolamprite,4,RRUFF 4,named chemical,0
+Arsenolite,9,RRUFF 9,named chemical,0
+Arsenopyrite,28,RRUFF 28,named chemical,0
+Arsentsumebite,16,"RRUFF 12, ROD 4",named chemical,0
+Arsenuranospathite,4,RRUFF 4,named chemical,0
+Artemisinin,4,RRUFF 4,named chemical,0
+Artesunate,22,RRUFF 22,named chemical,0
+Arthurite,4,RRUFF 4,named chemical,0
+Artinite,10,"RRUFF 8, ROD 2",named chemical,0
+Artroeite,6,"RRUFF 4, ROD 2",named chemical,0
+Asbecasite,4,RRUFF 4,named chemical,0
+Asbolane,8,RRUFF 8,named chemical,0
+Aschamalmite,4,RRUFF 4,named chemical,0
+Ascorbic acid,1,RamanBioLib 1,named chemical,0
+Asgruvanite-(Ce),3,RRUFF 3,named chemical,0
+Ashburtonite,8,RRUFF 8,named chemical,0
+Ashcroftine-(Y),4,RRUFF 4,named chemical,0
+Asisite,6,"RRUFF 4, ROD 2",named chemical,0
+Aspedamite,2,RRUFF 2,named chemical,0
+Aspirin,24,RRUFF 24,named chemical,0
+Astrophyllite,57,RRUFF 57,named chemical,0
+Atacamite,18,"RRUFF 16, ROD 2",named chemical,0
+Atelestite,6,"RRUFF 4, ROD 2",named chemical,0
+Atelisite-(Y),3,RRUFF 3,named chemical,0
+Atencioite,4,RRUFF 4,named chemical,0
+Atenolol,10,RRUFF 10,named chemical,0
+Atorvastatin,10,RRUFF 10,named chemical,0
+Attikaite,4,RRUFF 4,named chemical,0
+Aubertite,4,RRUFF 4,named chemical,0
+Augelite,36,"RRUFF 30, ROD 6",named chemical,0
+Augite,60,RRUFF 60,named chemical,0
+Aurichalcite,9,RRUFF 9,named chemical,0
+Aurostibite,4,RRUFF 4,named chemical,0
+Austinite,4,RRUFF 4,named chemical,0
+Avdoninite,8,RRUFF 8,named chemical,0
+Avicennite,4,RRUFF 4,named chemical,0
+Avogadrite,6,"RRUFF 4, ROD 2",named chemical,0
+Awaruite,8,RRUFF 8,named chemical,0
+Axinite-(Fe),170,RRUFF 170,named chemical,0
+Axinite-(Mg),4,RRUFF 4,named chemical,0
+Axinite-(Mn),15,"RRUFF 13, ROD 2",named chemical,0
+Azurite,40,RRUFF 40,named chemical,0
+B-dna,1,RamanBioLib 1,named chemical,0
+Ba H2 O2,2,ROD 2,named chemical,0
+Babingtonite,20,"RRUFF 14, ROD 6",named chemical,0
+BaC4O4,4,ROD 4,named chemical,0
+Baddeleyite,50,"RRUFF 44, ROD 6",named chemical,0
+Bahianite,12,"RRUFF 8, ROD 4",named chemical,0
+Bairdite,6,RRUFF 6,named chemical,0
+Bakerite,4,RRUFF 4,named chemical,0
+Bakhchisaraitsevite,6,"RRUFF 4, ROD 2",named chemical,0
+Balangeroite,4,RRUFF 4,named chemical,0
+Bannisterite,4,RRUFF 4,named chemical,0
+BaO2,4,ROD 4,named chemical,0
+Baotite,8,RRUFF 8,named chemical,0
+Barbosalite,4,RRUFF 4,named chemical,0
+Bariandite,4,RRUFF 4,named chemical,0
+Baricite,4,RRUFF 4,named chemical,0
+Bario-olgite,4,RRUFF 4,named chemical,0
+Barioperovskite,4,RRUFF 4,named chemical,0
+Bariopharmacosiderite,4,RRUFF 4,named chemical,0
+Barite,4,ROD 4,named chemical,0
+Barium titanate,4,ROD 4,named chemical,0
+Barlowite,4,RRUFF 4,named chemical,0
+Barnesite,2,RRUFF 2,named chemical,0
+Barrerite,19,"RRUFF 17, ROD 2",named chemical,0
+Barringerite,4,RRUFF 4,named chemical,0
+Bartelkeite,4,RRUFF 4,named chemical,0
+Barylite,8,RRUFF 8,named chemical,0
+Barysilite,22,"RRUFF 20, ROD 2",named chemical,0
+Baryte,121,"RRUFF 114, ROD 7",named chemical,0
+Barytocalcite,13,"RRUFF 9, ROD 4",named chemical,0
+Barytolamprophyllite,6,"RRUFF 4, ROD 2",named chemical,0
+Bassetite,4,RRUFF 4,named chemical,0
+Bastnasite-(Ce),22,RRUFF 22,named chemical,0
+Bastnasite-(La),4,RRUFF 4,named chemical,0
+Baumhauerite,5,"RRUFF 4, ROD 1",named chemical,0
+Bavenite,14,"RRUFF 12, ROD 2",named chemical,0
+Bavsiite,4,RRUFF 4,named chemical,0
+Bayldonite,8,RRUFF 8,named chemical,0
+Bayleyite,4,RRUFF 4,named chemical,0
+Bazhenovite,6,"RRUFF 4, ROD 2",named chemical,0
+Beaverite-(Cu),4,RRUFF 4,named chemical,0
+Behierite,4,RRUFF 4,named chemical,0
+Behoite,16,"RRUFF 12, ROD 4",named chemical,0
+Belakovskiite,1,RRUFF 1,named chemical,0
+Belendorffite,4,RRUFF 4,named chemical,0
+Bellbergite,4,RRUFF 4,named chemical,0
+Bellingerite,6,"RRUFF 4, ROD 2",named chemical,0
+Belovite-(Ce),3,RRUFF 3,named chemical,0
+Benavidesite,4,RRUFF 4,named chemical,0
+Bendadaite,4,RRUFF 4,named chemical,0
+Benitoite,15,"RRUFF 11, ROD 4",named chemical,0
+Benjaminite,4,RRUFF 4,named chemical,0
+Benleonardite,4,RRUFF 4,named chemical,0
+Benstonite,6,"RRUFF 4, ROD 2",named chemical,0
+Benyacarite,6,"RRUFF 4, ROD 2",named chemical,0
+Benzaldehyde,121,API_figshare 121,named chemical,0
+Benzyl bromide,112,API_figshare 112,named chemical,0
+Beraunite,9,"RRUFF 8, ROD 1",named chemical,0
+Berborite,1,RRUFF 1,named chemical,0
+Bergslagite,4,RRUFF 4,named chemical,0
+Berlinite,6,"RRUFF 4, ROD 2",named chemical,0
+Bermanite,6,"RRUFF 4, ROD 2",named chemical,0
+Bernardevansite,4,RRUFF 4,named chemical,0
+Berndlehmannite,2,RRUFF 2,named chemical,0
+Berthierine,4,RRUFF 4,named chemical,0
+Berthierite,4,RRUFF 4,named chemical,0
+Bertossaite,6,"RRUFF 4, ROD 2",named chemical,0
+Bertrandite,22,"RRUFF 20, ROD 2",named chemical,0
+Beryl,170,"RRUFF 168, ROD 2",named chemical,0
+Beryllonite,16,RRUFF 16,named chemical,0
+Berzelianite,8,RRUFF 8,named chemical,0
+Berzeliite,4,RRUFF 4,named chemical,0
+Beta Gallium Oxide,1,ROD 1,named chemical,0
+Beta propylene glycol,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Betekhtinite,4,RRUFF 4,named chemical,0
+Betpakdalite-CaMg,6,"RRUFF 4, ROD 2",named chemical,0
+Beudantite,24,RRUFF 24,named chemical,0
+Beusite,4,RRUFF 4,named chemical,0
+Bianchite,4,RRUFF 4,named chemical,0
+Bieberite,4,RRUFF 4,named chemical,0
+Bigcreekite,6,"RRUFF 4, ROD 2",named chemical,0
+Bikitaite,37,"RRUFF 33, ROD 4",named chemical,0
+Bilinite,4,RRUFF 4,named chemical,0
+Billietite,9,"RRUFF 7, ROD 2",named chemical,0
+Billingsleyite,4,RRUFF 4,named chemical,0
+Bindheimite,6,"RRUFF 4, ROD 2",named chemical,0
+Biphosphammite,12,RRUFF 12,named chemical,0
+Birchite,4,RRUFF 4,named chemical,0
+Bisbeeite,4,RRUFF 4,named chemical,0
+Bismite,4,RRUFF 4,named chemical,0
+Bismoclite,4,RRUFF 4,named chemical,0
+Bismuth,8,RRUFF 8,named chemical,0
+Bismuth trinitrate,2,ROD 2,named chemical,0
+Bismuthinite,12,RRUFF 12,named chemical,0
+Bismutite,14,"RRUFF 8, ROD 6",named chemical,0
+Bismutotantalite,8,RRUFF 8,named chemical,0
+Bixbyite-(Fe),1,RRUFF 1,named chemical,0
+Bjarebyite,8,RRUFF 8,named chemical,0
+Blatonite,1,RRUFF 1,named chemical,0
+Blixite,4,RRUFF 4,named chemical,0
+Blodite,14,"RRUFF 10, ROD 4",named chemical,0
+Bobdownsite,43,"RRUFF 33, ROD 10",named chemical,0
+Bobfergusonite,4,RRUFF 4,named chemical,0
+Bobierrite,4,RRUFF 4,named chemical,0
+Bobjonesite,8,RRUFF 8,named chemical,0
+Bobkingite,4,RRUFF 4,named chemical,0
+Bobmeyerite,4,RRUFF 4,named chemical,0
+Bobtraillite,4,RRUFF 4,named chemical,0
+Bohmite,12,"RRUFF 8, ROD 4",named chemical,0
+Bokite,1,RRUFF 1,named chemical,0
+Boleite,15,"RRUFF 13, ROD 2",named chemical,0
+Boltwoodite,4,RRUFF 4,named chemical,0
+Bonattite,8,RRUFF 8,named chemical,0
+Bonazziite,4,RRUFF 4,named chemical,0
+Boojumite,2,RRUFF 2,named chemical,0
+Boracite,8,RRUFF 8,named chemical,0
+Borax,4,RRUFF 4,named chemical,0
+Borcarite,12,"RRUFF 8, ROD 4",named chemical,0
+Boric acid,4,ROD 4,named chemical,0
+Bornite,8,RRUFF 8,named chemical,0
+Borocookeite,4,RRUFF 4,named chemical,0
+Boromuscovite,4,RRUFF 4,named chemical,0
+Boron trioxide,4,ROD 4,named chemical,0
+Borosilicate glass,1,ROD 1,named chemical,0
+Bortolanite,1,RRUFF 1,named chemical,0
+Botallackite,8,RRUFF 8,named chemical,0
+Botryogen,8,RRUFF 8,named chemical,0
+Bottinoite,6,"RRUFF 4, ROD 2",named chemical,0
+Boulangerite,2,RRUFF 2,named chemical,0
+Bournonite,37,"RRUFF 35, ROD 2",named chemical,0
+Bouskaite,4,RRUFF 4,named chemical,0
+Boussingaultite,10,"RRUFF 8, ROD 2",named chemical,0
+Bowieite,4,RRUFF 4,named chemical,0
+Braccoite,2,RRUFF 2,named chemical,0
+Brackebuschite,8,RRUFF 8,named chemical,0
+Bradaczekite,4,RRUFF 4,named chemical,0
+Braggite,4,RRUFF 4,named chemical,0
+Braitschite-(Ce),4,RRUFF 4,named chemical,0
+Brandtite,4,RRUFF 4,named chemical,0
+Brannerite,6,RRUFF 6,named chemical,0
+Brannockite,8,RRUFF 8,named chemical,0
+Brassite,6,"RRUFF 4, ROD 2",named chemical,0
+Braunite,47,"RRUFF 43, ROD 4",named chemical,0
+Brazilianite,66,"RRUFF 62, ROD 4",named chemical,0
+Breithauptite,4,RRUFF 4,named chemical,0
+Brendelite,6,"RRUFF 4, ROD 2",named chemical,0
+Brenkite,6,"RRUFF 4, ROD 2",named chemical,0
+Brewsterite-Ba,4,RRUFF 4,named chemical,0
+Brewsterite-Sr,4,RRUFF 4,named chemical,0
+Brezinaite,4,RRUFF 4,named chemical,0
+Brianyoungite,4,RRUFF 4,named chemical,0
+Britholite-(Ce),4,RRUFF 4,named chemical,0
+Britvinite,6,"RRUFF 4, ROD 2",named chemical,0
+Brizziite,8,"RRUFF 6, ROD 2",named chemical,0
+Brochantite,12,RRUFF 12,named chemical,0
+Bromargyrite,8,RRUFF 8,named chemical,0
+Bromellite,2,RRUFF 2,named chemical,0
+Brookite,43,"RRUFF 37, ROD 6",named chemical,0
+Brownmillerite,5,"RRUFF 4, ROD 1",named chemical,0
+Brucite,20,"RRUFF 17, ROD 3",named chemical,0
+Brunogeierite,4,RRUFF 4,named chemical,0
+Brushite,4,RRUFF 4,named chemical,0
+Buddingtonite,4,RRUFF 4,named chemical,0
+Bukovskyite,4,RRUFF 4,named chemical,0
+Bulachite,4,RRUFF 4,named chemical,0
+Bultfonteinite,4,RRUFF 4,named chemical,0
+Bunsenite,4,RRUFF 4,named chemical,0
+Buprenorphine,1,NIST_ECSERS 1,named chemical,0
+Burangaite,4,RRUFF 4,named chemical,0
+Burbankite,12,RRUFF 12,named chemical,0
+Burkeite,6,"RRUFF 4, ROD 2",named chemical,0
+Burroite,2,RRUFF 2,named chemical,0
+Buserite,4,RRUFF 4,named chemical,0
+Bussyite-(Ce),5,"RRUFF 4, ROD 1",named chemical,0
+Bustamite,27,RRUFF 27,named chemical,0
+Butlerite,6,"RRUFF 4, ROD 2",named chemical,0
+Buttgenbachite,4,RRUFF 4,named chemical,0
+Butyl Acetate,106,API_figshare 106,named chemical,0
+Bystrite,4,RRUFF 4,named chemical,0
+Ca0.94 Na6.4 ((Al5.88 Si6.12) O24) (S3)1.18 (Cl0.48 (H2 O)0.48),2,ROD 2,named chemical,0
+Cabalzarite,6,"RRUFF 4, ROD 2",named chemical,0
+Cabrerite,2,RRUFF 2,named chemical,0
+Cacoxenite,4,RRUFF 4,named chemical,0
+Cadmium iodide,4,ROD 4,named chemical,0
+Cadmoindite,3,RRUFF 3,named chemical,0
+Caesium carbonate,1,ROD 1,named chemical,0
+Caesium nitrate,4,ROD 4,named chemical,0
+Cafarsite,6,"RRUFF 4, ROD 2",named chemical,0
+Cafetite,4,RRUFF 4,named chemical,0
+Caffeine,6,RRUFF 6,named chemical,0
+Cahnite,12,"RRUFF 8, ROD 4",named chemical,0
+Cairncrossite,2,RRUFF 2,named chemical,0
+Calaverite,16,RRUFF 16,named chemical,0
+Calcioancylite-(Ce),9,RRUFF 9,named chemical,0
+Calcioancylite-(La),2,RRUFF 2,named chemical,0
+Calcioancylite-(Nd),2,ROD 2,named chemical,0
+Calcioaravaipaite,4,RRUFF 4,named chemical,0
+Calcioburbankite,8,RRUFF 8,named chemical,0
+Calcioferrite,4,RRUFF 4,named chemical,0
+Calciouranoite,4,RRUFF 4,named chemical,0
+Calcite,123,"RRUFF 107, ROD 16",named chemical,0
+Calcium carbonate calcite,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Calcium peroxide,4,ROD 4,named chemical,0
+Calcium sulfate dihydrate,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Calcurmolite,4,RRUFF 4,named chemical,0
+Calderonite,12,"RRUFF 8, ROD 4",named chemical,0
+Caledonite,8,RRUFF 8,named chemical,0
+CaLiBO3,4,RRUFF 4,named chemical,0
+Callaghanite,6,"RRUFF 4, ROD 2",named chemical,0
+Calomel,8,RRUFF 8,named chemical,0
+Calzirtite,6,"RRUFF 4, ROD 2",named chemical,0
+Camanchacaite,2,RRUFF 2,named chemical,0
+Camaronesite,4,RRUFF 4,named chemical,0
+Cancrinite,17,RRUFF 17,named chemical,0
+Cannizzarite,1,RRUFF 1,named chemical,0
+Canosioite,1,RRUFF 1,named chemical,0
+Carboferriphoxite,2,RRUFF 2,named chemical,0
+Carbonatecyanotrichite,4,RRUFF 4,named chemical,0
+Carbonic anhydrase,3,RamanBioLib 3,named chemical,0
+Carboxymethyl cellulose sodium salt high viscosity,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Carboxymethyl cellulose sodium salt low viscosity,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Caresite,4,RRUFF 4,named chemical,0
+Carletonite,7,"RRUFF 5, ROD 2",named chemical,0
+Carlosbarbosaite,6,"RRUFF 4, ROD 2",named chemical,0
+Carlosturanite,4,RRUFF 4,named chemical,0
+Carlsonite,4,RRUFF 4,named chemical,0
+Carminite,10,"RRUFF 8, ROD 2",named chemical,0
+Carnallite,8,RRUFF 8,named chemical,0
+Carnotite,12,RRUFF 12,named chemical,0
+Carpathite,8,RRUFF 8,named chemical,0
+Carpathite/Karpalite?,2,ROD 2,named chemical,0
+Carpholite,5,"RRUFF 3, ROD 2",named chemical,0
+Carrageenan,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Carraraite,4,RRUFF 4,named chemical,0
+Carrollite,20,RRUFF 20,named chemical,0
+Caryinite,6,"RRUFF 4, ROD 2",named chemical,0
+Caryochroite,4,RRUFF 4,named chemical,0
+Caryopilite,4,RRUFF 4,named chemical,0
+Cascandite,4,RRUFF 4,named chemical,0
+Casein sodium salt from bovine milk,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Cassiterite,53,"RRUFF 47, ROD 6",named chemical,0
+Castellaroite,2,RRUFF 2,named chemical,0
+Catapleiite,63,"RRUFF 58, ROD 5",named chemical,0
+Cattierite,4,RRUFF 4,named chemical,0
+Cavansite,5,RRUFF 5,named chemical,0
+Caysichite-(Y),6,"RRUFF 4, ROD 2",named chemical,0
+Cebaite-(Ce),4,RRUFF 4,named chemical,0
+Cechite,6,"RRUFF 5, ROD 1",named chemical,0
+Celestine,40,"RRUFF 34, ROD 6",named chemical,0
+Cellulose,1,RamanBioLib 1,named chemical,0
+Celsian,32,"RRUFF 28, ROD 4",named chemical,0
+Celullose acetate phthalate,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Celullose acetate trimellitate,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Ceramide,2,RamanBioLib 2,named chemical,0
+Ceria,4,ROD 4,named chemical,0
+Cerianite-(Ce),7,"RRUFF 5, ROD 2",named chemical,0
+Cerine,1,ROD 1,named chemical,0
+Cerite-(CeCa),8,RRUFF 8,named chemical,0
+Cerium(IV) sulfate tetrahydrate,1,ROD 1,named chemical,0
+Cernyite,4,RRUFF 4,named chemical,0
+Ceruleite,4,RRUFF 4,named chemical,0
+Cerussite,110,"RRUFF 104, ROD 6",named chemical,0
+Cervandonite-(Ce),4,RRUFF 4,named chemical,0
+Cervantite,8,RRUFF 8,named chemical,0
+Cesbronite,9,"RRUFF 7, ROD 2",named chemical,0
+Chabazite-Ca,43,"RRUFF 42, ROD 1",named chemical,0
+Chabazite-K,4,RRUFF 4,named chemical,0
+Chabazite-Na,8,RRUFF 8,named chemical,0
+Chabourneite,10,"RRUFF 8, ROD 2",named chemical,0
+Chalcanthite,22,"RRUFF 18, ROD 4",named chemical,0
+Chalcoalumite,4,RRUFF 4,named chemical,0
+Chalcocite,21,RRUFF 21,named chemical,0
+Chalcocyanite,1,ROD 1,named chemical,0
+Chalcomenite,8,RRUFF 8,named chemical,0
+Chalconatronite,8,RRUFF 8,named chemical,0
+Chalcophanite,12,RRUFF 12,named chemical,0
+Chalcophyllite,4,RRUFF 4,named chemical,0
+Chalcopyrite,26,RRUFF 26,named chemical,0
+Chalcosiderite,10,"RRUFF 8, ROD 2",named chemical,0
+Chalcostibite,6,"RRUFF 4, ROD 2",named chemical,0
+Chambersite,11,"RRUFF 9, ROD 2",named chemical,0
+Chamosite,8,RRUFF 8,named chemical,0
+Changoite,6,"RRUFF 4, ROD 2",named chemical,0
+Chapmanite,4,RRUFF 4,named chemical,0
+Charoite,10,"RRUFF 8, ROD 2",named chemical,0
+Chayesite,8,RRUFF 8,named chemical,0
+Chenevixite,13,RRUFF 13,named chemical,0
+Chenite,12,"RRUFF 8, ROD 4",named chemical,0
+Chenowethite,2,RRUFF 2,named chemical,0
+Chernovite-(Y),3,RRUFF 3,named chemical,0
+Cherokeeite,3,RRUFF 3,named chemical,0
+Chervetite,6,"RRUFF 4, ROD 2",named chemical,0
+Chesnokovite,4,RRUFF 4,named chemical,0
+Chestermanite,4,RRUFF 4,named chemical,0
+Chevkinite-(Ce),8,RRUFF 8,named chemical,0
+Chiavennite,4,RRUFF 4,named chemical,0
+Childrenite,10,"RRUFF 8, ROD 2",named chemical,0
+Chinchorroite,2,RRUFF 2,named chemical,0
+Chiolite,7,"RRUFF 5, ROD 2",named chemical,0
+Chistyakovaite,4,RRUFF 4,named chemical,0
+Chitin,1,RamanBioLib 1,named chemical,0
+Chitosan,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Chkalovite,4,RRUFF 4,named chemical,0
+Chlorapatite,4,RRUFF 4,named chemical,0
+Chlorargyrite,3,"ROD 2, RRUFF 1",named chemical,0
+Chlorartinite,6,"RRUFF 4, ROD 2",named chemical,0
+Chlorbartonite,8,RRUFF 8,named chemical,0
+Chloritoid,41,RRUFF 41,named chemical,0
+Chlormayenite,1,RRUFF 1,named chemical,0
+Chloroform,122,API_figshare 122,named chemical,0
+Chlorophoenicite,4,RRUFF 4,named chemical,0
+Chloroquinediphosphate,6,RRUFF 6,named chemical,0
+Chloroxiphite,4,RRUFF 4,named chemical,0
+Cholesterol,1,RamanBioLib 1,named chemical,0
+Cholesteryl linoleate,1,RamanBioLib 1,named chemical,0
+Cholesteryl oleate,1,RamanBioLib 1,named chemical,0
+Cholesteryl palmitate,1,RamanBioLib 1,named chemical,0
+Cholesteryl stearate,1,RamanBioLib 1,named chemical,0
+Choloalite,4,RRUFF 4,named chemical,0
+Chondrodite,23,RRUFF 23,named chemical,0
+Christelite,3,RRUFF 3,named chemical,0
+Christofschaferite-(Ce),4,RRUFF 4,named chemical,0
+Chromatite,1,RRUFF 1,named chemical,0
+Chromite,8,RRUFF 8,named chemical,0
+Chrysoberyl,51,"RRUFF 43, ROD 8",named chemical,0
+Chrysocolla,9,RRUFF 9,named chemical,0
+Chrysotile,8,RRUFF 8,named chemical,0
+Chukhrovite-(Ca),1,RRUFF 1,named chemical,0
+Chukhrovite-(Nd),3,RRUFF 3,named chemical,0
+Churchite-(Y),5,RRUFF 5,named chemical,0
+Cianciulliite,4,RRUFF 4,named chemical,0
+Cinnabar,9,RRUFF 9,named chemical,0
+Citric acid,3,"Excipients_FT-Raman 1, Excipients_LF-785 1, RamanBioLib 1",named chemical,0
+Claraite,4,RRUFF 4,named chemical,0
+Claringbullite,8,RRUFF 8,named chemical,0
+Claudetite,4,RRUFF 4,named chemical,0
+Clausthalite,4,RRUFF 4,named chemical,0
+Cleusonite,4,RRUFF 4,named chemical,0
+Cliffordite,4,RRUFF 4,named chemical,0
+Clino-ferro-suenoite,4,RRUFF 4,named chemical,0
+Clinoatacamite,16,RRUFF 16,named chemical,0
+Clinobarylite,4,ROD 4,named chemical,0
+Clinobisvanite,4,RRUFF 4,named chemical,0
+Clinocervantite,4,RRUFF 4,named chemical,0
+Clinochalcomenite,6,"RRUFF 4, ROD 2",named chemical,0
+Clinochlore,20,RRUFF 20,named chemical,0
+Clinoclase,8,RRUFF 8,named chemical,0
+Clinoenstatite,9,"RRUFF 8, ROD 1",named chemical,0
+Clinofergusonite-(Ce),11,RRUFF 11,named chemical,0
+Clinofergusonite-(Y),7,RRUFF 7,named chemical,0
+Clinoferroholmquistite,4,RRUFF 4,named chemical,0
+Clinoferrosilite,4,RRUFF 4,named chemical,0
+Clinohedrite,11,"RRUFF 8, ROD 3",named chemical,0
+Clinohumite,35,RRUFF 35,named chemical,0
+Clinophosinaite,3,RRUFF 3,named chemical,0
+Clinoptilolite-Ca,24,RRUFF 24,named chemical,0
+Clinoptilolite-K,4,RRUFF 4,named chemical,0
+Clinoptilolite-Na,20,RRUFF 20,named chemical,0
+Clinosafflorite,4,RRUFF 4,named chemical,0
+Clinozoisite,37,RRUFF 37,named chemical,0
+Clintonite,12,RRUFF 12,named chemical,0
+Co,1,ROD 1,named chemical,0
+Coalingite,8,RRUFF 8,named chemical,0
+Cobalt (II) dicobalt (III) oxide,1,ROD 1,named chemical,0
+Cobalt (II) oxide,1,ROD 1,named chemical,0
+Cobalt ferrite,1,ROD 1,named chemical,0
+Cobaltarthurite,4,RRUFF 4,named chemical,0
+Cobaltaustinite,4,RRUFF 4,named chemical,0
+Cobaltite,12,RRUFF 12,named chemical,0
+Cobaltlotharmeyerite,4,RRUFF 4,named chemical,0
+Cobaltomenite,8,RRUFF 8,named chemical,0
+Cobaltosic oxide,1,ROD 1,named chemical,0
+Cocaine,12,NIST_ECSERS 12,named chemical,0
+Coconinoite,4,RRUFF 4,named chemical,0
+Codeine,9,NIST_ECSERS 9,named chemical,0
+Coenzyme a,1,RamanBioLib 1,named chemical,0
+Coesite,5,RRUFF 5,named chemical,0
+Coffinite,4,RRUFF 4,named chemical,0
+Cohenite,4,RRUFF 4,named chemical,0
+Colchicine,10,RRUFF 10,named chemical,0
+Colemanite,31,RRUFF 31,named chemical,0
+Colinowensite,3,RRUFF 3,named chemical,0
+Collagen,3,RamanBioLib 3,named chemical,0
+Collinsite,12,RRUFF 12,named chemical,0
+Coloradoite,4,RRUFF 4,named chemical,0
+Colquiriite,4,RRUFF 4,named chemical,0
+Columbite-(Fe),37,RRUFF 37,named chemical,0
+Columbite-(Mn),5,RRUFF 5,named chemical,0
+Colusite,4,RRUFF 4,named chemical,0
+Comancheite,4,RRUFF 4,named chemical,0
+Congolite,8,RRUFF 8,named chemical,0
+Conichalcite,28,"RRUFF 26, ROD 2",named chemical,0
+Connellite,5,RRUFF 5,named chemical,0
+Cookeite,4,RRUFF 4,named chemical,0
+Copiapite,4,RRUFF 4,named chemical,0
+Copper,8,RRUFF 8,named chemical,0
+Copper iron sulfide,1,ROD 1,named chemical,0
+Coquimbite,14,"RRUFF 12, ROD 2",named chemical,0
+Corderoite,8,RRUFF 8,named chemical,0
+Cordierite,67,"RRUFF 59, ROD 8",named chemical,0
+Cordylite-(Ce),4,RRUFF 4,named chemical,0
+Corkite,12,RRUFF 12,named chemical,0
+Cornetite,10,RRUFF 10,named chemical,0
+Cornwallite,10,"RRUFF 8, ROD 2",named chemical,0
+Coronadite,12,RRUFF 12,named chemical,0
+Correianevesite,12,RRUFF 12,named chemical,0
+Corundum,111,"RRUFF 94, ROD 17",named chemical,0
+Corvusite,6,RRUFF 6,named chemical,0
+Cosalite,12,RRUFF 12,named chemical,0
+Cotunnite,4,RRUFF 4,named chemical,0
+Covellite,36,RRUFF 36,named chemical,0
+Cowlesite,4,RRUFF 4,named chemical,0
+Coyoteite,4,RRUFF 4,named chemical,0
+Crandallite,4,RRUFF 4,named chemical,0
+Creaseyite,8,RRUFF 8,named chemical,0
+Crednerite,4,RRUFF 4,named chemical,0
+Creedite,21,RRUFF 21,named chemical,0
+Crichtonite,8,RRUFF 8,named chemical,0
+Cristobalite,16,RRUFF 16,named chemical,0
+Crocoite,54,"RRUFF 51, ROD 3",named chemical,0
+Cronstedtite,4,RRUFF 4,named chemical,0
+Crookesite,4,RRUFF 4,named chemical,0
+Cryolite,13,RRUFF 13,named chemical,0
+Cryolithionite,4,RRUFF 4,named chemical,0
+CSD-B Borosilicate glass,1,ROD 1,named chemical,0
+Cu2 H3 O10 Rb S2,2,ROD 2,named chemical,0
+Cuatrocapaite-(NH4),2,RRUFF 2,named chemical,0
+Cubanite,4,RRUFF 4,named chemical,0
+Cubiczirconia,19,RRUFF 19,named chemical,0
+Cubothioplumbite,1,RRUFF 1,named chemical,0
+Cumengeite,4,RRUFF 4,named chemical,0
+Cuprite,22,"RRUFF 21, ROD 1",named chemical,0
+Cuprocherokeeite,2,RRUFF 2,named chemical,0
+Cuproiridsite,4,RRUFF 4,named chemical,0
+Cuprorhodsite,2,RRUFF 2,named chemical,0
+Cuprosklodowskite,4,RRUFF 4,named chemical,0
+Cuprostibite,4,RRUFF 4,named chemical,0
+Cuprozheshengite,2,RRUFF 2,named chemical,0
+Curienite,4,RRUFF 4,named chemical,0
+Curite,12,RRUFF 12,named chemical,0
+Cuspidine,11,RRUFF 11,named chemical,0
+Cuyaite,2,RRUFF 2,named chemical,0
+CuZnCl(OH)3,4,RRUFF 4,named chemical,0
+Cyanochroite,4,RRUFF 4,named chemical,0
+Cyanotrichite,8,RRUFF 8,named chemical,0
+Cyclohexane,145,API_figshare 145,named chemical,0
+Cylindrite,9,RRUFF 9,named chemical,0
+Cymrite,4,RRUFF 4,named chemical,0
+Cyrilovite,4,RRUFF 4,named chemical,0
+Cytochrome c,2,RamanBioLib 2,named chemical,0
+Cytosine,1,RamanBioLib 1,named chemical,0
+D-(+)-dextrose,1,RamanBioLib 1,named chemical,0
+D-(+)-fucose,1,RamanBioLib 1,named chemical,0
+D-(+)-galactosamine,1,RamanBioLib 1,named chemical,0
+D-(+)-galactose,1,RamanBioLib 1,named chemical,0
+D-(+)-glucose,1,RamanBioLib 1,named chemical,0
+D-(+)-lactose monohydrate,1,RamanBioLib 1,named chemical,0
+D-(+)-maltose monohydrate,1,RamanBioLib 1,named chemical,0
+D-(+)-mannose,1,RamanBioLib 1,named chemical,0
+D-(+)-raffinose pentahydrate,1,RamanBioLib 1,named chemical,0
+D-(+)-sucrose,1,RamanBioLib 1,named chemical,0
+D-(+)-trehalose,1,RamanBioLib 1,named chemical,0
+D-(+)-xylose,2,RamanBioLib 2,named chemical,0
+D-(-)-arabinose,1,RamanBioLib 1,named chemical,0
+D-(-)-fructose,2,RamanBioLib 2,named chemical,0
+D-(-)-ribose,1,RamanBioLib 1,named chemical,0
+D-fructose-6-phosphate,1,RamanBioLib 1,named chemical,0
+D-glutamic acid,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+D-sorbitol,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Dachiardite-Ca,8,RRUFF 8,named chemical,0
+Dachiardite-Na,4,RRUFF 4,named chemical,0
+Dacostaite,3,RRUFF 3,named chemical,0
+Dadsonite,4,RRUFF 4,named chemical,0
+Dalyite,4,RRUFF 4,named chemical,0
+Danalite,4,RRUFF 4,named chemical,0
+Danburite,42,RRUFF 42,named chemical,0
+Danielsite,4,RRUFF 4,named chemical,0
+Datolite,42,RRUFF 42,named chemical,0
+Davidite-(Ce),4,RRUFF 4,named chemical,0
+Davidite-(La),12,RRUFF 12,named chemical,0
+Davidlloydite,1,RRUFF 1,named chemical,0
+Davisite,2,RRUFF 2,named chemical,0
+Davyne,8,RRUFF 8,named chemical,0
+Dawsonite,12,RRUFF 12,named chemical,0
+Decrespignyite-(Y),2,RRUFF 2,named chemical,0
+Deerite,4,RRUFF 4,named chemical,0
+Defernite,4,RRUFF 4,named chemical,0
+Delafossite,4,RRUFF 4,named chemical,0
+Delhayelite,6,RRUFF 6,named chemical,0
+Demesmaekerite,4,RRUFF 4,named chemical,0
+Dendoraite-(NH4),2,RRUFF 2,named chemical,0
+Denisovite,4,RRUFF 4,named chemical,0
+Denningite,4,RRUFF 4,named chemical,0
+Derbylite,4,RRUFF 4,named chemical,0
+Derriksite,4,RRUFF 4,named chemical,0
+Desautelsite,4,RRUFF 4,named chemical,0
+Descloizite,25,RRUFF 25,named chemical,0
+Despujolsite,4,RRUFF 4,named chemical,0
+Destinezite,4,RRUFF 4,named chemical,0
+Devilline,4,RRUFF 4,named chemical,0
+Devitoite,3,RRUFF 3,named chemical,0
+Dewindtite,4,RRUFF 4,named chemical,0
+Dextran,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Dextromethorphan,4,NIST_ECSERS 4,named chemical,0
+Diaboleite,9,RRUFF 9,named chemical,0
+Diadochite,4,RRUFF 4,named chemical,0
+Diamond,78,RRUFF 78,named chemical,0
+Diaoyudaoite,9,RRUFF 9,named chemical,0
+Diaphorite,4,RRUFF 4,named chemical,0
+Diaspore,33,RRUFF 33,named chemical,0
+Dibutyl sebacate,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Dichloromethane,111,API_figshare 111,named chemical,0
+Dickinsonite-(KMnNa),8,RRUFF 8,named chemical,0
+Dickite,8,RRUFF 8,named chemical,0
+Dickthomssenite,4,RRUFF 4,named chemical,0
+Diegogattaite,4,RRUFF 4,named chemical,0
+Diethyl Malonate,100,API_figshare 100,named chemical,0
+Diethylamine,107,API_figshare 107,named chemical,0
+Diethylene Glycol,105,API_figshare 105,named chemical,0
+Diethylstilbestrol,1,RamanBioLib 1,named chemical,0
+Dietrichite,4,RRUFF 4,named chemical,0
+Dietzeite,4,RRUFF 4,named chemical,0
+Digenite,4,RRUFF 4,named chemical,0
+Diltiazem,2,NIST_ECSERS 2,named chemical,0
+Dingdaohengite-(Ce),4,RRUFF 4,named chemical,0
+Dinilawiite,3,RRUFF 3,named chemical,0
+Diopside,214,"RRUFF 213, ROD 1",named chemical,0
+Dioptase,27,RRUFF 27,named chemical,0
+Diphenhydramine,4,NIST_ECSERS 4,named chemical,0
+Disodium peroxodisulfate,1,ROD 1,named chemical,0
+Dixenite,6,"RRUFF 4, ROD 2",named chemical,0
+Djerfisherite,4,RRUFF 4,named chemical,0
+Djurleite,12,RRUFF 12,named chemical,0
+Dmisteinbergite,5,RRUFF 5,named chemical,0
+Dmitryvarlamovite,1,RRUFF 1,named chemical,0
+DMSO,105,API_figshare 105,named chemical,85
+Dolerophanite,8,RRUFF 8,named chemical,0
+Dolomite,91,"RRUFF 85, ROD 6",named chemical,0
+Domeykite,4,RRUFF 4,named chemical,0
+Dondoellite,8,RRUFF 8,named chemical,0
+Donnayite-(Y),4,RRUFF 4,named chemical,0
+Donpeacorite,4,RRUFF 4,named chemical,0
+Downsite,1,RRUFF 1,named chemical,0
+Dozyite,4,RRUFF 4,named chemical,0
+Dravite,84,RRUFF 84,named chemical,0
+Dresserite,4,RRUFF 4,named chemical,0
+Dreyerite,6,"RRUFF 4, ROD 2",named chemical,0
+DTU organic #0,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #1,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #10,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #100,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #101,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #102,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #103,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #104,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #105,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #106,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #107,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #108,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #109,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #11,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #110,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #111,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #112,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #113,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #114,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #115,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #116,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #117,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #118,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #119,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #12,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #120,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #121,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #122,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #123,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #124,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #125,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #126,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #127,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #128,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #129,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #13,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #130,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #131,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #132,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #133,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #134,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #135,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #136,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #137,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #138,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #139,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #14,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #140,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #141,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #142,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #143,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #144,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #145,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #146,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #147,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #148,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #149,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #15,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #150,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #151,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #152,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #153,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #154,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #155,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #156,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #157,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #158,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #159,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #16,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #160,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #161,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #162,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #163,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #164,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #165,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #166,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #167,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #168,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #169,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #17,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #170,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #171,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #172,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #173,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #174,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #175,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #176,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #177,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #178,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #179,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #18,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #180,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #181,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #182,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #183,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #184,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #185,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #186,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #187,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #188,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #189,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #19,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #190,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #191,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #192,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #193,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #194,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #195,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #196,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #197,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #198,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #199,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #2,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #20,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #200,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #201,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #202,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #203,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #204,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #205,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #206,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #207,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #208,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #209,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #21,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #210,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #211,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #212,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #213,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #214,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #215,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #216,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #217,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #218,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #219,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #22,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #220,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #221,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #222,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #223,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #224,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #225,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #226,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #227,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #228,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #229,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #23,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #230,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #231,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #232,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #233,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #234,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #235,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #236,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #237,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #238,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #239,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #24,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #240,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #241,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #242,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #243,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #244,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #245,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #246,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #247,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #248,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #249,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #25,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #250,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #251,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #252,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #253,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #254,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #255,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #256,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #257,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #258,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #259,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #26,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #260,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #261,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #262,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #263,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #264,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #265,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #266,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #267,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #268,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #269,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #27,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #270,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #271,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #272,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #273,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #274,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #275,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #276,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #277,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #278,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #279,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #28,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #280,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #281,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #282,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #283,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #284,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #285,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #286,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #287,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #288,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #289,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #29,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #290,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #291,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #292,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #293,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #294,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #295,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #296,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #297,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #298,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #299,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #3,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #30,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #300,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #301,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #302,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #303,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #304,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #305,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #306,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #307,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #308,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #309,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #31,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #310,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #311,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #312,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #313,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #314,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #315,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #316,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #317,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #318,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #319,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #32,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #320,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #321,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #322,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #323,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #324,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #325,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #326,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #327,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #328,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #329,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #33,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #330,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #331,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #332,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #333,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #334,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #335,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #336,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #337,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #338,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #339,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #34,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #340,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #341,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #342,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #343,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #344,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #345,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #346,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #347,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #348,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #349,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #35,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #350,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #351,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #352,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #353,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #354,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #355,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #356,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #357,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #358,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #359,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #36,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #360,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #361,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #362,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #363,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #364,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #365,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #366,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #367,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #368,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #369,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #37,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #370,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #371,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #372,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #373,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #374,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #375,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #376,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #38,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #39,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #4,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #40,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #41,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #42,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #43,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #44,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #45,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #46,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #47,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #48,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #49,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #5,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #50,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #51,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #52,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #53,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #54,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #55,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #56,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #57,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #58,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #59,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #6,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #60,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #61,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #62,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #63,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #64,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #65,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #66,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #67,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #68,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #69,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #7,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #70,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #71,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #72,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #73,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #74,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #75,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #76,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #77,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #78,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #79,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #8,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #80,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #81,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #82,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #83,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #84,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #85,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #86,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #87,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #88,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #89,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #9,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #90,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #91,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #92,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #93,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #94,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #95,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #96,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #97,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #98,14,DTU_organics 14,unnamed DTU compound,0
+DTU organic #99,14,DTU_organics 14,unnamed DTU compound,0
+Dufrenoysite,4,RRUFF 4,named chemical,0
+Duftite,10,RRUFF 10,named chemical,0
+Dugganite,6,"RRUFF 4, ROD 2",named chemical,0
+Dukeite,5,"RRUFF 3, ROD 2",named chemical,0
+Dumortierite,9,RRUFF 9,named chemical,0
+Dundasite,8,RRUFF 8,named chemical,0
+Durangite,9,"RRUFF 8, ROD 1",named chemical,0
+Dussertite,10,"RRUFF 8, ROD 2",named chemical,0
+Dwornikite,4,RRUFF 4,named chemical,0
+Dypingite,8,RRUFF 8,named chemical,0
+Dyscrasite,4,RRUFF 4,named chemical,0
+Eakerite,5,"RRUFF 4, ROD 1",named chemical,0
+Earlshannonite,4,RRUFF 4,named chemical,0
+Eastonite,4,RRUFF 4,named chemical,0
+Ebnerite,2,RRUFF 2,named chemical,0
+Ecdemite,4,RRUFF 4,named chemical,0
+Eckermannite,20,RRUFF 20,named chemical,0
+Eclarite,6,"RRUFF 4, ROD 2",named chemical,0
+Eddavidite,4,RRUFF 4,named chemical,0
+Edenite,40,RRUFF 40,named chemical,0
+Edgarbaileyite,1,RRUFF 1,named chemical,0
+Edgarite,4,RRUFF 4,named chemical,0
+Edingtonite,32,RRUFF 32,named chemical,0
+Edoylerite,6,"RRUFF 4, ROD 2",named chemical,0
+Edwindavisite,4,RRUFF 4,named chemical,0
+Effenbergerite,7,RRUFF 7,named chemical,0
+Eglestonite,8,RRUFF 8,named chemical,0
+Ehrleite,4,RRUFF 4,named chemical,0
+Eirikite,6,"RRUFF 4, ROD 2",named chemical,0
+Eitelite,6,"RRUFF 4, ROD 2",named chemical,0
+Ekanite,9,RRUFF 9,named chemical,0
+Ekatite,4,RRUFF 4,named chemical,0
+Elaidic acid,1,RamanBioLib 1,named chemical,0
+Elaliite,2,RRUFF 2,named chemical,0
+Elastase,3,RamanBioLib 3,named chemical,0
+Elastin,1,RamanBioLib 1,named chemical,0
+Elbaite,103,RRUFF 103,named chemical,0
+Elkinstantonite,1,RRUFF 1,named chemical,0
+Ellenbergerite,4,RRUFF 4,named chemical,0
+Elliottite,2,RRUFF 2,named chemical,0
+Elpasolite,4,RRUFF 4,named chemical,0
+Elpidite,12,RRUFF 12,named chemical,0
+Elyite,10,"RRUFF 8, ROD 2",named chemical,0
+Emeleusite,4,RRUFF 4,named chemical,0
+Emmonsite,12,RRUFF 12,named chemical,0
+Emplectite,3,RRUFF 3,named chemical,0
+Empressite,1,RRUFF 1,named chemical,0
+Enargite,17,RRUFF 17,named chemical,0
+Englishite,4,RRUFF 4,named chemical,0
+Enstatite,133,"RRUFF 132, ROD 1",named chemical,0
+Eosphorite,26,RRUFF 26,named chemical,0
+Ephesite,4,RRUFF 4,named chemical,0
+Epididymite,36,RRUFF 36,named chemical,0
+Epidote,152,"RRUFF 148, ROD 4",named chemical,0
+Epiebnerite,2,RRUFF 2,named chemical,0
+Epistilbite,4,RRUFF 4,named chemical,0
+Epistolite,4,RRUFF 4,named chemical,0
+Epsomite,4,RRUFF 4,named chemical,0
+Epsomite (deuterated),2,ROD 2,named chemical,0
+Erbium oxide,3,ROD 3,named chemical,0
+Erbium(III) oxide,1,ROD 1,named chemical,0
+Erdite,6,"RRUFF 4, ROD 2",named chemical,0
+Ericaite,8,RRUFF 8,named chemical,0
+Ericssonite,8,RRUFF 8,named chemical,0
+Eriochalcite,4,RRUFF 4,named chemical,0
+Erionite-Ca,12,RRUFF 12,named chemical,0
+Erionite-K,4,RRUFF 4,named chemical,0
+Erionite-Na,4,RRUFF 4,named chemical,0
+Erlichmanite,4,RRUFF 4,named chemical,0
+Ermeloite,1,RRUFF 1,named chemical,0
+Ernstite,4,RRUFF 4,named chemical,0
+Erythrite,25,"RRUFF 21, ROD 4",named chemical,0
+Erythrosiderite,4,RRUFF 4,named chemical,0
+Eskebornite,4,RRUFF 4,named chemical,0
+Eskolaite,7,"RRUFF 4, ROD 3",named chemical,0
+Espadaite,2,RRUFF 2,named chemical,0
+Esperite,15,"RRUFF 8, ROD 7",named chemical,0
+Esseneite,4,RRUFF 4,named chemical,0
+Estradiol,1,RamanBioLib 1,named chemical,0
+Estriol,1,RamanBioLib 1,named chemical,0
+Estrone,1,RamanBioLib 1,named chemical,0
+Ethanol,109,API_figshare 109,named chemical,0
+Ethinylestradiol,1,RamanBioLib 1,named chemical,0
+Ethyl Acetate,110,API_figshare 110,named chemical,0
+Ethylene Glycol,101,API_figshare 101,named chemical,0
+Etizolam,3,NIST_ECSERS 3,named chemical,0
+Etonitazene,3,NIST_ECSERS 3,named chemical,0
+Ettringite,4,RRUFF 4,named chemical,0
+Eucairite,3,RRUFF 3,named chemical,0
+Euchlorine,4,RRUFF 4,named chemical,0
+Euchroite,4,RRUFF 4,named chemical,0
+Euclase,29,RRUFF 29,named chemical,0
+Eucryptite,4,RRUFF 4,named chemical,0
+Eudialyte,37,RRUFF 37,named chemical,0
+Eudidymite,8,RRUFF 8,named chemical,0
+EUDRAGIT 100-55,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+EUDRAGIT E PO,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+EUDRAGIT L 100,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+EUDRAGIT S 100,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Eulytine,7,RRUFF 7,named chemical,0
+Eurekadumpite,4,RRUFF 4,named chemical,0
+Europium oxide,3,ROD 3,named chemical,0
+Euxenite-(Y),12,RRUFF 12,named chemical,0
+Evanichite,4,RRUFF 4,named chemical,0
+Evansite,4,RRUFF 4,named chemical,0
+Eveite,5,"RRUFF 4, ROD 1",named chemical,0
+Ezcurrite,6,"RRUFF 4, ROD 2",named chemical,0
+Ezochiite,1,RRUFF 1,named chemical,0
+Faheyite,4,RRUFF 4,named chemical,0
+Fairbankite,4,RRUFF 4,named chemical,0
+Fairfieldite,8,RRUFF 8,named chemical,0
+Faizievite,4,RRUFF 4,named chemical,0
+Famatinite,9,"RRUFF 8, ROD 1",named chemical,0
+Farringtonite,6,"RRUFF 4, ROD 2",named chemical,0
+Faujasite-Ca,4,RRUFF 4,named chemical,0
+Faujasite-Mg,4,RRUFF 4,named chemical,0
+Faustite,4,RRUFF 4,named chemical,0
+Fayalite,60,RRUFF 60,named chemical,0
+Fe S2,1,ROD 1,named chemical,0
+Fe2SiO4spinel,1,RRUFF 1,named chemical,0
+Fe3 O4,1,ROD 1,named chemical,0
+Fedotovite,4,RRUFF 4,named chemical,0
+Feklichevite,4,RRUFF 4,named chemical,0
+Felsobanyaite,8,RRUFF 8,named chemical,0
+Fenaksite,6,"RRUFF 4, ROD 2",named chemical,0
+Fencooperite,4,RRUFF 4,named chemical,0
+Fentanyl,13,NIST_ECSERS 13,named chemical,0
+Ferberite,62,RRUFF 62,named chemical,0
+Fergusonite-(Ce),4,RRUFF 4,named chemical,0
+Fernandinite,4,RRUFF 4,named chemical,0
+Ferri-pedrizite,4,RRUFF 4,named chemical,0
+Ferri-winchite,8,RRUFF 8,named chemical,0
+Ferriallanite-(Ce),4,RRUFF 4,named chemical,0
+Ferriallanite-(La),4,RRUFF 4,named chemical,0
+Ferricopiapite,4,RRUFF 4,named chemical,0
+Ferrierite-K,4,RRUFF 4,named chemical,0
+Ferrierite-Mg,16,RRUFF 16,named chemical,0
+Ferrilotharmeyerite,4,RRUFF 4,named chemical,0
+Ferrimolybdite,7,RRUFF 7,named chemical,0
+Ferrinatrite,4,RRUFF 4,named chemical,0
+Ferriphoxite,2,RRUFF 2,named chemical,0
+Ferrisurite,5,RRUFF 5,named chemical,0
+Ferritin,3,RamanBioLib 3,named chemical,0
+Ferro-actinolite,10,RRUFF 10,named chemical,0
+Ferro-edenite,4,RRUFF 4,named chemical,0
+Ferro-ferri-fluoro-leakeite,3,RRUFF 3,named chemical,0
+Ferro-gedrite,8,RRUFF 8,named chemical,0
+Ferro-holmquistite,4,RRUFF 4,named chemical,0
+Ferro-katophorite,4,RRUFF 4,named chemical,0
+Ferro-pargasite,4,RRUFF 4,named chemical,0
+Ferroalluaudite,4,RRUFF 4,named chemical,0
+Ferrobobfergusonite,4,RRUFF 4,named chemical,0
+Ferrobustamite,4,RRUFF 4,named chemical,0
+Ferroceladonite,4,RRUFF 4,named chemical,0
+Ferroericssonite,4,RRUFF 4,named chemical,0
+Ferrofettelite,4,RRUFF 4,named chemical,0
+Ferrohogbomite-2N2S,8,RRUFF 8,named chemical,0
+Ferrokentbrooksite,4,RRUFF 4,named chemical,0
+Ferrokesterite,8,RRUFF 8,named chemical,0
+Ferronigerite-2N1S,6,"RRUFF 4, ROD 2",named chemical,0
+Ferronordite-(Ce),4,RRUFF 4,named chemical,0
+Ferroselite,4,RRUFF 4,named chemical,0
+Ferrosilite,9,RRUFF 9,named chemical,0
+Ferrostrunzite,4,RRUFF 4,named chemical,0
+Ferrowodginite,4,RRUFF 4,named chemical,0
+Ferrowyllieite,9,RRUFF 9,named chemical,0
+Fersmanite,3,RRUFF 3,named chemical,0
+Fersmite,4,RRUFF 4,named chemical,0
+Feruvite,4,RRUFF 4,named chemical,0
+Fetiasite,4,RRUFF 4,named chemical,0
+Fettelite,10,"RRUFF 8, ROD 2",named chemical,0
+Fianelite,2,RRUFF 2,named chemical,0
+Fibroferrite,4,RRUFF 4,named chemical,0
+Fiedlerite,4,RRUFF 4,named chemical,0
+Filatovite,4,RRUFF 4,named chemical,0
+Fillowite,4,RRUFF 4,named chemical,0
+Fingerite,4,RRUFF 4,named chemical,0
+Finnemanite,8,RRUFF 8,named chemical,0
+Fizelyite,12,RRUFF 12,named chemical,0
+Flaggite,1,RRUFF 1,named chemical,0
+Flamite,1,RRUFF 1,named chemical,0
+Fleischerite,4,RRUFF 4,named chemical,0
+Florkeite,4,RRUFF 4,named chemical,0
+Fluellite,4,RRUFF 4,named chemical,0
+Fluoborite,4,RRUFF 4,named chemical,0
+Fluocerite-(Ce),4,RRUFF 4,named chemical,0
+Fluor-buergerite,12,RRUFF 12,named chemical,0
+Fluor-dravite,4,RRUFF 4,named chemical,0
+Fluor-elbaite,4,RRUFF 4,named chemical,0
+Fluor-liddicoatite,6,RRUFF 6,named chemical,0
+Fluor-rewitzerite,2,RRUFF 2,named chemical,0
+Fluor-uvite,24,RRUFF 24,named chemical,0
+Fluorapatite,161,RRUFF 161,named chemical,0
+Fluorapophyllite-(K),51,RRUFF 51,named chemical,0
+Fluorbritholite-(Ce),4,RRUFF 4,named chemical,0
+Fluorcalciobritholite,4,RRUFF 4,named chemical,0
+Fluorcalciomicrolite,36,RRUFF 36,named chemical,0
+Fluorcalciopyrochlore,12,RRUFF 12,named chemical,0
+Fluorcalcioromeite,4,RRUFF 4,named chemical,0
+Fluorcarmoite-(BaNa),2,RRUFF 2,named chemical,0
+Fluorellestadite,4,RRUFF 4,named chemical,0
+Fluorite,46,RRUFF 46,named chemical,0
+Fluorlamprophyllite,4,RRUFF 4,named chemical,0
+Fluorluanshiweiite,1,RRUFF 1,named chemical,0
+Fluormacraeite,2,RRUFF 2,named chemical,0
+Fluornatromicrolite,14,"RRUFF 8, ROD 6",named chemical,0
+Fluoro-edenite,4,RRUFF 4,named chemical,0
+Fluoro-richterite,27,RRUFF 27,named chemical,0
+Fluorophlogopite,62,RRUFF 62,named chemical,0
+Fluorsigaiite,2,RRUFF 2,named chemical,0
+Fluoxetine hydrochloride,2,"Adulterants_FT 1, Adulterants_MISA 1",named chemical,0
+Foitite,12,RRUFF 12,named chemical,0
+Foordite,4,RRUFF 4,named chemical,0
+Footemineite,6,"RRUFF 4, ROD 2",named chemical,0
+Formic acid,110,API_figshare 110,named chemical,0
+Fornacite,8,RRUFF 8,named chemical,0
+Forsterite,134,"RRUFF 132, ROD 2",named chemical,0
+Foshagite,4,RRUFF 4,named chemical,0
+Fourmarierite,4,RRUFF 4,named chemical,0
+Francevillite,4,RRUFF 4,named chemical,0
+Franciscanite,5,RRUFF 5,named chemical,0
+Franckeite,8,RRUFF 8,named chemical,0
+Franconite,4,RRUFF 4,named chemical,0
+Frankamenite,4,RRUFF 4,named chemical,0
+Franklinite,8,RRUFF 8,named chemical,0
+Franksousaite,4,RRUFF 4,named chemical,0
+Fredrikssonite,4,RRUFF 4,named chemical,0
+Freieslebenite,4,RRUFF 4,named chemical,0
+Fresnoite,4,RRUFF 4,named chemical,0
+Friedelite,8,RRUFF 8,named chemical,0
+Frolovite,4,RRUFF 4,named chemical,0
+Frondelite,4,RRUFF 4,named chemical,0
+Froodite,4,RRUFF 4,named chemical,0
+Fuchunite,2,RRUFF 2,named chemical,0
+Fulbrightite,2,RRUFF 2,named chemical,0
+Fumarate,1,RamanBioLib 1,named chemical,0
+Furanyl fentanyl,1,NIST_ECSERS 1,named chemical,0
+Furutobeite,4,RRUFF 4,named chemical,0
+Gadolina,4,ROD 4,named chemical,0
+Gadolinite-(Y),16,RRUFF 16,named chemical,0
+Gadoliniumgalliumgarnet,21,RRUFF 21,named chemical,0
+Gagarinite-(Y),1,RRUFF 1,named chemical,0
+Gageite,4,RRUFF 4,named chemical,0
+Gahnite,17,RRUFF 17,named chemical,0
+Gaidonnayite,8,RRUFF 8,named chemical,0
+Gaitite,4,RRUFF 4,named chemical,0
+Gajardoite,2,RRUFF 2,named chemical,0
+Galaxite,4,RRUFF 4,named chemical,0
+Galeite,8,RRUFF 8,named chemical,0
+Galena,8,RRUFF 8,named chemical,0
+Galenobismutite,4,RRUFF 4,named chemical,0
+Galkhaite,4,RRUFF 4,named chemical,0
+Galuskinite,2,RRUFF 2,named chemical,0
+Gamagarite,4,RRUFF 4,named chemical,0
+Ganomalite,4,RRUFF 4,named chemical,0
+Garnet,4,RRUFF 4,named chemical,0
+Garronite-Ca,4,RRUFF 4,named chemical,0
+Gartrellite,4,RRUFF 4,named chemical,0
+Garyansellite,6,RRUFF 6,named chemical,0
+Gaspeite,13,RRUFF 13,named chemical,0
+Gatumbaite,4,RRUFF 4,named chemical,0
+Gaudefroyite,4,RRUFF 4,named chemical,0
+Gaylussite,21,RRUFF 21,named chemical,0
+Gearksutite,4,RRUFF 4,named chemical,0
+Gedrite,5,RRUFF 5,named chemical,0
+Gehlenite,27,RRUFF 27,named chemical,0
+Geikielite,4,RRUFF 4,named chemical,0
+Gelatin typeA porcine skin,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Gelatin typeB bovine skin,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Gelosaite,6,"RRUFF 4, ROD 2",named chemical,0
+Geminite,8,RRUFF 8,named chemical,0
+Genthelvite,4,RRUFF 4,named chemical,0
+Georgbarsanovite,3,RRUFF 3,named chemical,0
+Georgbokiite,4,RRUFF 4,named chemical,0
+Georgechaoite,4,RRUFF 4,named chemical,0
+Georgerobinsonite,6,"RRUFF 4, ROD 2",named chemical,0
+Gerdtremmelite,4,RRUFF 4,named chemical,0
+Gerhardtite,4,RRUFF 4,named chemical,0
+Germanite,5,RRUFF 5,named chemical,0
+Gersdorffite,12,RRUFF 12,named chemical,0
+Gerstleyite,8,RRUFF 8,named chemical,0
+Gerstmannite,4,RRUFF 4,named chemical,0
+Getchellite,8,RRUFF 8,named chemical,0
+Gianellaite,4,RRUFF 4,named chemical,0
+Gibbsite,3,RRUFF 3,named chemical,0
+Gillardite,8,RRUFF 8,named chemical,0
+Gillespite,8,RRUFF 8,named chemical,0
+Gillulyite,4,RRUFF 4,named chemical,0
+Gilmarite,4,RRUFF 4,named chemical,0
+Giniite,4,RRUFF 4,named chemical,0
+Ginorite,4,RRUFF 4,named chemical,0
+Gismondine-Ca,4,RRUFF 4,named chemical,0
+Gladiusite,4,RRUFF 4,named chemical,0
+Glass-(Ce),4,RRUFF 4,named chemical,0
+Glass-(Dy),4,RRUFF 4,named chemical,0
+Glass-(Er),4,RRUFF 4,named chemical,0
+Glass-(Eu),4,RRUFF 4,named chemical,0
+Glass-(Gd),4,RRUFF 4,named chemical,0
+Glass-(Ho),4,RRUFF 4,named chemical,0
+Glass-(La),4,RRUFF 4,named chemical,0
+Glass-(Lu),4,RRUFF 4,named chemical,0
+Glass-(Nd),4,RRUFF 4,named chemical,0
+Glass-(Pr),4,RRUFF 4,named chemical,0
+Glass-(Sm),4,RRUFF 4,named chemical,0
+Glass-(Tb),4,RRUFF 4,named chemical,0
+Glass-(Tm),4,RRUFF 4,named chemical,0
+Glass-(Y),4,RRUFF 4,named chemical,0
+Glass-(Yb),4,RRUFF 4,named chemical,0
+Glauberite,9,RRUFF 9,named chemical,0
+Glaucocerinite,4,RRUFF 4,named chemical,0
+Glaucodot,8,RRUFF 8,named chemical,0
+Glauconite,3,RRUFF 3,named chemical,0
+Glaucophane,13,RRUFF 13,named chemical,0
+Glecklerite,4,RRUFF 4,named chemical,0
+Glucine,4,RRUFF 4,named chemical,0
+Glucosamine,1,RamanBioLib 1,named chemical,0
+Glucose anhydrous,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Glucose monohydrate,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Glucose oxidase,2,RamanBioLib 2,named chemical,0
+Glushinskite,4,RRUFF 4,named chemical,0
+Glutathione,1,RamanBioLib 1,named chemical,0
+Glutathione transferase,2,RamanBioLib 2,named chemical,0
+Glycerol,1,RamanBioLib 1,named chemical,0
+Glycine,1,RamanBioLib 1,named chemical,0
+Glycine alpha form,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Glycogen,1,RamanBioLib 1,named chemical,0
+Gmelinite-Ca,8,RRUFF 8,named chemical,0
+Gmelinite-Na,32,RRUFF 32,named chemical,0
+Godovikovite,4,RRUFF 4,named chemical,0
+Goedkenite,8,RRUFF 8,named chemical,0
+Goethite,20,"RRUFF 18, ROD 2",named chemical,0
+Gold,4,RRUFF 4,named chemical,0
+Goldfieldite,4,RRUFF 4,named chemical,0
+Goldichite,4,RRUFF 4,named chemical,0
+Goldmanite,12,RRUFF 12,named chemical,0
+Goldschmidtite,2,RRUFF 2,named chemical,0
+Golyshevite,4,RRUFF 4,named chemical,0
+Gonnardite,8,RRUFF 8,named chemical,0
+Gorceixite,6,"RRUFF 4, ROD 2",named chemical,0
+Gordaite,4,RRUFF 4,named chemical,0
+Gordonite,8,RRUFF 8,named chemical,0
+Gorgeyite,4,RRUFF 4,named chemical,0
+Gormanite,9,RRUFF 9,named chemical,0
+Gotzenite,15,RRUFF 15,named chemical,0
+Goudeyite,4,RRUFF 4,named chemical,0
+Gowerite,4,RRUFF 4,named chemical,0
+Goyazite,4,RRUFF 4,named chemical,0
+Graemite,4,RRUFF 4,named chemical,0
+Graeserite,4,RRUFF 4,named chemical,0
+Graftonite,4,RRUFF 4,named chemical,0
+Grandaite,2,RRUFF 2,named chemical,0
+Grandidierite,4,RRUFF 4,named chemical,0
+Grandreefite,4,RRUFF 4,named chemical,0
+Grandviewite,4,RRUFF 4,named chemical,0
+Graphite,13,"RRUFF 12, ROD 1",named chemical,0
+Gratonite,8,RRUFF 8,named chemical,0
+Gravegliaite,8,RRUFF 8,named chemical,0
+Greenlizardite,3,RRUFF 3,named chemical,0
+Greenockite,15,RRUFF 15,named chemical,0
+Greifensteinite,12,RRUFF 12,named chemical,0
+Greigite,4,RRUFF 4,named chemical,0
+Griceite,4,RRUFF 4,named chemical,0
+Grimselite,4,RRUFF 4,named chemical,0
+Griphite,4,RRUFF 4,named chemical,0
+Grossular,134,RRUFF 134,named chemical,0
+Groutite,20,RRUFF 20,named chemical,0
+Grunerite,37,RRUFF 37,named chemical,0
+Guanacoite,4,RRUFF 4,named chemical,0
+Guanajuatite,4,RRUFF 4,named chemical,0
+Guangyuanite,4,RRUFF 4,named chemical,0
+Guanine,1,RamanBioLib 1,named chemical,0
+Gudmundite,4,RRUFF 4,named chemical,0
+Guilleminite,4,RRUFF 4,named chemical,0
+Gunningite,4,RRUFF 4,named chemical,0
+Gunterite,2,RRUFF 2,named chemical,0
+Gustavite,16,RRUFF 16,named chemical,0
+Guyanaite,4,RRUFF 4,named chemical,0
+Gypsum,43,"RRUFF 41, ROD 2",named chemical,0
+Gyrolite,4,RRUFF 4,named chemical,0
+Gysinite-(Ce),2,RRUFF 2,named chemical,0
+Gysinite-(La),2,RRUFF 2,named chemical,0
+Gysinite-(Nd),3,RRUFF 3,named chemical,0
+Hafnon,5,RRUFF 5,named chemical,0
+Hagendorfite,8,RRUFF 8,named chemical,0
+Hagstromite,2,RRUFF 2,named chemical,0
+Hainite-(Y),3,RRUFF 3,named chemical,0
+Haiweeite,8,RRUFF 8,named chemical,0
+Haleniusite-(La),3,RRUFF 3,named chemical,0
+Halite,12,RRUFF 12,named chemical,0
+Halotrichite,8,RRUFF 8,named chemical,0
+Hambergite,8,RRUFF 8,named chemical,0
+Hammarite,4,RRUFF 4,named chemical,0
+Hancockite,2,RRUFF 2,named chemical,0
+Hanksite,7,"RRUFF 5, ROD 2",named chemical,0
+Hannebachite,4,RRUFF 4,named chemical,0
+Hardystonite,17,RRUFF 17,named chemical,0
+Harmotome,8,RRUFF 8,named chemical,0
+Hashemite,7,"RRUFF 4, ROD 3",named chemical,0
+Hastingsite,12,RRUFF 12,named chemical,0
+Hatchite,4,RRUFF 4,named chemical,0
+Hauchecornite,4,RRUFF 4,named chemical,0
+Hauerite,6,RRUFF 6,named chemical,0
+Hausmannite,42,RRUFF 42,named chemical,0
+Hauyne,27,RRUFF 27,named chemical,0
+Hawleyite,4,RRUFF 4,named chemical,0
+Haxonite,4,RRUFF 4,named chemical,0
+Haydeeite,4,RRUFF 4,named chemical,0
+Haynesite,4,RRUFF 4,named chemical,0
+Hazenite,4,RRUFF 4,named chemical,0
+Heazlewoodite,4,RRUFF 4,named chemical,0
+Hectorfloresite,4,RRUFF 4,named chemical,0
+Hectorite,4,RRUFF 4,named chemical,0
+Hedenbergite,56,"RRUFF 49, ROD 7",named chemical,0
+Hedleyite,4,RRUFF 4,named chemical,0
+Heflikite,2,RRUFF 2,named chemical,0
+Heidornite,4,RRUFF 4,named chemical,0
+Heinrichite,4,RRUFF 4,named chemical,0
+Heisenbergite,1,RRUFF 1,named chemical,0
+Heklaite,4,RRUFF 4,named chemical,0
+Hellandite-(Ce),4,RRUFF 4,named chemical,0
+Hellyerite,4,RRUFF 4,named chemical,0
+Helvine,12,RRUFF 12,named chemical,0
+Hematite,34,"RRUFF 30, ROD 4",named chemical,0
+Hematophanite,4,RRUFF 4,named chemical,0
+Hemihedrite,16,RRUFF 16,named chemical,0
+Hemimorphite,18,RRUFF 18,named chemical,0
+Hemoglobin,2,RamanBioLib 2,named chemical,0
+Hemusite,4,RRUFF 4,named chemical,0
+Hendersonite,4,RRUFF 4,named chemical,0
+Henmilite,4,RRUFF 4,named chemical,0
+Hennomartinite,4,RRUFF 4,named chemical,0
+Henritermierite,4,RRUFF 4,named chemical,0
+Henrysunite,2,RRUFF 2,named chemical,0
+Hentschelite,4,RRUFF 4,named chemical,0
+Herbertsmithite,8,RRUFF 8,named chemical,0
+Hercynite,4,RRUFF 4,named chemical,0
+Herderite,4,RRUFF 4,named chemical,0
+Heroin,10,NIST_ECSERS 10,named chemical,0
+Hessite,8,RRUFF 8,named chemical,0
+Hetaerolite,4,RRUFF 4,named chemical,0
+Heterogenite,4,RRUFF 4,named chemical,0
+Heterosite,9,RRUFF 9,named chemical,0
+Heulandite-Ca,88,RRUFF 88,named chemical,0
+Heulandite-K,4,RRUFF 4,named chemical,0
+Heulandite-Na,4,RRUFF 4,named chemical,0
+Heulandite-Sr,4,RRUFF 4,named chemical,0
+Hewettite,4,RRUFF 4,named chemical,0
+Hexahydrite,4,RRUFF 4,named chemical,0
+Hexathioplumbite,1,RRUFF 1,named chemical,0
+Heyrovskyite,4,RRUFF 4,named chemical,0
+Hibonite,4,RRUFF 4,named chemical,0
+Hilairite,4,RRUFF 4,named chemical,0
+Hilgardite,8,RRUFF 8,named chemical,0
+Hillebrandite,4,RRUFF 4,named chemical,0
+Hillite,4,RRUFF 4,named chemical,0
+Hingganite-(Ce),4,RRUFF 4,named chemical,0
+Hingganite-(Y),8,RRUFF 8,named chemical,0
+Hiortdahlite,8,RRUFF 8,named chemical,0
+Hisingerite,8,RRUFF 8,named chemical,0
+Hocartite,4,RRUFF 4,named chemical,0
+Hochelagaite,4,RRUFF 4,named chemical,0
+Hochleitnerite,2,RRUFF 2,named chemical,0
+Hodgkinsonite,4,RRUFF 4,named chemical,0
+Hoelite,4,RRUFF 4,named chemical,0
+Hoganite,8,RRUFF 8,named chemical,0
+Holdawayite,4,RRUFF 4,named chemical,0
+Holdenite,4,RRUFF 4,named chemical,0
+Holfertite,4,RRUFF 4,named chemical,0
+Hollandite,8,RRUFF 8,named chemical,0
+Holmium oxide,1,ROD 1,named chemical,0
+Holmium Oxide,1,ROD 1,named chemical,0
+Holmium(III) oxide,1,ROD 1,named chemical,0
+Holmquistite,8,RRUFF 8,named chemical,0
+Holtedahlite,4,RRUFF 4,named chemical,0
+Holtite,4,RRUFF 4,named chemical,0
+Holtstamite,4,RRUFF 4,named chemical,0
+Homo sildenafil,2,"Adulterants_FT 1, Adulterants_MISA 1",named chemical,0
+Hopeite,8,RRUFF 8,named chemical,0
+Hoperanchite,2,RRUFF 2,named chemical,0
+Hornesite,8,RRUFF 8,named chemical,0
+Horseradish peroxidase,2,RamanBioLib 2,named chemical,0
+Howardevansite,4,RRUFF 4,named chemical,0
+Howieite,8,RRUFF 8,named chemical,0
+Howlite,8,RRUFF 8,named chemical,0
+Hsianghualite,3,RRUFF 3,named chemical,0
+Hubeite,4,RRUFF 4,named chemical,0
+Hubnerite,50,RRUFF 50,named chemical,0
+Hughesite,4,RRUFF 4,named chemical,0
+Hulsite,12,RRUFF 12,named chemical,0
+Humberstonite,4,RRUFF 4,named chemical,0
+Humboldtine,8,RRUFF 8,named chemical,0
+Humite,32,RRUFF 32,named chemical,0
+Hummerite,4,RRUFF 4,named chemical,0
+Huntite,8,RRUFF 8,named chemical,0
+Hureaulite,8,RRUFF 8,named chemical,0
+Hurlbutite,7,RRUFF 7,named chemical,0
+Hutchinsonite,4,RRUFF 4,named chemical,0
+Huttonite,1,RRUFF 1,named chemical,0
+Hydroboracite,8,RRUFF 8,named chemical,0
+Hydrocerussite,11,RRUFF 11,named chemical,0
+Hydrokenoelsmoreite,4,RRUFF 4,named chemical,0
+Hydrokenoralstonite,4,RRUFF 4,named chemical,0
+Hydromagnesite,5,RRUFF 5,named chemical,0
+Hydroniumjarosite,4,RRUFF 4,named chemical,0
+Hydropascoite,2,RRUFF 2,named chemical,0
+Hydropyrochlore,4,RRUFF 4,named chemical,0
+Hydroredmondite,2,RRUFF 2,named chemical,0
+Hydroromarchite,4,RRUFF 4,named chemical,0
+Hydrotalcite,9,RRUFF 9,named chemical,0
+Hydrotungstite,4,RRUFF 4,named chemical,0
+Hydroxyapophyllite-(K),9,RRUFF 9,named chemical,0
+Hydroxycalciomicrolite,4,RRUFF 4,named chemical,0
+Hydroxykenomicrolite,4,RRUFF 4,named chemical,0
+Hydroxylapatite,17,"RRUFF 16, ROD 1",named chemical,0
+Hydroxylbastnasite-(Ce),12,RRUFF 12,named chemical,0
+Hydroxylbenyacarite,2,RRUFF 2,named chemical,0
+Hydroxylclinohumite,9,"RRUFF 5, ROD 4",named chemical,0
+Hydroxylellestadite,3,RRUFF 3,named chemical,0
+Hydroxylhedyphane,3,RRUFF 3,named chemical,0
+Hydroxylherderite,21,"RRUFF 19, ROD 2",named chemical,0
+Hydroxylpyromorphite,4,RRUFF 4,named chemical,0
+Hydroxymcglassonite-(K),2,RRUFF 2,named chemical,0
+Hydroxypropyl methylcellulose,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Hydroxyzine,1,NIST_ECSERS 1,named chemical,0
+Hydrozincite,1,RRUFF 1,named chemical,0
+Idrialite,1,RRUFF 1,named chemical,0
+Iimoriite-(Y),3,RRUFF 3,named chemical,0
+Ilesite,8,RRUFF 8,named chemical,0
+Ilmenite,8,RRUFF 8,named chemical,0
+Ilsemannite,4,RRUFF 4,named chemical,0
+Ilvaite,24,RRUFF 24,named chemical,0
+Imandrite,4,RRUFF 4,named chemical,0
+Imayoshiite,2,RRUFF 2,named chemical,0
+Imiterite,4,RRUFF 4,named chemical,0
+Inderborite,4,RRUFF 4,named chemical,0
+Inderite,23,"RRUFF 21, ROD 2",named chemical,0
+Indialite,6,"RRUFF 4, ROD 2",named chemical,0
+Indium,4,RRUFF 4,named chemical,0
+Indium oxide,3,ROD 3,named chemical,0
+Inesite,10,"RRUFF 8, ROD 2",named chemical,0
+Ingersonite,4,RRUFF 4,named chemical,0
+Insizwaite,4,RRUFF 4,named chemical,0
+Insulin,1,RamanBioLib 1,named chemical,0
+Inyoite,27,"RRUFF 25, ROD 2",named chemical,0
+Iodargyrite,9,"RRUFF 8, ROD 1",named chemical,0
+Iowaite,8,RRUFF 8,named chemical,0
+Iquiqueite,4,RRUFF 4,named chemical,0
+Iranite,5,"RRUFF 4, ROD 1",named chemical,0
+Iridium,4,RRUFF 4,named chemical,0
+Iriginite,6,"RRUFF 4, ROD 2",named chemical,0
+Iron,4,RRUFF 4,named chemical,0
+Iron(II) sulfate,4,ROD 4,named chemical,0
+Ishikawaite,3,RRUFF 3,named chemical,0
+Isobutylamine,104,API_figshare 104,named chemical,0
+Isocubanite,4,RRUFF 4,named chemical,0
+Isoferroplatinum,4,RRUFF 4,named chemical,0
+Isokite,3,RRUFF 3,named chemical,0
+Itsiite,4,RRUFF 4,named chemical,0
+Ixiolite-(Mn2+),8,RRUFF 8,named chemical,0
+Izoklakeite,4,RRUFF 4,named chemical,0
+Jacobsite,16,RRUFF 16,named chemical,0
+Jadeite,25,RRUFF 25,named chemical,0
+Jagoite,4,RRUFF 4,named chemical,0
+Jagowerite,4,RRUFF 4,named chemical,0
+Jahnsite-(CaMnFe),8,RRUFF 8,named chemical,0
+Jahnsite-(CaMnMg),6,"RRUFF 4, ROD 2",named chemical,0
+Jahnsite-(CaMnMn),4,RRUFF 4,named chemical,0
+Jahnsite-(MnMnZn),2,RRUFF 2,named chemical,0
+Jamborite,4,RRUFF 4,named chemical,0
+Jamesite,8,"RRUFF 6, ROD 2",named chemical,0
+Jamesonite,30,RRUFF 30,named chemical,0
+Janhaugite,3,RRUFF 3,named chemical,0
+Jarlite,4,RRUFF 4,named chemical,0
+Jarosite,14,RRUFF 14,named chemical,0
+Jasmundite,3,RRUFF 3,named chemical,0
+Jasonsmithite,2,RRUFF 2,named chemical,0
+Jeanbandyite,6,"RRUFF 4, ROD 2",named chemical,0
+Jensenite,4,RRUFF 4,named chemical,0
+Jeremejevite,8,RRUFF 8,named chemical,0
+Jerrygibbsite,8,RRUFF 8,named chemical,0
+Jimkrieghite,6,RRUFF 6,named chemical,0
+Jinshajiangite,12,RRUFF 12,named chemical,0
+Joaquinite-(Ce),4,RRUFF 4,named chemical,0
+Joesmithite,6,"RRUFF 4, ROD 2",named chemical,0
+Johachidolite,4,"RRUFF 3, ROD 1",named chemical,0
+Johanngeorgenstadtite,2,RRUFF 2,named chemical,0
+Johannite,4,RRUFF 4,named chemical,0
+Johannsenite,8,RRUFF 8,named chemical,0
+Johnbaumite,4,RRUFF 4,named chemical,0
+Johninnesite,4,RRUFF 4,named chemical,0
+Jokokuite,4,RRUFF 4,named chemical,0
+Jonesite,8,RRUFF 8,named chemical,0
+Jordanite,4,RRUFF 4,named chemical,0
+Jordisite,4,RRUFF 4,named chemical,0
+Jorgensenite,4,RRUFF 4,named chemical,0
+Joseite-A,4,RRUFF 4,named chemical,0
+Jouravskite,6,"RRUFF 4, ROD 2",named chemical,0
+Juabite,4,RRUFF 4,named chemical,0
+Juangodoyite,4,RRUFF 4,named chemical,0
+Juanitaite,2,RRUFF 2,named chemical,0
+Julgoldite-(Fe2+),4,RRUFF 4,named chemical,0
+Julgoldite-(Fe3+),3,RRUFF 3,named chemical,0
+Junitoite,9,"RRUFF 8, ROD 1",named chemical,0
+Juonniite,4,RRUFF 4,named chemical,0
+K (Mn O4),1,ROD 1,named chemical,0
+K-cymrite,1,ROD 1,named chemical,0
+K3Fe(CN)5NO,4,RRUFF 4,named chemical,0
+Kaersutite,8,RRUFF 8,named chemical,0
+Kainite,10,"RRUFF 8, ROD 2",named chemical,0
+Kainosite-(Y),3,RRUFF 3,named chemical,0
+Kaliborite,6,"RRUFF 4, ROD 2",named chemical,0
+Kalicinite,4,RRUFF 4,named chemical,0
+Kaliophilite,4,RRUFF 4,named chemical,0
+Kalsilite,14,RRUFF 14,named chemical,0
+Kamaishilite,4,RRUFF 4,named chemical,0
+Kamarizaite,4,RRUFF 4,named chemical,0
+Kamchatkite,4,RRUFF 4,named chemical,0
+Kamphaugite-(Y),6,"RRUFF 4, ROD 2",named chemical,0
+Kanemite,4,RRUFF 4,named chemical,0
+Kankite,4,RRUFF 4,named chemical,0
+Kanoite,20,RRUFF 20,named chemical,0
+Kapellasite,5,"RRUFF 4, ROD 1",named chemical,0
+Kapustinite,4,RRUFF 4,named chemical,0
+Karchevskyite,4,RRUFF 4,named chemical,0
+Karibibite,8,RRUFF 8,named chemical,0
+Karlleuite,2,RRUFF 2,named chemical,0
+Karlseifertite,2,RRUFF 2,named chemical,0
+Karnasurtite-(Ce),4,RRUFF 4,named chemical,0
+Kasolite,10,"RRUFF 8, ROD 2",named chemical,0
+Katayamalite,9,"RRUFF 8, ROD 1",named chemical,0
+Katoite,8,RRUFF 8,named chemical,0
+Katoptrite,4,RRUFF 4,named chemical,0
+Kazanskyite,1,RRUFF 1,named chemical,0
+Kegelite,4,RRUFF 4,named chemical,0
+Keilite,4,RRUFF 4,named chemical,0
+Keiviite-(Yb),1,RRUFF 1,named chemical,0
+Kellyite,4,RRUFF 4,named chemical,0
+Kemmlitzite,3,RRUFF 3,named chemical,0
+Kempite,4,RRUFF 4,named chemical,0
+Kenoargentotetrahedrite-(Fe),4,RRUFF 4,named chemical,0
+Kenoargentotetrahedrite-(Zn),2,RRUFF 2,named chemical,0
+Kenoplumbomicrolite,4,RRUFF 4,named chemical,0
+Kenorozhdestvenskayaite-(Fe),2,RRUFF 2,named chemical,0
+Kentbrooksite,4,RRUFF 4,named chemical,0
+Kentrolite,4,RRUFF 4,named chemical,0
+Keratin,1,RamanBioLib 1,named chemical,0
+Kermesite,4,RRUFF 4,named chemical,0
+Kernite,4,RRUFF 4,named chemical,0
+Kesterite,4,RRUFF 4,named chemical,0
+Kettnerite,4,RRUFF 4,named chemical,0
+Keyite,10,"RRUFF 8, ROD 2",named chemical,0
+Keystoneite,8,RRUFF 8,named chemical,0
+Khaidarkanite,1,RRUFF 1,named chemical,0
+Khanneshite,4,RRUFF 4,named chemical,0
+Khinite,4,RRUFF 4,named chemical,0
+Kidwellite,10,"RRUFF 8, ROD 2",named chemical,0
+Kimuraite-(Y),3,RRUFF 3,named chemical,0
+Kimzeyite,4,RRUFF 4,named chemical,0
+Kingite,4,RRUFF 4,named chemical,0
+Kinoite,10,RRUFF 10,named chemical,0
+Kinoshitalite,4,RRUFF 4,named chemical,0
+Kipushite,4,RRUFF 4,named chemical,0
+Kirschsteinite,3,RRUFF 3,named chemical,0
+Klebelsbergite,6,"RRUFF 4, ROD 2",named chemical,0
+Kleinite,10,"RRUFF 8, ROD 2",named chemical,0
+Klockmannite,6,"RRUFF 4, ROD 2",named chemical,0
+Klyuchevskite,4,RRUFF 4,named chemical,0
+Kobellite,8,RRUFF 8,named chemical,0
+Kobyashevite,4,RRUFF 4,named chemical,0
+Koenenite,4,RRUFF 4,named chemical,0
+Kokchetavite,1,ROD 1,named chemical,0
+Kolarite,4,RRUFF 4,named chemical,0
+Kolbeckite,8,RRUFF 8,named chemical,0
+Kollidon VA 64,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Komarovite,4,RRUFF 4,named chemical,0
+Kombatite,6,"RRUFF 4, ROD 2",named chemical,0
+Konzettite,2,RRUFF 2,named chemical,0
+Koritnigite,4,RRUFF 4,named chemical,0
+Kornerupine,21,RRUFF 21,named chemical,0
+Korobitsynite,4,RRUFF 4,named chemical,0
+Kosmochlor,4,RRUFF 4,named chemical,0
+Kosnarite,4,RRUFF 4,named chemical,0
+Kostovite,5,RRUFF 5,named chemical,0
+Kotoite,4,RRUFF 4,named chemical,0
+Kottigite,8,RRUFF 8,named chemical,0
+Kovdorskite,9,"RRUFF 8, ROD 1",named chemical,0
+Kozoite-(La),4,RRUFF 4,named chemical,0
+Kozoite-(Nd),4,RRUFF 4,named chemical,0
+Kraisslite,4,RRUFF 4,named chemical,0
+Krasnoite,4,RRUFF 4,named chemical,0
+Krasnovite,4,RRUFF 4,named chemical,0
+Krausite,6,"RRUFF 4, ROD 2",named chemical,0
+Krauskopfite,4,RRUFF 4,named chemical,0
+Krautite,4,RRUFF 4,named chemical,0
+Krennerite,4,RRUFF 4,named chemical,0
+Krinovite,4,RRUFF 4,named chemical,0
+Kristiansenite,6,"RRUFF 4, ROD 2",named chemical,0
+Krohnkite,10,"RRUFF 8, ROD 2",named chemical,0
+Krupkaite,12,RRUFF 12,named chemical,0
+Krutaite,4,RRUFF 4,named chemical,0
+Kryzhanovskite,12,RRUFF 12,named chemical,0
+Ktenasite,8,RRUFF 8,named chemical,0
+Kukharenkoite-(Ce),4,RRUFF 4,named chemical,0
+Kuksite,6,"RRUFF 4, ROD 2",named chemical,0
+Kulanite,4,RRUFF 4,named chemical,0
+Kunatite,4,RRUFF 4,named chemical,0
+Kupletskite,4,RRUFF 4,named chemical,0
+Kupletskite-(Cs),4,RRUFF 4,named chemical,0
+Kurchatovite,6,"RRUFF 4, ROD 2",named chemical,0
+Kurnakovite,34,RRUFF 34,named chemical,0
+Kusachiite,2,RRUFF 2,named chemical,0
+Kushiroite,3,RRUFF 3,named chemical,0
+Kutnohorite,12,RRUFF 12,named chemical,0
+Kuzmenkoite-Mn,4,RRUFF 4,named chemical,0
+Kyanite,66,RRUFF 66,named chemical,0
+L-(+)-arabinose,1,RamanBioLib 1,named chemical,0
+L-alanine,1,RamanBioLib 1,named chemical,0
+L-arginine,1,RamanBioLib 1,named chemical,0
+L-asparagine,1,RamanBioLib 1,named chemical,0
+L-aspartic acid,1,RamanBioLib 1,named chemical,0
+L-cysteine,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+L-glutamate,1,RamanBioLib 1,named chemical,0
+L-glutamic acid,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+L-glutamine,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+L-histidine,1,RamanBioLib 1,named chemical,0
+L-phenylalanine,1,RamanBioLib 1,named chemical,0
+L-proline,1,RamanBioLib 1,named chemical,0
+L-serine,1,RamanBioLib 1,named chemical,0
+L-tryptophan,5,"Excipients_FT-Raman 2, Excipients_LF-785 2, RamanBioLib 1",named chemical,0
+L-tyrosine,1,RamanBioLib 1,named chemical,0
+L-valine,1,RamanBioLib 1,named chemical,0
+L-α-phosphatidylcholine,1,RamanBioLib 1,named chemical,0
+L-α-phosphatidylethanolamine,1,RamanBioLib 1,named chemical,0
+Laachite,4,RRUFF 4,named chemical,0
+Labuntsovite-Mg,4,RRUFF 4,named chemical,0
+Labuntsovite-Mn,6,"RRUFF 4, ROD 2",named chemical,0
+Lactalbumin,3,RamanBioLib 3,named chemical,0
+Lactose,1,RamanBioLib 1,named chemical,0
+Lactose monohydrate,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Laihunite,4,RRUFF 4,named chemical,0
+Lammerite,8,RRUFF 8,named chemical,0
+Lamprophyllite,11,RRUFF 11,named chemical,0
+Lanarkite,6,"RRUFF 4, ROD 2",named chemical,0
+Langbanite,8,RRUFF 8,named chemical,0
+Langbeinite,5,"RRUFF 3, ROD 2",named chemical,0
+Langite,12,RRUFF 12,named chemical,0
+Lannonite,4,RRUFF 4,named chemical,0
+Lanthanite-(Nd),12,RRUFF 12,named chemical,0
+Lanthanum hexaboride,1,ROD 1,named chemical,0
+Larderellite,6,"RRUFF 4, ROD 2",named chemical,0
+Larisaite,4,RRUFF 4,named chemical,0
+Larnite,4,RRUFF 4,named chemical,0
+Lasalite,4,RRUFF 4,named chemical,0
+Laueite,6,"RRUFF 4, ROD 2",named chemical,0
+Laumontite,23,RRUFF 23,named chemical,0
+Laurelite,8,RRUFF 8,named chemical,0
+Lauric acid,1,RamanBioLib 1,named chemical,0
+Laurionite,8,RRUFF 8,named chemical,0
+Laurite,7,"RRUFF 5, ROD 2",named chemical,0
+Lausenite,6,RRUFF 6,named chemical,0
+Lavendulan,9,RRUFF 9,named chemical,0
+Lavenite,6,"RRUFF 4, ROD 2",named chemical,0
+Laverovite,30,RRUFF 30,named chemical,0
+Lavinskyite,8,RRUFF 8,named chemical,0
+Lawrencite,2,ROD 2,named chemical,0
+Lawsonite,17,RRUFF 17,named chemical,0
+Lazaraskeite,8,RRUFF 8,named chemical,0
+Lazulite,73,RRUFF 73,named chemical,0
+Lead,8,RRUFF 8,named chemical,0
+Lead nitrate,1,ROD 1,named chemical,0
+Leadhillite,10,"RRUFF 8, ROD 2",named chemical,0
+Lecoqite-(Y),1,RRUFF 1,named chemical,0
+Lectin,3,RamanBioLib 3,named chemical,0
+Leesite,4,RRUFF 4,named chemical,0
+Lefontite,12,RRUFF 12,named chemical,0
+Legrandite,21,RRUFF 21,named chemical,0
+Leifite,6,"RRUFF 4, ROD 2",named chemical,0
+Leightonite,6,"RRUFF 4, ROD 2",named chemical,0
+Leiteite,7,"RRUFF 5, ROD 2",named chemical,0
+Lemmleinite-Ba,8,RRUFF 8,named chemical,0
+Lemoynite,6,"RRUFF 4, ROD 2",named chemical,0
+Leningradite,4,RRUFF 4,named chemical,0
+Lenoblite,3,RRUFF 3,named chemical,0
+Lepidocrocite,7,"RRUFF 4, ROD 3",named chemical,0
+Leucite,25,RRUFF 25,named chemical,0
+Leucophanite,23,RRUFF 23,named chemical,0
+Leucophoenicite,8,RRUFF 8,named chemical,0
+Leucophosphite,8,RRUFF 8,named chemical,0
+Leucosphenite,6,"RRUFF 4, ROD 2",named chemical,0
+Levamisole,7,NIST_ECSERS 7,named chemical,0
+Levyne-Ca,8,RRUFF 8,named chemical,0
+Levyne-Na,12,RRUFF 12,named chemical,0
+Leybovite-K,2,RRUFF 2,named chemical,0
+Li Ca (B O3),2,ROD 2,named chemical,0
+Li Nb3 O8,2,ROD 2,named chemical,0
+Lianbinite,4,RRUFF 4,named chemical,0
+Liangjunite,4,RRUFF 4,named chemical,0
+Libbyite,1,RRUFF 1,named chemical,0
+Libethenite,8,RRUFF 8,named chemical,0
+LibyanDesertglass,4,RRUFF 4,named chemical,0
+Lidocaine,3,NIST_ECSERS 3,named chemical,0
+Liebenbergite,8,RRUFF 8,named chemical,0
+Liebigite,4,RRUFF 4,named chemical,0
+Likasite,8,RRUFF 8,named chemical,0
+Lileyite,4,RRUFF 4,named chemical,0
+Lillianite,4,RRUFF 4,named chemical,0
+Linarite,12,RRUFF 12,named chemical,0
+Lindgrenite,14,"RRUFF 12, ROD 2",named chemical,0
+Linekite,4,RRUFF 4,named chemical,0
+Linoleic acid,2,"ROD 1, RamanBioLib 1",named chemical,0
+Liottite,4,RRUFF 4,named chemical,0
+Lipuite,4,RRUFF 4,named chemical,0
+Liroconite,4,RRUFF 4,named chemical,0
+Liskeardite,4,RRUFF 4,named chemical,0
+Litharge,6,"RRUFF 4, ROD 2",named chemical,0
+Lithiomarsturite,4,RRUFF 4,named chemical,0
+Lithiophilite,8,RRUFF 8,named chemical,0
+Lithiophorite,4,RRUFF 4,named chemical,0
+Lithiophosphate,5,"RRUFF 4, ROD 1",named chemical,0
+Lithiotantite,4,RRUFF 4,named chemical,0
+Lithium carbonate,4,ROD 4,named chemical,0
+Lithium metaborate,2,ROD 2,named chemical,0
+Lithium molybdate,4,ROD 4,named chemical,0
+Litidionite,4,RRUFF 4,named chemical,0
+Liudongshengite,4,RRUFF 4,named chemical,0
+Livingstonite,17,RRUFF 17,named chemical,0
+Lizardite,5,"RRUFF 4, ROD 1",named chemical,0
+Lobanovite,4,RRUFF 4,named chemical,0
+Lokkaite-(Y),4,RRUFF 4,named chemical,0
+Lollingite,12,RRUFF 12,named chemical,0
+Lombardoite,1,RRUFF 1,named chemical,0
+Lomonosovite,4,RRUFF 4,named chemical,0
+Loomisite,4,RRUFF 4,named chemical,0
+Loparite,4,RRUFF 4,named chemical,0
+Lorandite,8,RRUFF 8,named chemical,0
+Lorenzenite,8,RRUFF 8,named chemical,0
+Lotharmeyerite,4,RRUFF 4,named chemical,0
+Lourenswalsite,4,RRUFF 4,named chemical,0
+Lovozerite,8,RRUFF 8,named chemical,0
+Luanheite,3,RRUFF 3,named chemical,0
+Ludjibaite,4,RRUFF 4,named chemical,0
+Ludlamite,29,RRUFF 29,named chemical,0
+Ludlockite,4,RRUFF 4,named chemical,0
+Ludwigite,8,RRUFF 8,named chemical,0
+Lueshite,4,RRUFF 4,named chemical,0
+Luetheite,6,"RRUFF 4, ROD 2",named chemical,0
+Lulzacite,6,"RRUFF 4, ROD 2",named chemical,0
+Lussierite,2,RRUFF 2,named chemical,0
+Luzonite,8,RRUFF 8,named chemical,0
+Macdonaldite,4,RRUFF 4,named chemical,0
+Macfallite,4,RRUFF 4,named chemical,0
+Mackayite,4,RRUFF 4,named chemical,0
+Mackinawite,5,RRUFF 5,named chemical,0
+Macquartite,4,RRUFF 4,named chemical,0
+Macraeite,2,RRUFF 2,named chemical,0
+Magadiite,4,RRUFF 4,named chemical,0
+Maghemite,5,"RRUFF 4, ROD 1",named chemical,0
+Magnesio-fluoro-arfvedsonite,4,RRUFF 4,named chemical,0
+Magnesio-fluoro-hastingsite,12,RRUFF 12,named chemical,0
+Magnesio-foitite,1,RRUFF 1,named chemical,0
+Magnesio-hastingsite,44,RRUFF 44,named chemical,0
+Magnesio-riebeckite,8,RRUFF 8,named chemical,0
+Magnesioalterite,4,RRUFF 4,named chemical,0
+Magnesioaubertite,4,RRUFF 4,named chemical,0
+Magnesiocarpholite,4,RRUFF 4,named chemical,0
+Magnesiochlorophoenicite,4,RRUFF 4,named chemical,0
+Magnesiochromite,24,RRUFF 24,named chemical,0
+Magnesiocopiapite,4,RRUFF 4,named chemical,0
+Magnesiocoulsonite,4,RRUFF 4,named chemical,0
+Magnesioferrite,12,RRUFF 12,named chemical,0
+Magnesiofluckite,2,RRUFF 2,named chemical,0
+Magnesiohulsite,4,RRUFF 4,named chemical,0
+Magnesiotaaffeite-2N2S,14,RRUFF 14,named chemical,0
+Magnesiotaaffeite-6N3S,14,RRUFF 14,named chemical,0
+Magnesite,38,RRUFF 38,named chemical,0
+Magnesium carbonate heavy,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Magnesium carbonate heavy Ramprie,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Magnesium carbonate light Pharm sales and,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Magnesium stearate,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Magnesiumstearate,5,RRUFF 5,named chemical,0
+Magnetite,37,"RRUFF 36, ROD 1",named chemical,0
+Magnetoplumbite,4,RRUFF 4,named chemical,0
+Magnussonite,4,RRUFF 4,named chemical,0
+Major proteinase,3,RamanBioLib 3,named chemical,0
+Makatite,1,RRUFF 1,named chemical,0
+Malachite,5,RRUFF 5,named chemical,0
+Malanite,4,RRUFF 4,named chemical,0
+Malayaite,11,RRUFF 11,named chemical,0
+Malhmoodite,8,RRUFF 8,named chemical,0
+Malic acid,1,RamanBioLib 1,named chemical,0
+Mammothite,4,RRUFF 4,named chemical,0
+Manaksite,4,RRUFF 4,named chemical,0
+Manandonite,4,RRUFF 4,named chemical,0
+Mandarinoite,4,RRUFF 4,named chemical,0
+Manganaxinite,6,ROD 6,named chemical,0
+Manganbabingtonite,4,RRUFF 4,named chemical,0
+Mangani-obertiite,4,RRUFF 4,named chemical,0
+Manganilvaite,4,RRUFF 4,named chemical,0
+Manganite,12,RRUFF 12,named chemical,0
+Mangano-ferri-eckermannite,4,RRUFF 4,named chemical,0
+Mangano-mangani-ungarettiite,4,RRUFF 4,named chemical,0
+Manganoeudialyte,4,"RRUFF 3, ROD 1",named chemical,0
+Manganogrunerite,4,RRUFF 4,named chemical,0
+Manganohornesite,4,RRUFF 4,named chemical,0
+Manganoneptunite,8,RRUFF 8,named chemical,0
+Manganoquadratite,6,"RRUFF 4, ROD 2",named chemical,0
+Manganosite,10,"RRUFF 8, ROD 2",named chemical,0
+Manganvesuvianite,4,RRUFF 4,named chemical,0
+Manitobaite,8,RRUFF 8,named chemical,0
+Manjiroite,4,RRUFF 4,named chemical,0
+Mannardite,8,RRUFF 8,named chemical,0
+Mannitol,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Mansfieldite,8,RRUFF 8,named chemical,0
+Mapimite,4,RRUFF 4,named chemical,0
+Marcasite,4,RRUFF 4,named chemical,0
+Marecottite,4,RRUFF 4,named chemical,0
+Margaritasite,4,RRUFF 4,named chemical,0
+Margarite,4,RRUFF 4,named chemical,0
+Margarosanite,7,RRUFF 7,named chemical,0
+Marialite,92,RRUFF 92,named chemical,0
+Maricite,4,RRUFF 4,named chemical,0
+Maricopaite,4,RRUFF 4,named chemical,0
+Marinellite,4,RRUFF 4,named chemical,0
+Markascherite,4,RRUFF 4,named chemical,0
+Markeyite,2,RRUFF 2,named chemical,0
+Marokite,8,RRUFF 8,named chemical,0
+Marsaalamite-(Y),2,RRUFF 2,named chemical,0
+Marshite,4,RRUFF 4,named chemical,0
+Marsturite,12,RRUFF 12,named chemical,0
+Marthozite,4,RRUFF 4,named chemical,0
+Mascagnite,12,RRUFF 12,named chemical,0
+Masutomilite,4,RRUFF 4,named chemical,0
+Matlockite,4,RRUFF 4,named chemical,0
+Mattheddleite,4,RRUFF 4,named chemical,0
+Matthiasweilite,2,RRUFF 2,named chemical,0
+Mauriziodiniite,2,RRUFF 2,named chemical,0
+Mawbyite,4,RRUFF 4,named chemical,0
+Maxwellite,4,RRUFF 4,named chemical,0
+Mbobomkulite,4,RRUFF 4,named chemical,0
+Mcgillite,4,RRUFF 4,named chemical,0
+Mcgovernite,4,RRUFF 4,named chemical,0
+Mcguinnessite,4,RRUFF 4,named chemical,0
+Medaite,4,RRUFF 4,named chemical,0
+Meieranite,4,RRUFF 4,named chemical,0
+Meierite,2,RRUFF 2,named chemical,0
+Meionite,13,RRUFF 13,named chemical,0
+Meitnerite,1,RRUFF 1,named chemical,0
+Melanin,4,RamanBioLib 4,named chemical,0
+Melanophlogite,9,"RRUFF 8, ROD 1",named chemical,0
+Melanotekite,4,RRUFF 4,named chemical,0
+Melanovanadite,8,RRUFF 8,named chemical,0
+Melatonin,2,"Adulterants_FT 1, Adulterants_MISA 1",named chemical,0
+Meliphanite,4,RRUFF 4,named chemical,0
+Mellite,4,RRUFF 4,named chemical,0
+Mendipite,4,RRUFF 4,named chemical,0
+Mendozavilite-NaCu,4,RRUFF 4,named chemical,0
+Mendozite,4,RRUFF 4,named chemical,0
+Meneghinite,9,RRUFF 9,named chemical,0
+Menezesite,4,RRUFF 4,named chemical,0
+Mercallite,4,RRUFF 4,named chemical,0
+Mercuric oxide,1,ROD 1,named chemical,0
+Mercury,4,RRUFF 4,named chemical,0
+Merlinoite,4,RRUFF 4,named chemical,0
+Merrillite,3,RRUFF 3,named chemical,0
+Merwinite,4,RRUFF 4,named chemical,0
+Mesolite,34,RRUFF 34,named chemical,0
+Meta-autunite,12,RRUFF 12,named chemical,0
+Metaborite,4,RRUFF 4,named chemical,0
+Metacinnabar,4,RRUFF 4,named chemical,0
+Metaheinrichite,4,RRUFF 4,named chemical,0
+Metahewettite,4,RRUFF 4,named chemical,0
+Metakottigite,4,RRUFF 4,named chemical,0
+Metalodevite,4,RRUFF 4,named chemical,0
+Metamunirite,4,RRUFF 4,named chemical,0
+Metarauchite,4,RRUFF 4,named chemical,0
+Metarossite,8,RRUFF 8,named chemical,0
+Metaschoderite,4,RRUFF 4,named chemical,0
+Metastibnite,4,RRUFF 4,named chemical,0
+Metatorbernite,44,RRUFF 44,named chemical,0
+Metauranocircite,4,RRUFF 4,named chemical,0
+MetauranocirciteII,4,RRUFF 4,named chemical,0
+Metauroxite,2,RRUFF 2,named chemical,0
+Metavariscite,4,RRUFF 4,named chemical,0
+Metavivianite,4,RRUFF 4,named chemical,0
+Metavoltine,8,RRUFF 8,named chemical,0
+Metazeunerite,16,RRUFF 16,named chemical,0
+Methadone,3,NIST_ECSERS 3,named chemical,0
+Methamphetamine,5,NIST_ECSERS 5,named chemical,0
+Methanol,101,API_figshare 101,named chemical,0
+Methoxyacetyl fentanyl,1,NIST_ECSERS 1,named chemical,0
+Methyl Isobutyl Ketone,105,API_figshare 105,named chemical,0
+Methylcellulose,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Meurigite-K,8,RRUFF 8,named chemical,0
+Meyerhofferite,4,RRUFF 4,named chemical,0
+Miargyrite,8,RRUFF 8,named chemical,0
+Miassite,4,RRUFF 4,named chemical,0
+Microcline,124,RRUFF 124,named chemical,0
+Microlite,4,RRUFF 4,named chemical,0
+Microsommite,4,RRUFF 4,named chemical,0
+Miersite,8,RRUFF 8,named chemical,0
+Miguelromeroite,4,RRUFF 4,named chemical,0
+Mikenewite,4,RRUFF 4,named chemical,0
+Milarite,12,RRUFF 12,named chemical,0
+Millerite,11,RRUFF 11,named chemical,0
+Mimetite,48,RRUFF 48,named chemical,0
+Mimetite-M,7,RRUFF 7,named chemical,0
+Minasgeraisite-(Y),4,RRUFF 4,named chemical,0
+Minasragrite,4,RRUFF 4,named chemical,0
+Minium,8,RRUFF 8,named chemical,0
+Minyulite,8,RRUFF 8,named chemical,0
+Miserite,8,RRUFF 8,named chemical,0
+Mitridatite,4,RRUFF 4,named chemical,0
+Mixite,4,RRUFF 4,named chemical,0
+Miyawakiite-(Y),7,RRUFF 7,named chemical,0
+Moissanite,14,"RRUFF 12, ROD 2",named chemical,0
+Moissanite 6O SiC,1,ROD 1,named chemical,0
+Molybdenite,8,RRUFF 8,named chemical,0
+Molybdenum,4,RRUFF 4,named chemical,0
+Molybdite,13,"RRUFF 8, ROD 5",named chemical,0
+Molybdofornacite,16,RRUFF 16,named chemical,0
+Molybdomenite,7,RRUFF 7,named chemical,0
+Molybdophyllite,4,RRUFF 4,named chemical,0
+Monazite-(Ce),33,RRUFF 33,named chemical,0
+Monazite-(Gd),2,RRUFF 2,named chemical,0
+Monazite-(La),4,RRUFF 4,named chemical,0
+Monetite,8,"ROD 4, RRUFF 4",named chemical,0
+Monosodium phosphate,1,ROD 1,named chemical,0
+Montebrasite,82,RRUFF 82,named chemical,0
+Monteregianite-(Y),8,RRUFF 8,named chemical,0
+Montgomeryite,16,RRUFF 16,named chemical,0
+Monticellite,29,RRUFF 29,named chemical,0
+Montmorillonite,8,RRUFF 8,named chemical,0
+Montroseite,1,RRUFF 1,named chemical,0
+Montroydite,10,"RRUFF 8, ROD 2",named chemical,0
+Mooreite,6,"RRUFF 4, ROD 2",named chemical,0
+Moorhouseite,4,RRUFF 4,named chemical,0
+Mopungite,4,RRUFF 4,named chemical,0
+Moraesite,8,RRUFF 8,named chemical,0
+Mordenite,8,RRUFF 8,named chemical,0
+Morinite,4,RRUFF 4,named chemical,0
+Morphine,5,NIST_ECSERS 5,named chemical,0
+Mosandrite-(Ce),4,RRUFF 4,named chemical,0
+Mosesite,4,RRUFF 4,named chemical,0
+Mottramite,12,RRUFF 12,named chemical,0
+Motukoreaite,4,RRUFF 4,named chemical,0
+Moxuanxueite,2,RRUFF 2,named chemical,0
+Mozartite,8,RRUFF 8,named chemical,0
+Muirite,14,"RRUFF 12, ROD 2",named chemical,0
+Mullite,11,RRUFF 11,named chemical,0
+Munakataite,8,RRUFF 8,named chemical,0
+Murdochite,10,RRUFF 10,named chemical,0
+Murmanite,8,RRUFF 8,named chemical,0
+Murphyite,4,RRUFF 4,named chemical,0
+Muscovite,61,"RRUFF 60, ROD 1",named chemical,0
+Mushistonite,7,"RRUFF 5, ROD 2",named chemical,0
+Myoglobin,2,RamanBioLib 2,named chemical,0
+Myristic acid,2,RamanBioLib 2,named chemical,0
+"N,N-Dimethylformamide",105,API_figshare 105,named chemical,0
+N-acetyl- d-glucosamine,1,RamanBioLib 1,named chemical,0
+N-Heptane,103,API_figshare 103,named chemical,0
+N-Hexane,102,API_figshare 102,named chemical,0
+Na Al Si3 O8,1,ROD 1,named chemical,0
+Naalasite,2,RRUFF 2,named chemical,0
+Nabokoite,3,RRUFF 3,named chemical,0
+Nacrite,4,RRUFF 4,named chemical,0
+Nadorite,8,RRUFF 8,named chemical,0
+Nagelschmidtite,4,RRUFF 4,named chemical,0
+Nagyagite,8,RRUFF 8,named chemical,0
+Nahcolite,7,"RRUFF 4, ROD 3",named chemical,0
+Nakauriite,8,RRUFF 8,named chemical,0
+Nalivkinite,4,RRUFF 4,named chemical,0
+Naltrexone,1,NIST_ECSERS 1,named chemical,0
+Namansilite,4,RRUFF 4,named chemical,0
+Nambulite,4,RRUFF 4,named chemical,0
+Namibite,10,"RRUFF 8, ROD 2",named chemical,0
+Namuwite,4,RRUFF 4,named chemical,0
+Nannoniite,2,RRUFF 2,named chemical,0
+Narsarsukite,11,"RRUFF 9, ROD 2",named chemical,0
+Natanite,6,"RRUFF 4, ROD 2",named chemical,0
+Natroalunite,5,"RRUFF 4, ROD 1",named chemical,0
+Natroboltwoodite,4,RRUFF 4,named chemical,0
+Natrochalcite,4,RRUFF 4,named chemical,0
+Natrodufrenite,4,RRUFF 4,named chemical,0
+Natrojarosite,13,RRUFF 13,named chemical,0
+Natrolemoynite,4,RRUFF 4,named chemical,0
+Natrolite,64,RRUFF 64,named chemical,0
+Natromarkeyite,2,RRUFF 2,named chemical,0
+Natropalermoite,4,RRUFF 4,named chemical,0
+Natrosilite,4,RRUFF 4,named chemical,0
+Natrosulfatourea,2,RRUFF 2,named chemical,0
+Naujakasite,4,RRUFF 4,named chemical,0
+Naumannite,4,RRUFF 4,named chemical,0
+Nchwaningite,6,"RRUFF 4, ROD 2",named chemical,0
+Nealite,4,RRUFF 4,named chemical,0
+Neighborite,4,RRUFF 4,named chemical,0
+Nekoite,4,RRUFF 4,named chemical,0
+Nelenite,8,RRUFF 8,named chemical,0
+Neltnerite,4,RRUFF 4,named chemical,0
+Nenadkevichite,4,RRUFF 4,named chemical,0
+Neodymium oxide,4,ROD 4,named chemical,0
+Nepheline,29,RRUFF 29,named chemical,0
+Nepouite,4,RRUFF 4,named chemical,0
+Neptunite,8,RRUFF 8,named chemical,0
+Nesquehonite,8,RRUFF 8,named chemical,0
+Nevadaite,4,RRUFF 4,named chemical,0
+Newberyite,4,RRUFF 4,named chemical,0
+Neyite,4,RRUFF 4,named chemical,0
+Niasite,2,RRUFF 2,named chemical,0
+Nickelalumite,1,RRUFF 1,named chemical,0
+Nickelhexahydrite,1,RRUFF 1,named chemical,0
+Nickeline,8,RRUFF 8,named chemical,0
+Nickelphosphide,4,RRUFF 4,named chemical,0
+Nickelskutterudite,12,RRUFF 12,named chemical,0
+Nickeltalmessite,4,RRUFF 4,named chemical,0
+Nicotine,3,NIST_ECSERS 3,named chemical,0
+Nierite,4,RRUFF 4,named chemical,0
+Nifontovite,8,RRUFF 8,named chemical,0
+Niksergievite,2,RRUFF 2,named chemical,0
+Niobite,4,ROD 4,named chemical,0
+Niobium dioxide,4,ROD 4,named chemical,0
+Nioboaeschynite-(Ce),4,RRUFF 4,named chemical,0
+Nioboaeschynite-(Y),4,RRUFF 4,named chemical,0
+Niobophyllite,4,RRUFF 4,named chemical,0
+Niocalite,3,RRUFF 3,named chemical,0
+Nissonite,4,RRUFF 4,named chemical,0
+Nitrobarite,8,"ROD 4, RRUFF 4",named chemical,0
+Nitrocalcite,8,"ROD 4, RRUFF 4",named chemical,0
+No signal,0,our empty-holder scans (instrument background),our empty-holder scans,67
+Nobleite,4,RRUFF 4,named chemical,0
+Nontronite,6,RRUFF 6,named chemical,0
+Norbergite,5,RRUFF 5,named chemical,0
+Nordenskioldine,8,RRUFF 8,named chemical,0
+Nordite-(Ce),4,RRUFF 4,named chemical,0
+Nordite-(La),4,RRUFF 4,named chemical,0
+Nordstrandite,8,RRUFF 8,named chemical,0
+Normandite,4,RRUFF 4,named chemical,0
+Norrishite,8,RRUFF 8,named chemical,0
+Northupite,4,RRUFF 4,named chemical,0
+Nosean,4,RRUFF 4,named chemical,0
+Npiperidinylmetonitazene,3,NIST_ECSERS 3,named chemical,0
+Npyrrolidinoetonitazene,3,NIST_ECSERS 3,named chemical,0
+Nuffieldite,8,RRUFF 8,named chemical,0
+Nylon 6,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Obradovicite-KCu,8,RRUFF 8,named chemical,0
+Offretite,4,RRUFF 4,named chemical,0
+Okenite,4,RRUFF 4,named chemical,0
+Oldsite-(K),2,RRUFF 2,named chemical,0
+Oleic acid,2,RamanBioLib 2,named chemical,0
+Olenite,8,RRUFF 8,named chemical,0
+Oleylamine,1,ROD 1,named chemical,0
+Olivenite,25,RRUFF 25,named chemical,0
+Olmiite,22,RRUFF 22,named chemical,0
+Olsacherite,8,RRUFF 8,named chemical,0
+Olsenite,1,RRUFF 1,named chemical,0
+Olshanskyite,8,RRUFF 8,named chemical,0
+Omphacite,8,RRUFF 8,named chemical,0
+Ondrusite,4,RRUFF 4,named chemical,0
+Oneillite,4,RRUFF 4,named chemical,0
+Opal,52,RRUFF 52,named chemical,0
+Orickite,4,RRUFF 4,named chemical,0
+Orientite,4,RRUFF 4,named chemical,0
+Orlandiite,4,RRUFF 4,named chemical,0
+Orpiment,8,RRUFF 8,named chemical,0
+Orthoclase,42,RRUFF 42,named chemical,0
+Orthogersdorffite,4,RRUFF 4,named chemical,0
+Orthominasragrite,4,RRUFF 4,named chemical,0
+Orthoserpierite,13,RRUFF 13,named chemical,0
+Osarizawaite,12,RRUFF 12,named chemical,0
+Osmium,8,RRUFF 8,named chemical,0
+Osumilite,12,RRUFF 12,named chemical,0
+Osumilite-(Mg),8,RRUFF 8,named chemical,0
+Oswaldpeetersite,1,RRUFF 1,named chemical,0
+Otavite,5,"RRUFF 4, ROD 1",named chemical,0
+Ottensite,5,RRUFF 5,named chemical,0
+Ottoite,6,"RRUFF 4, ROD 2",named chemical,0
+Ottrelite,4,RRUFF 4,named chemical,0
+Otwayite,4,RRUFF 4,named chemical,0
+Overite,4,RRUFF 4,named chemical,0
+Owyheeite,5,RRUFF 5,named chemical,0
+Oxonickel,1,ROD 1,named chemical,0
+Oxy-dravite,4,RRUFF 4,named chemical,0
+Oxy-schorl,4,RRUFF 4,named chemical,0
+Oxyphlogopite,8,RRUFF 8,named chemical,0
+Oxyplumbopyrochlore,2,RRUFF 2,named chemical,0
+Paakkonenite,8,RRUFF 8,named chemical,0
+Pabellondepicaite,2,RRUFF 2,named chemical,0
+Pabstite,4,RRUFF 4,named chemical,0
+Pachnolite,4,RRUFF 4,named chemical,0
+Painite,16,RRUFF 16,named chemical,0
+Palenzonaite,4,RRUFF 4,named chemical,0
+Palermoite,8,RRUFF 8,named chemical,0
+Palladium,4,RRUFF 4,named chemical,0
+Palmitic acid,2,RamanBioLib 2,named chemical,0
+Palmitoleic acid,1,RamanBioLib 1,named chemical,0
+Papagoite,5,RRUFF 5,named chemical,0
+Papain,3,RamanBioLib 3,named chemical,0
+Parabutlerite,12,RRUFF 12,named chemical,0
+Paracetamol,4,RRUFF 4,named chemical,50
+Paracoquimbite,8,RRUFF 8,named chemical,0
+Paradamite,4,RRUFF 4,named chemical,0
+Parafransoletite,4,RRUFF 4,named chemical,0
+Paragonite,1,RRUFF 1,named chemical,0
+Parahopeite,4,RRUFF 4,named chemical,0
+Parakeldyshite,5,"RRUFF 4, ROD 1",named chemical,0
+Paralaurionite,9,RRUFF 9,named chemical,0
+Paralstonite,4,ROD 4,named chemical,0
+Paramontroseite,5,RRUFF 5,named chemical,0
+Parapierrotite,4,RRUFF 4,named chemical,0
+Pararaisaite,4,RRUFF 4,named chemical,0
+Pararealgar,8,RRUFF 8,named chemical,0
+Pararobertsite,4,RRUFF 4,named chemical,0
+Pararsenolamprite,4,RRUFF 4,named chemical,0
+Parascholzite,4,RRUFF 4,named chemical,0
+Parasibirskite,4,RRUFF 4,named chemical,0
+Parasymplesite,4,RRUFF 4,named chemical,0
+Paratacamite,4,RRUFF 4,named chemical,0
+Paratooite-(La),4,RRUFF 4,named chemical,0
+Parauranophane,8,RRUFF 8,named chemical,0
+Paravauxite,42,RRUFF 42,named chemical,0
+Paravinogradovite,4,RRUFF 4,named chemical,0
+Pargasite,17,RRUFF 17,named chemical,0
+Parisite-(Ce),13,RRUFF 13,named chemical,0
+Parisite-(La),4,RRUFF 4,named chemical,0
+Parkerite,4,RRUFF 4,named chemical,0
+Parsonsite,4,RRUFF 4,named chemical,0
+Partheite,1,RRUFF 1,named chemical,0
+Pascoite,4,RRUFF 4,named chemical,0
+Patronite,4,RRUFF 4,named chemical,0
+Paulingite-Ca,4,RRUFF 4,named chemical,0
+Paulingite-K,4,RRUFF 4,named chemical,0
+Paulingite-Na,1,RRUFF 1,named chemical,0
+Paulisite,2,RRUFF 2,named chemical,0
+Pavonite,4,RRUFF 4,named chemical,0
+Pearceite,9,RRUFF 9,named chemical,0
+Pectolite,36,RRUFF 36,named chemical,0
+Pellyite,4,RRUFF 4,named chemical,0
+Penfieldite,4,RRUFF 4,named chemical,0
+Penikisite,12,"RRUFF 8, ROD 4",named chemical,0
+Penkvilksite,3,RRUFF 3,named chemical,0
+Pentagonite,4,RRUFF 4,named chemical,0
+Pentahydrite,12,RRUFF 12,named chemical,0
+Pentlandite,4,RRUFF 4,named chemical,0
+Peprossiite-(Ce),4,RRUFF 4,named chemical,0
+Pepsin,3,RamanBioLib 3,named chemical,0
+Pepsinogen,3,RamanBioLib 3,named chemical,0
+Peretaite,6,"RRUFF 4, ROD 2",named chemical,0
+Perhamite,6,"RRUFF 4, ROD 2",named chemical,0
+Perite,4,RRUFF 4,named chemical,0
+Perovskite,25,RRUFF 25,named chemical,0
+Perraultite,2,ROD 2,named chemical,0
+Perroudite,4,RRUFF 4,named chemical,0
+Perryite,4,RRUFF 4,named chemical,0
+Pertlikite,6,"RRUFF 4, ROD 2",named chemical,0
+Petalite,9,RRUFF 9,named chemical,0
+Petarasite,8,RRUFF 8,named chemical,0
+Petedunnite,3,RRUFF 3,named chemical,0
+Petermegawite,4,RRUFF 4,named chemical,0
+Petersenite-(Ce),4,RRUFF 4,named chemical,0
+Petersite-(Ce),4,RRUFF 4,named chemical,0
+Petersite-(Y),1,RRUFF 1,named chemical,0
+Petterdite,4,RRUFF 4,named chemical,0
+Petzite,4,RRUFF 4,named chemical,0
+Pezzottaite,4,RRUFF 4,named chemical,0
+Pharmacoalumite,4,RRUFF 4,named chemical,0
+Pharmacolite,10,"RRUFF 8, ROD 2",named chemical,0
+Pharmacosiderite,18,"RRUFF 16, ROD 2",named chemical,0
+Phase II or wII,1,ROD 1,named chemical,0
+Phase III,1,ROD 1,named chemical,0
+Phase IV,1,ROD 1,named chemical,0
+Phenakite,39,RRUFF 39,named chemical,0
+Phenethylamine,2,"Adulterants_FT 1, Adulterants_MISA 1",named chemical,0
+Philipsbornite,12,RRUFF 12,named chemical,0
+Philipsburgite,4,RRUFF 4,named chemical,0
+Phillipsite-Ca,27,"RRUFF 25, ROD 2",named chemical,0
+Phillipsite-K,4,RRUFF 4,named chemical,0
+Phillipsite-Na,8,RRUFF 8,named chemical,0
+Phlogopite,19,RRUFF 19,named chemical,0
+Phoenicochroite,6,RRUFF 6,named chemical,0
+Phosgenite,4,RRUFF 4,named chemical,0
+Phosphoenolpyruvate,1,RamanBioLib 1,named chemical,0
+Phosphoferrite,8,RRUFF 8,named chemical,0
+Phosphohedyphane,8,RRUFF 8,named chemical,0
+Phosphophyllite,7,RRUFF 7,named chemical,0
+Phosphosiderite,12,RRUFF 12,named chemical,0
+Phosphuranylite,12,RRUFF 12,named chemical,0
+Phurcalite,5,RRUFF 5,named chemical,0
+Picaite,2,RRUFF 2,named chemical,0
+Pickeringite,4,RRUFF 4,named chemical,0
+Picropharmacolite,4,RRUFF 4,named chemical,0
+Piemontite,12,RRUFF 12,named chemical,0
+Pigeonite,4,RRUFF 4,named chemical,0
+Pinakiolite,4,RRUFF 4,named chemical,0
+Piperin,2,"Adulterants_FT 1, Adulterants_MISA 1",named chemical,0
+Pirquitasite,4,RRUFF 4,named chemical,0
+Pirssonite,4,RRUFF 4,named chemical,0
+Pitiglianoite,4,RRUFF 4,named chemical,0
+Piypite,4,RRUFF 4,named chemical,0
+Plancheite,8,RRUFF 8,named chemical,0
+Planerite,4,RRUFF 4,named chemical,0
+Plasdone K12,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Plasdone K25,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Plasdone K29 32,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Plasdone K90,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Platinum,8,RRUFF 8,named chemical,0
+Plattnerite,12,"RRUFF 8, ROD 4",named chemical,0
+Pleysteinite,2,RRUFF 2,named chemical,0
+Plombierite,4,RRUFF 4,named chemical,0
+Plumbogaidonnayite,2,RRUFF 2,named chemical,0
+Plumbogummite,12,RRUFF 12,named chemical,0
+Plumbonacrite,8,RRUFF 8,named chemical,0
+Plumbophyllite,3,RRUFF 3,named chemical,0
+Plumbotsumite,4,RRUFF 4,named chemical,0
+Pohlite,2,RRUFF 2,named chemical,0
+Poldervaartite,4,RRUFF 4,named chemical,0
+Polkanovite,4,RRUFF 4,named chemical,0
+Pollucite,10,RRUFF 10,named chemical,0
+Poly ethylene-co-vinyl acetate,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Poly vinyl alcohol 87-89pr hydrolyzed higher weight,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Poly vinyl alcohol 87-89pr hydrolyzed lower weight,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Poly vinyl alcohol 98pr hydrolyzed,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Poly vinyl alcohol 99pr hydrolyzed,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Polybasite,4,RRUFF 4,named chemical,0
+Polycaprolactone,4,"Excipients_FT-Raman 2, Excipients_LF-785 2",named chemical,0
+Polydymite,9,RRUFF 9,named chemical,0
+Polyethylene glycol 400,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Polyethylene glycol 6000,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Polyethylene oxide higher weight,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Polyethylene oxide lower weight,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Polyhalite,4,RRUFF 4,named chemical,0
+Polyhexamethylene guanidine,1,ROD 1,named chemical,0
+Polylithionite,31,RRUFF 31,named chemical,0
+Polystyrene,4,RRUFF 4,named chemical,0
+Polyvinylpyrrolidone,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Polyvinylpyrrolidone K90,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Portlandite,6,"RRUFF 4, ROD 2",named chemical,0
+Posnjakite,4,RRUFF 4,named chemical,0
+Postite,2,RRUFF 2,named chemical,0
+Potassic-arfvedsonite,4,RRUFF 4,named chemical,0
+Potassic-fluoro-pargasite,4,RRUFF 4,named chemical,0
+Potassic-fluoro-richterite,4,RRUFF 4,named chemical,0
+Potassic-magnesio-fluoro-arfvedsonite,4,RRUFF 4,named chemical,0
+Potassium carbonate,1,ROD 1,named chemical,0
+Potassium Dichromate,4,RRUFF 4,named chemical,68
+Potassium Nitrate,7,"RRUFF 4, ROD 3",named chemical,74
+Potassium permanganate,1,ROD 1,named chemical,0
+PotassiumDihydrogenPhosphate,4,RRUFF 4,named chemical,0
+Poudretteite,4,RRUFF 4,named chemical,0
+Poughite,4,RRUFF 4,named chemical,0
+Powellite,9,RRUFF 9,named chemical,0
+Prehnite,19,RRUFF 19,named chemical,0
+Preisingerite,1,RRUFF 1,named chemical,0
+Preobrazhenskite,4,RRUFF 4,named chemical,0
+Priceite,8,RRUFF 8,named chemical,0
+Priderite,8,RRUFF 8,named chemical,0
+Prismatine,2,RRUFF 2,named chemical,0
+Probertite,5,RRUFF 5,named chemical,0
+Procaine,3,NIST_ECSERS 3,named chemical,0
+Propyl acetate,107,API_figshare 107,named chemical,0
+Prosopite,8,RRUFF 8,named chemical,0
+Proto-ferro-anthophyllite,5,RRUFF 5,named chemical,0
+Proto-ferro-suenoite,4,RRUFF 4,named chemical,0
+Protochabourneite,4,RRUFF 4,named chemical,0
+Protoenstatite,1,ROD 1,named chemical,0
+Proustite,4,RRUFF 4,named chemical,0
+Pseudoboleite,8,RRUFF 8,named chemical,0
+Pseudobrookite,12,RRUFF 12,named chemical,0
+Pseudograndreefite,4,RRUFF 4,named chemical,0
+Pseudolaueite,4,RRUFF 4,named chemical,0
+Pseudomalachite,13,RRUFF 13,named chemical,0
+Pseudomarkeyite,2,RRUFF 2,named chemical,0
+Pseudomeisserite-(NH4),2,RRUFF 2,named chemical,0
+Pseudowollastonite,8,RRUFF 8,named chemical,0
+Pucherite,8,RRUFF 8,named chemical,0
+Pumpellyite-(Al),4,RRUFF 4,named chemical,0
+Pumpellyite-(Mg),8,RRUFF 8,named chemical,0
+Puschridgeite,3,RRUFF 3,named chemical,0
+Pyracmonite,4,RRUFF 4,named chemical,0
+Pyrargyrite,7,RRUFF 7,named chemical,0
+Pyrimethamine,6,RRUFF 6,named chemical,0
+Pyrite,38,"RRUFF 33, ROD 5",named chemical,0
+Pyroaurite,8,RRUFF 8,named chemical,0
+Pyrobelonite,8,RRUFF 8,named chemical,0
+Pyrochlore,19,RRUFF 19,named chemical,0
+Pyrochroite,4,RRUFF 4,named chemical,0
+Pyrolusite,12,RRUFF 12,named chemical,0
+Pyromorphite,50,RRUFF 50,named chemical,0
+Pyrope,90,"RRUFF 88, ROD 2",named chemical,0
+Pyrophanite,4,RRUFF 4,named chemical,0
+Pyrophyllite,8,RRUFF 8,named chemical,0
+Pyrosmalite-(Fe),22,"RRUFF 21, ROD 1",named chemical,0
+Pyrosmalite-(Mn),4,RRUFF 4,named chemical,0
+Pyroxene,4,RRUFF 4,named chemical,0
+Pyroxferroite,8,RRUFF 8,named chemical,0
+Pyroxmangite,14,RRUFF 14,named chemical,0
+Pyrrhotite,8,RRUFF 8,named chemical,0
+Pyruvate,1,RamanBioLib 1,named chemical,0
+Qilianshanite,4,RRUFF 4,named chemical,0
+Quadridavyne,4,RRUFF 4,named chemical,0
+Quartz,71,"RRUFF 70, ROD 1",named chemical,0
+Quartz low,1,ROD 1,named chemical,0
+Quenselite,8,RRUFF 8,named chemical,0
+Quinine,3,NIST_ECSERS 3,named chemical,0
+Quintinite,4,RRUFF 4,named chemical,0
+Radhakrishnaite,4,RRUFF 4,named chemical,0
+Raguinite,4,RRUFF 4,named chemical,0
+Raite,4,RRUFF 4,named chemical,0
+Rajite,4,RRUFF 4,named chemical,0
+Ramdohrite,8,RRUFF 8,named chemical,0
+Rammelsbergite,4,RRUFF 4,named chemical,0
+Ramsbeckite,4,RRUFF 4,named chemical,0
+Ramsdellite,4,RRUFF 4,named chemical,0
+Rankinite,4,RRUFF 4,named chemical,0
+Rapidcreekite,4,RRUFF 4,named chemical,0
+Raslakite,4,RRUFF 4,named chemical,0
+Rasmussenite,2,RRUFF 2,named chemical,0
+Raspite,7,RRUFF 7,named chemical,0
+Rasvumite,5,RRUFF 5,named chemical,0
+Rathite,4,RRUFF 4,named chemical,0
+Raydemarkite,4,RRUFF 4,named chemical,0
+Raygrantite,4,RRUFF 4,named chemical,0
+Realgar,12,RRUFF 12,named chemical,0
+Reddingite,4,RRUFF 4,named chemical,0
+Redledgeite,4,RRUFF 4,named chemical,0
+Redmondite,3,RRUFF 3,named chemical,0
+Reedmergnerite,4,RRUFF 4,named chemical,0
+Reevesite,4,RRUFF 4,named chemical,0
+Refikite,6,RRUFF 6,named chemical,0
+Regerite,2,RRUFF 2,named chemical,0
+Reichenbachite,6,RRUFF 6,named chemical,0
+Reinerite,4,RRUFF 4,named chemical,0
+Reinhardbraunsite,4,RRUFF 4,named chemical,0
+Relianceite-(K),2,RRUFF 2,named chemical,0
+Remondite-(Ce),4,RRUFF 4,named chemical,0
+Renierite,9,RRUFF 9,named chemical,0
+Retgersite,16,RRUFF 16,named chemical,0
+Rewitzerite,2,RRUFF 2,named chemical,0
+Reyerite,8,RRUFF 8,named chemical,0
+Rheniite,1,RRUFF 1,named chemical,0
+Rhodarsenide,4,RRUFF 4,named chemical,0
+Rhodizite,12,RRUFF 12,named chemical,0
+Rhodochrosite,47,RRUFF 47,named chemical,0
+Rhodonite,75,RRUFF 75,named chemical,0
+Rhodostannite,5,"RRUFF 4, ROD 1",named chemical,0
+Rhomboclase,4,RRUFF 4,named chemical,0
+Rhonite,4,RRUFF 4,named chemical,0
+Ribbeite,8,RRUFF 8,named chemical,0
+Riboﬂavin,1,RamanBioLib 1,named chemical,0
+Richelsdorfite,4,RRUFF 4,named chemical,0
+Richetite,4,RRUFF 4,named chemical,0
+Richterite,16,RRUFF 16,named chemical,0
+Rickardite,4,RRUFF 4,named chemical,0
+Rickturnerite,4,RRUFF 4,named chemical,0
+Riebeckite,28,RRUFF 28,named chemical,0
+Rietveldite,2,RRUFF 2,named chemical,0
+Ringwoodite,8,RRUFF 8,named chemical,0
+Rinkite-(Ce),5,RRUFF 5,named chemical,0
+Rinneite,1,RRUFF 1,named chemical,0
+Riosecoite,2,RRUFF 2,named chemical,0
+Robertsite,8,RRUFF 8,named chemical,0
+Robinsonite,4,RRUFF 4,named chemical,0
+Rockbridgeite,8,RRUFF 8,named chemical,0
+Rodalquilarite,8,RRUFF 8,named chemical,0
+Roeblingite,8,RRUFF 8,named chemical,0
+Roedderite,4,RRUFF 4,named chemical,0
+Romanechite,4,RRUFF 4,named chemical,0
+Romarchite,4,RRUFF 4,named chemical,0
+Romeite,8,RRUFF 8,named chemical,0
+Romerite,8,RRUFF 8,named chemical,0
+Rongibbsite,4,RRUFF 4,named chemical,0
+Rooseveltite,1,RRUFF 1,named chemical,0
+Rosasite,16,"RRUFF 14, ROD 2",named chemical,0
+Roscherite,8,RRUFF 8,named chemical,0
+Roselite,8,RRUFF 8,named chemical,0
+Rosemaryite,4,RRUFF 4,named chemical,0
+Rosiaite,4,RRUFF 4,named chemical,0
+Rossmanite,8,RRUFF 8,named chemical,0
+Rostite,4,RRUFF 4,named chemical,0
+Rouaite,4,RRUFF 4,named chemical,0
+Roubaultite,4,RRUFF 4,named chemical,0
+Roweite,4,RRUFF 4,named chemical,0
+Roxbyite,4,RRUFF 4,named chemical,0
+Rruffite,8,RRUFF 8,named chemical,0
+Rubicline,4,RRUFF 4,named chemical,0
+Rubinite,1,RRUFF 1,named chemical,0
+Rudenkoite,3,RRUFF 3,named chemical,0
+Rudlingerite,2,RRUFF 2,named chemical,0
+Ruifrancoite,4,RRUFF 4,named chemical,0
+Ruitenbergite,4,RRUFF 4,named chemical,0
+Ruizite,12,RRUFF 12,named chemical,0
+Russellite,4,RRUFF 4,named chemical,0
+Rutherfordine,16,RRUFF 16,named chemical,0
+Rutile,61,"RRUFF 58, ROD 3",named chemical,0
+Rynersonite,8,RRUFF 8,named chemical,0
+Sabinaite,4,RRUFF 4,named chemical,0
+Sabugalite,4,RRUFF 4,named chemical,0
+Sadanagaite,4,RRUFF 4,named chemical,0
+Safflorite,8,RRUFF 8,named chemical,0
+Sahamalite-(Ce),3,RRUFF 3,named chemical,0
+Sahlinite,4,RRUFF 4,named chemical,0
+Sainfeldite,4,RRUFF 4,named chemical,0
+Sakhaite,8,RRUFF 8,named chemical,0
+Salammoniac,8,RRUFF 8,named chemical,0
+Saleeite,4,RRUFF 4,named chemical,0
+Salesite,5,RRUFF 5,named chemical,0
+Saltonseaite,6,"RRUFF 4, ROD 2",named chemical,0
+Samarium (III) oxide,3,ROD 3,named chemical,0
+Samarskite-(Y),4,RRUFF 4,named chemical,0
+Sampleite,12,RRUFF 12,named chemical,0
+Samsonite,4,RRUFF 4,named chemical,0
+Samuelsonite,4,RRUFF 4,named chemical,0
+Sanbornite,21,RRUFF 21,named chemical,0
+Saneroite,4,RRUFF 4,named chemical,0
+Sanidine,4,RRUFF 4,named chemical,0
+Santaclaraite,4,RRUFF 4,named chemical,0
+Santafeite,4,RRUFF 4,named chemical,0
+Sapphirine,16,RRUFF 16,named chemical,0
+Sarabauite,4,RRUFF 4,named chemical,0
+Sarcolite,3,RRUFF 3,named chemical,0
+Sarcopside,4,RRUFF 4,named chemical,0
+Sarkinite,4,RRUFF 4,named chemical,0
+Sarrochite,2,RRUFF 2,named chemical,0
+Sartorite,2,RRUFF 2,named chemical,0
+Sassolite,8,RRUFF 8,named chemical,0
+Satterlyite,4,RRUFF 4,named chemical,0
+Sazhinite-(La),3,RRUFF 3,named chemical,0
+Scainiite,4,RRUFF 4,named chemical,0
+Scandia,3,ROD 3,named chemical,0
+Scawtite,4,RRUFF 4,named chemical,0
+Scenicite,2,RRUFF 2,named chemical,0
+Schafarzikite,4,RRUFF 4,named chemical,0
+Schaurteite,8,RRUFF 8,named chemical,0
+Scheelite,36,"RRUFF 34, ROD 2",named chemical,0
+Schiavinatoite,4,RRUFF 4,named chemical,0
+Schieffelinite,4,RRUFF 4,named chemical,0
+Schindlerite,1,RRUFF 1,named chemical,0
+Schizolite,4,RRUFF 4,named chemical,0
+Schmiederite,4,RRUFF 4,named chemical,0
+Schmitterite,4,RRUFF 4,named chemical,0
+Schneiderhohnite,8,RRUFF 8,named chemical,0
+Schoepite,8,RRUFF 8,named chemical,0
+Scholzite,21,RRUFF 21,named chemical,0
+Schorl,6,RRUFF 6,named chemical,0
+Schorlomite,12,RRUFF 12,named chemical,0
+Schreibersite,4,RRUFF 4,named chemical,0
+Schrockingerite,8,RRUFF 8,named chemical,0
+Schuetteite,4,RRUFF 4,named chemical,0
+Schuilingite-(Nd),4,RRUFF 4,named chemical,0
+Schulenbergite,4,RRUFF 4,named chemical,0
+Schultenite,4,RRUFF 4,named chemical,0
+Schumacherite,4,RRUFF 4,named chemical,0
+Schwartzembergite,8,RRUFF 8,named chemical,0
+Schwertmannite,1,RRUFF 1,named chemical,0
+Scolecite,41,RRUFF 41,named chemical,0
+Scorodite,5,RRUFF 5,named chemical,0
+Scorzalite,4,RRUFF 4,named chemical,0
+Scotlandite,8,RRUFF 8,named chemical,0
+Scottyite,16,RRUFF 16,named chemical,0
+Scrutinyite,4,RRUFF 4,named chemical,0
+Seaborgite,2,RRUFF 2,named chemical,0
+Searlesite,4,RRUFF 4,named chemical,0
+Seeligerite,4,RRUFF 4,named chemical,0
+Segelerite,6,"RRUFF 4, ROD 2",named chemical,0
+Segerstromite,4,RRUFF 4,named chemical,0
+Segnitite,4,RRUFF 4,named chemical,0
+Seidozerite,4,RRUFF 4,named chemical,0
+Sekaninaite,4,RRUFF 4,named chemical,0
+Selenium,8,RRUFF 8,named chemical,0
+Seligmannite,8,RRUFF 8,named chemical,0
+Semseyite,4,RRUFF 4,named chemical,0
+Senaite,4,RRUFF 4,named chemical,0
+Senandorite,12,RRUFF 12,named chemical,0
+Senarmontite,9,RRUFF 9,named chemical,0
+Senegalite,16,RRUFF 16,named chemical,0
+Sengierite,8,RRUFF 8,named chemical,0
+Sepiolite,3,RRUFF 3,named chemical,0
+Serandite,34,RRUFF 34,named chemical,0
+Serendibite,12,RRUFF 12,named chemical,0
+Serpierite,4,RRUFF 4,named chemical,0
+Serrabrancaite,4,RRUFF 4,named chemical,0
+Sewardite,8,RRUFF 8,named chemical,0
+Shandite,4,RRUFF 4,named chemical,0
+Shannonite,4,RRUFF 4,named chemical,0
+Shattuckite,10,RRUFF 10,named chemical,0
+Shcherbakovite,4,RRUFF 4,named chemical,0
+Shcherbianite,4,ROD 4,named chemical,0
+Shenganfuite,2,RRUFF 2,named chemical,0
+Shibkovite,4,RRUFF 4,named chemical,0
+Shigaite,4,RRUFF 4,named chemical,0
+Shilovite,4,RRUFF 4,named chemical,0
+Shiranuiite,3,RRUFF 3,named chemical,0
+Shirozulite,4,RRUFF 4,named chemical,0
+Shkatulkalite,4,RRUFF 4,named chemical,0
+Shomiokite-(Y),3,RRUFF 3,named chemical,0
+Shortite,33,RRUFF 33,named chemical,0
+Shuiskite-(Mg),4,RRUFF 4,named chemical,0
+Si3N4-beta,4,RRUFF 4,named chemical,0
+Siderazot,1,RRUFF 1,named chemical,0
+Siderite,26,"RRUFF 24, ROD 2",named chemical,0
+Sidwillite,8,RRUFF 8,named chemical,0
+Siegenite,13,RRUFF 13,named chemical,0
+Sieleckiite,4,RRUFF 4,named chemical,0
+Sigloite,4,RRUFF 4,named chemical,0
+Sildenafil citrate,2,"Adulterants_FT 1, Adulterants_MISA 1",named chemical,0
+Silicon,9,RRUFF 9,named chemical,0
+Siligiite,2,RRUFF 2,named chemical,0
+Sillimanite,20,RRUFF 20,named chemical,0
+Silver,12,RRUFF 12,named chemical,0
+Simmonsite,4,RRUFF 4,named chemical,0
+Simonellite,4,RRUFF 4,named chemical,0
+Simonkolleite,8,RRUFF 8,named chemical,0
+Simplotite,4,RRUFF 4,named chemical,0
+Simpsonite,8,RRUFF 8,named chemical,0
+Sincosite,12,RRUFF 12,named chemical,0
+Sinhalite,12,RRUFF 12,named chemical,0
+Sinkankasite,4,RRUFF 4,named chemical,0
+Sinoite,1,RRUFF 1,named chemical,0
+Skachaite,1,RRUFF 1,named chemical,0
+Sklodowskite,4,RRUFF 4,named chemical,0
+Skorpionite,4,RRUFF 4,named chemical,0
+Skutterudite,12,RRUFF 12,named chemical,0
+Slavikite,4,RRUFF 4,named chemical,0
+Smithite,4,RRUFF 4,named chemical,0
+Smithsonite,18,RRUFF 18,named chemical,0
+Sodalite,58,RRUFF 58,named chemical,0
+Soddyite,8,RRUFF 8,named chemical,0
+Sodium acetate,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Sodium benzoate,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Sodium bicarbonate,4,"Excipients_FT-Raman 2, Excipients_LF-785 2",named chemical,0
+Sodium borohydride,4,ROD 4,named chemical,0
+Sodium dodecyl sulfate,4,"Excipients_FT-Raman 2, Excipients_LF-785 2",named chemical,0
+Sodium iodide,1,ROD 1,named chemical,0
+Sodium Nitrate,13,"RRUFF 9, ROD 4",named chemical,88
+Sodium nitrate(III),4,ROD 4,named chemical,0
+Sodium titanosilicate hydrate,1,ROD 1,named chemical,0
+Sofiite,3,RRUFF 3,named chemical,0
+Sogdianite,4,RRUFF 4,named chemical,0
+Sohngeite,4,RRUFF 4,named chemical,0
+Soluplus,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+SON68 Borosilicate glass,1,ROD 1,named chemical,0
+Sonolite,4,RRUFF 4,named chemical,0
+Sonoraite,4,RRUFF 4,named chemical,0
+Sorensenite,3,RRUFF 3,named chemical,0
+Spangolite,8,RRUFF 8,named chemical,0
+Spencerite,4,RRUFF 4,named chemical,0
+Sperlingite,2,RRUFF 2,named chemical,0
+Sperrylite,4,RRUFF 4,named chemical,0
+Spertiniite,4,RRUFF 4,named chemical,0
+Spessartine,46,RRUFF 46,named chemical,0
+Sphaerobismoite,4,ROD 4,named chemical,0
+Sphalerite,52,RRUFF 52,named chemical,0
+Spherocobaltite,8,RRUFF 8,named chemical,0
+Sphingomyelin,1,RamanBioLib 1,named chemical,0
+Spinel,66,RRUFF 66,named chemical,0
+Spiroffite,4,RRUFF 4,named chemical,0
+Spodumene,16,RRUFF 16,named chemical,0
+Spurrite,8,RRUFF 8,named chemical,0
+Srebrodolskite,4,RRUFF 4,named chemical,0
+Stanevansite,4,RRUFF 4,named chemical,0
+Stankeithite,1,RRUFF 1,named chemical,0
+Stannite,5,RRUFF 5,named chemical,0
+Starch,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Starkeyite,8,RRUFF 8,named chemical,0
+Staurolite,21,RRUFF 21,named chemical,0
+Steacyite,9,"RRUFF 8, ROD 1",named chemical,0
+Stearic acid,2,RamanBioLib 2,named chemical,0
+Steenstrupine-(Ce),4,RRUFF 4,named chemical,0
+Steiningerite,4,RRUFF 4,named chemical,0
+Steklite,1,ROD 1,named chemical,0
+Stellerite,30,RRUFF 30,named chemical,0
+Stenhuggarite,4,RRUFF 4,named chemical,0
+Stephanite,39,RRUFF 39,named chemical,0
+Sternbergite,4,RRUFF 4,named chemical,0
+Stevensite,4,RRUFF 4,named chemical,0
+Stewartite,4,RRUFF 4,named chemical,0
+Stibarsen,8,RRUFF 8,named chemical,0
+Stibiotantalite,9,RRUFF 9,named chemical,0
+Stibivanite,4,RRUFF 4,named chemical,0
+Stibnite,62,RRUFF 62,named chemical,0
+Stichtite,14,"RRUFF 12, ROD 2",named chemical,0
+Stilbite-Ca,26,RRUFF 26,named chemical,0
+Stillwellite-(Ce),7,RRUFF 7,named chemical,0
+Stilpnomelane,12,RRUFF 12,named chemical,0
+Stishovite,8,RRUFF 8,named chemical,0
+Stokesite,4,RRUFF 4,named chemical,0
+Stolzite,14,"RRUFF 12, ROD 2",named chemical,0
+Stottite,4,RRUFF 4,named chemical,0
+Straczekite,1,RRUFF 1,named chemical,0
+Strakhovite,4,RRUFF 4,named chemical,0
+Strashimirite,8,RRUFF 8,named chemical,0
+Strelkinite,4,RRUFF 4,named chemical,0
+Strengite,9,RRUFF 9,named chemical,0
+Stringhamite,8,RRUFF 8,named chemical,0
+Stromeyerite,8,RRUFF 8,named chemical,0
+Strontianite,25,RRUFF 25,named chemical,0
+Strontiodresserite,4,RRUFF 4,named chemical,0
+Strontioginorite,4,RRUFF 4,named chemical,0
+Strontiohurlbutite,2,RRUFF 2,named chemical,0
+Strontiojoaquinite,7,RRUFF 7,named chemical,0
+Strontioruizite,4,RRUFF 4,named chemical,0
+Strontium Nitrate,4,ROD 4,named chemical,0
+Strunzite,4,RRUFF 4,named chemical,0
+Struvite,8,RRUFF 8,named chemical,0
+Stutzite,8,RRUFF 8,named chemical,0
+Succinic acid,1,RamanBioLib 1,named chemical,0
+Sucrose,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Suenoite,2,RRUFF 2,named chemical,0
+Sufentanil,5,NIST_ECSERS 5,named chemical,0
+Sugarwhiteite,1,RRUFF 1,named chemical,0
+Sugilite,8,RRUFF 8,named chemical,0
+Sulfadoxine,6,RRUFF 6,named chemical,0
+Sulfatoredmondite,2,RRUFF 2,named chemical,0
+Sulfoborite,4,RRUFF 4,named chemical,0
+Sulphohalite,4,RRUFF 4,named chemical,0
+Sulphur,36,RRUFF 36,named chemical,0
+Sulvanite,4,RRUFF 4,named chemical,0
+Suolunite,4,RRUFF 4,named chemical,0
+Superoxide dismutases,3,RamanBioLib 3,named chemical,0
+Suredaite,8,RRUFF 8,named chemical,0
+Surite,8,RRUFF 8,named chemical,0
+Sursassite,4,RRUFF 4,named chemical,0
+Susannite,4,RRUFF 4,named chemical,0
+Sussexite,4,RRUFF 4,named chemical,0
+Suzukiite,4,RRUFF 4,named chemical,0
+Svabite,4,RRUFF 4,named chemical,0
+Svanbergite,8,RRUFF 8,named chemical,0
+Swedenborgite,4,RRUFF 4,named chemical,0
+Swinefordite,4,RRUFF 4,named chemical,0
+Sylvanite,4,RRUFF 4,named chemical,0
+Sylvite,4,RRUFF 4,named chemical,0
+Symplesite,8,RRUFF 8,named chemical,0
+Synadelphite,4,RRUFF 4,named chemical,0
+Synchysite-(Ce),8,RRUFF 8,named chemical,0
+Synchysite-(Y),4,RRUFF 4,named chemical,0
+Synephrine,2,"Adulterants_FT 1, Adulterants_MISA 1",named chemical,0
+Syngenite,4,RRUFF 4,named chemical,0
+Szaibelyite,13,RRUFF 13,named chemical,0
+Szenicsite,9,RRUFF 9,named chemical,0
+Szomolnokite,4,RRUFF 4,named chemical,0
+T-rna,1,RamanBioLib 1,named chemical,0
+Tadzhikite-(Ce),2,RRUFF 2,named chemical,0
+Tainiolite,4,RRUFF 4,named chemical,0
+Taipingite-(CeCa),2,RRUFF 2,named chemical,0
+Takedaite,4,RRUFF 4,named chemical,0
+Takeuchiite,4,RRUFF 4,named chemical,0
+Talc,40,"RRUFF 38, Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Talmessite,12,RRUFF 12,named chemical,0
+Talnakhite,4,RRUFF 4,named chemical,0
+Tamarugite,4,RRUFF 4,named chemical,0
+Taneyamalite,4,RRUFF 4,named chemical,0
+Tangeite,4,RRUFF 4,named chemical,0
+Taniajacoite,4,RRUFF 4,named chemical,0
+Tantalite,4,ROD 4,named chemical,0
+Tantalite-(Fe),4,RRUFF 4,named chemical,0
+Tantalite-(Mn),12,RRUFF 12,named chemical,0
+Tapiaite,4,RRUFF 4,named chemical,0
+Tapiolite-(Fe),9,RRUFF 9,named chemical,0
+Taramellite,8,RRUFF 8,named chemical,0
+Taramite,8,RRUFF 8,named chemical,0
+Tarbuttite,4,RRUFF 4,named chemical,0
+Tausonite,6,RRUFF 6,named chemical,0
+Tavorite,8,RRUFF 8,named chemical,0
+Tazzoliite,1,RRUFF 1,named chemical,0
+Teallite,8,RRUFF 8,named chemical,0
+Teineite,4,RRUFF 4,named chemical,0
+Telluric acid dihydrate,1,ROD 1,named chemical,0
+Tellurite,9,RRUFF 9,named chemical,0
+Tellurium,8,RRUFF 8,named chemical,0
+Tellurobismuthite,8,RRUFF 8,named chemical,0
+Temazepam,3,NIST_ECSERS 3,named chemical,0
+Tengerite-(Y),2,RRUFF 2,named chemical,0
+Tennantite-(Fe),4,RRUFF 4,named chemical,0
+Tennantite-(Ni),2,RRUFF 2,named chemical,0
+Tennantite-(Zn),12,RRUFF 12,named chemical,0
+Tenorite,8,RRUFF 8,named chemical,0
+Tephroite,15,RRUFF 15,named chemical,0
+Terlinguacreekite,4,RRUFF 4,named chemical,0
+Terlinguaite,8,RRUFF 8,named chemical,0
+Ternesite,4,RRUFF 4,named chemical,0
+Terrywallaceite,4,RRUFF 4,named chemical,0
+Tert-butanol,113,API_figshare 113,named chemical,0
+Tert-butyl methyl ether,117,API_figshare 117,named chemical,0
+Tetracalcium magnesium tetrairon(III) hexakis-phosphate tetrahydroxide dodecahydrate,1,ROD 1,named chemical,0
+Tetradymite,8,RRUFF 8,named chemical,0
+Tetrahedrite-(Ni),2,RRUFF 2,named chemical,0
+Tetrahedrite-(Zn),16,RRUFF 16,named chemical,0
+Tetrahydrofuran,100,API_figshare 100,named chemical,0
+Tetrawickmanite,8,RRUFF 8,named chemical,0
+Thallium(I) bromide,2,ROD 2,named chemical,0
+Thallium(I) chloride,2,ROD 2,named chemical,0
+Thaumasite,8,RRUFF 8,named chemical,0
+Thaumatin,3,RamanBioLib 3,named chemical,0
+Theisite,2,RRUFF 2,named chemical,0
+Thenardite,14,"RRUFF 10, ROD 4",named chemical,0
+Theophrastite,4,RRUFF 4,named chemical,0
+Thiosildenafil,2,"Adulterants_FT 1, Adulterants_MISA 1",named chemical,0
+Thomasclarkite-(Y),4,RRUFF 4,named chemical,0
+Thometzekite,8,RRUFF 8,named chemical,0
+Thomsenolite,5,RRUFF 5,named chemical,0
+Thomsonite-Ca,33,RRUFF 33,named chemical,0
+Thorianite,8,RRUFF 8,named chemical,0
+Thorite,4,RRUFF 4,named chemical,0
+Thorneite,3,RRUFF 3,named chemical,0
+Thortveitite,8,RRUFF 8,named chemical,0
+Thymine,1,RamanBioLib 1,named chemical,0
+Tiemannite,8,RRUFF 8,named chemical,0
+Tilasite,7,RRUFF 7,named chemical,0
+Tilleyite,20,RRUFF 20,named chemical,0
+Tin,4,RRUFF 4,named chemical,0
+Tinaksite,4,RRUFF 4,named chemical,0
+Tincalconite,4,RRUFF 4,named chemical,0
+Tinsleyite,4,RRUFF 4,named chemical,0
+Tinticite,5,RRUFF 5,named chemical,0
+Tintinaite,8,RRUFF 8,named chemical,0
+Tinzenite,9,RRUFF 9,named chemical,0
+Tiptopite,7,"RRUFF 4, ROD 3",named chemical,0
+Tiragalloite,4,RRUFF 4,named chemical,0
+Tistarite,2,RRUFF 2,named chemical,0
+Titanite,98,RRUFF 98,named chemical,0
+Titanium dioxide anatase,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Titanowodginite,4,RRUFF 4,named chemical,0
+Titantaramellite,8,RRUFF 8,named chemical,0
+Tlapallite,7,RRUFF 7,named chemical,0
+Tobermorite,5,"RRUFF 4, ROD 1",named chemical,0
+Tochilinite,4,RRUFF 4,named chemical,0
+Tocornalite,4,RRUFF 4,named chemical,0
+Todorokite,4,RRUFF 4,named chemical,0
+Tokkoite,4,RRUFF 4,named chemical,0
+Tolovkite,4,RRUFF 4,named chemical,0
+Toluene,127,API_figshare 127,named chemical,0
+Tombstoneite,2,RRUFF 2,named chemical,0
+Tomcampbellite,2,RRUFF 2,named chemical,0
+Tomichite,8,RRUFF 8,named chemical,0
+Topaz,67,RRUFF 67,named chemical,0
+Tourmaline,24,RRUFF 24,named chemical,0
+Tragacanth,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Traskite,4,RRUFF 4,named chemical,0
+Trattnerite,4,RRUFF 4,named chemical,0
+Trechmannite,4,RRUFF 4,named chemical,0
+Trehalose dihydrate,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Trembathite,4,RRUFF 4,named chemical,0
+Tremolite,80,RRUFF 80,named chemical,0
+Trevorite,8,RRUFF 8,named chemical,0
+Tri-11-eicosenoin,1,RamanBioLib 1,named chemical,0
+Triacetin,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Triarachidin,1,RamanBioLib 1,named chemical,0
+Tribehenin,1,RamanBioLib 1,named chemical,0
+Triberyllium dialuminium catena-silicate,14,ROD 14,named chemical,0
+Tricalcium phosphate,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Tricaprin,1,RamanBioLib 1,named chemical,0
+Tricaproin,1,RamanBioLib 1,named chemical,0
+Tricaprylin,1,RamanBioLib 1,named chemical,0
+Tridymite,16,RRUFF 16,named chemical,0
+Tridymite MC,1,ROD 1,named chemical,0
+Tridymite MC synthetic,1,ROD 1,named chemical,0
+Tridymite MX-1,1,ROD 1,named chemical,0
+Tridymite PO-10,2,ROD 2,named chemical,0
+Trielaidin,1,RamanBioLib 1,named chemical,0
+Trierucin,1,RamanBioLib 1,named chemical,0
+Trigonite,4,RRUFF 4,named chemical,0
+Trilaurin,1,RamanBioLib 1,named chemical,0
+Trilinolein,2,RamanBioLib 2,named chemical,0
+Trilinolenin,2,RamanBioLib 2,named chemical,0
+Trilithionite,48,RRUFF 48,named chemical,0
+Trimyristin,1,RamanBioLib 1,named chemical,0
+Trinitite,4,RRUFF 4,named chemical,0
+Triolein,2,RamanBioLib 2,named chemical,0
+Triosephosphate isomerase,3,RamanBioLib 3,named chemical,0
+Tripalmitin,1,RamanBioLib 1,named chemical,0
+Tripalmitolein,1,RamanBioLib 1,named chemical,0
+Tripetroselinin,1,RamanBioLib 1,named chemical,0
+Triphylite,25,RRUFF 25,named chemical,0
+Triplite,42,RRUFF 42,named chemical,0
+Triploidite,1,RRUFF 1,named chemical,0
+Tripuhyite,4,RRUFF 4,named chemical,0
+TRISODIUM PHOSPHATE,1,ROD 1,named chemical,0
+Tristearin,1,RamanBioLib 1,named chemical,0
+Tritomite-(Ce),5,RRUFF 5,named chemical,0
+Troilite,8,RRUFF 8,named chemical,0
+Trolleite,8,RRUFF 8,named chemical,0
+Trona,10,RRUFF 10,named chemical,0
+Trypsin,3,RamanBioLib 3,named chemical,0
+Trypsin inhibitor,3,RamanBioLib 3,named chemical,0
+Trypsinogen,3,RamanBioLib 3,named chemical,0
+Tsaregorodtsevite,8,RRUFF 8,named chemical,0
+Tschermigite,6,"RRUFF 5, ROD 1",named chemical,0
+Tschernichite,4,RRUFF 4,named chemical,0
+Tsepinite-Ca,4,RRUFF 4,named chemical,0
+Tsepinite-K,4,RRUFF 4,named chemical,0
+Tsepinite-Na,4,RRUFF 4,named chemical,0
+Tsumcorite,12,RRUFF 12,named chemical,0
+Tsumebite,7,RRUFF 7,named chemical,0
+Tsumgallite,4,RRUFF 4,named chemical,0
+Tsumoite,4,RRUFF 4,named chemical,0
+Tubulin,1,RamanBioLib 1,named chemical,0
+Tugarinovite,4,RRUFF 4,named chemical,0
+Tugtupite,9,RRUFF 9,named chemical,0
+Tuite,4,RRUFF 4,named chemical,0
+Tumchaite,3,RRUFF 3,named chemical,0
+Tundrite-(Ce),12,RRUFF 12,named chemical,0
+Tundrite-(Nd),4,RRUFF 4,named chemical,0
+Tunellite,9,RRUFF 9,named chemical,0
+Tungsten dioxide,3,ROD 3,named chemical,0
+Tungstenite,4,RRUFF 4,named chemical,0
+Tungstite,4,RRUFF 4,named chemical,0
+Tungusite,4,RRUFF 4,named chemical,0
+Tunisite,4,RRUFF 4,named chemical,0
+Tuperssuatsiaite,3,RRUFF 3,named chemical,0
+Turkestanite,4,RRUFF 4,named chemical,0
+Turneaureite,4,RRUFF 4,named chemical,0
+Turquoise,10,RRUFF 10,named chemical,0
+Turtmannite,4,RRUFF 4,named chemical,0
+Tuscanite,4,RRUFF 4,named chemical,0
+Tuzlaite,4,RRUFF 4,named chemical,0
+Tvalchrelidzeite,4,RRUFF 4,named chemical,0
+Tveitite-(Y),4,RRUFF 4,named chemical,0
+Tweddillite,4,RRUFF 4,named chemical,0
+Tychite,8,RRUFF 8,named chemical,0
+Tyrolite,13,RRUFF 13,named chemical,0
+Tyrrellite,4,RRUFF 4,named chemical,0
+Tyuyamunite,8,RRUFF 8,named chemical,0
+Ubiquitin,3,RamanBioLib 3,named chemical,0
+Uchucchacuaite,10,"RRUFF 8, ROD 2",named chemical,0
+Ulexite,9,RRUFF 9,named chemical,0
+Ullmannite,5,RRUFF 5,named chemical,0
+Ulrichite,4,RRUFF 4,named chemical,0
+Umangite,4,RRUFF 4,named chemical,0
+Umohoite,4,RRUFF 4,named chemical,0
+Unknown,7,RRUFF 7,named chemical,0
+Uracil,1,RamanBioLib 1,named chemical,0
+Uralborite,4,RRUFF 4,named chemical,0
+Uralolite,4,RRUFF 4,named chemical,0
+Uramarsite,4,RRUFF 4,named chemical,0
+Uraninite,4,RRUFF 4,named chemical,0
+Uranoclite,4,RRUFF 4,named chemical,0
+Uranophane,13,RRUFF 13,named chemical,0
+Uranopilite,4,RRUFF 4,named chemical,0
+Uroxite,2,RRUFF 2,named chemical,0
+Urusovite,4,RRUFF 4,named chemical,0
+Ushkovite,4,RRUFF 4,named chemical,0
+Ussingite,4,RRUFF 4,named chemical,0
+Utahite,4,RRUFF 4,named chemical,0
+Uvarovite,15,RRUFF 15,named chemical,0
+Uzonite,4,RRUFF 4,named chemical,0
+Vaccenic acid,1,RamanBioLib 1,named chemical,0
+Vaesite,3,RRUFF 3,named chemical,0
+Valentinite,16,"RRUFF 13, ROD 3",named chemical,0
+Valeryl fentanyl,1,NIST_ECSERS 1,named chemical,0
+Valleriite,8,RRUFF 8,named chemical,0
+Vanadinite,30,RRUFF 30,named chemical,0
+Vanadiocarpholite,4,RRUFF 4,named chemical,0
+Vanadium (IV) oxide,1,ROD 1,named chemical,0
+Vanalite,4,RRUFF 4,named chemical,0
+Vandenbrandeite,8,RRUFF 8,named chemical,0
+Vandendriesscheite,4,RRUFF 4,named chemical,0
+Vandermeerscheite,2,RRUFF 2,named chemical,0
+Vantasselite,1,RRUFF 1,named chemical,0
+Vanuralite,1,RRUFF 1,named chemical,0
+Vardenafil,2,"Adulterants_FT 1, Adulterants_MISA 1",named chemical,0
+Varennesite,4,RRUFF 4,named chemical,0
+Variscite,17,RRUFF 17,named chemical,0
+Varulite,12,RRUFF 12,named chemical,0
+Vasilite,4,RRUFF 4,named chemical,0
+Vastmanlandite-(Ce),4,RRUFF 4,named chemical,0
+Vauquelinite,8,RRUFF 8,named chemical,0
+Vauxite,5,RRUFF 5,named chemical,0
+Vayrynenite,24,RRUFF 24,named chemical,0
+Veatchite,4,RRUFF 4,named chemical,0
+Veenite,4,RRUFF 4,named chemical,0
+Vergasovaite,4,RRUFF 4,named chemical,0
+Vermiculite,4,RRUFF 4,named chemical,0
+Vernadite,4,RRUFF 4,named chemical,0
+Verplanckite,1,RRUFF 1,named chemical,0
+Vertumnite,4,RRUFF 4,named chemical,0
+Vesignieite,4,RRUFF 4,named chemical,0
+Vesuvianite,51,RRUFF 51,named chemical,0
+Veszelyite,17,RRUFF 17,named chemical,0
+Vigezzite,8,RRUFF 8,named chemical,0
+Viitaniemiite,4,RRUFF 4,named chemical,0
+Villiaumite,4,RRUFF 4,named chemical,0
+Vinpocetine,2,"Adulterants_FT 1, Adulterants_MISA 1",named chemical,0
+Violarite,4,RRUFF 4,named chemical,0
+Virgilluethite,4,RRUFF 4,named chemical,0
+Viseite,1,RRUFF 1,named chemical,0
+Vishnevite,4,RRUFF 4,named chemical,0
+Vismirnovite,4,RRUFF 4,named chemical,0
+Vistepite,4,RRUFF 4,named chemical,0
+Vitreous silica,2,ROD 2,named chemical,0
+Vivianite,42,RRUFF 42,named chemical,0
+Vladimirite,12,"RRUFF 8, ROD 4",named chemical,0
+Vladimirivanovite,1,RRUFF 1,named chemical,0
+Vlasovite,4,RRUFF 4,named chemical,0
+Vlodavetsite,4,RRUFF 4,named chemical,0
+Voglite,1,RRUFF 1,named chemical,0
+Volaschioite,1,RRUFF 1,named chemical,0
+Volborthite,16,RRUFF 16,named chemical,0
+Volkovskite,4,RRUFF 4,named chemical,0
+Voltaite,4,RRUFF 4,named chemical,0
+Vonsenite,8,RRUFF 8,named chemical,0
+Vuagnatite,4,RRUFF 4,named chemical,0
+Vuonnemite,12,RRUFF 12,named chemical,0
+Vuoriyarvite,2,ROD 2,named chemical,0
+Vuoriyarvite-K,4,RRUFF 4,named chemical,0
+Wadeite,8,RRUFF 8,named chemical,0
+Wadsleyite,3,RRUFF 3,named chemical,0
+Wagnerite,12,RRUFF 12,named chemical,0
+Waimirite-(Y),4,RRUFF 4,named chemical,0
+Wairakite,4,RRUFF 4,named chemical,0
+Wakabayashilite,8,RRUFF 8,named chemical,0
+Wakefieldite-(Ce),8,RRUFF 8,named chemical,0
+Walpurgite,4,RRUFF 4,named chemical,0
+Walstromite,7,"RRUFF 6, ROD 1",named chemical,0
+Wangdaodeite,2,RRUFF 2,named chemical,0
+Wangkuirenite,3,RRUFF 3,named chemical,0
+Wardite,4,RRUFF 4,named chemical,0
+Warikahnite,4,RRUFF 4,named chemical,0
+Warwickite,8,RRUFF 8,named chemical,0
+Wattersite,4,RRUFF 4,named chemical,0
+Wavellite,22,RRUFF 22,named chemical,0
+Waylandite,5,"RRUFF 4, ROD 1",named chemical,0
+Weddellite,8,RRUFF 8,named chemical,0
+Weeksite,4,RRUFF 4,named chemical,0
+Weloganite,21,RRUFF 21,named chemical,0
+Wendwilsonite,40,RRUFF 40,named chemical,0
+Wenlanzhangite-(Y),1,RRUFF 1,named chemical,0
+Wermlandite,4,RRUFF 4,named chemical,0
+Wernerbaurite,2,RRUFF 2,named chemical,0
+Wesselsite,4,RRUFF 4,named chemical,0
+Westerveldite,4,RRUFF 4,named chemical,0
+Wheatleyite,4,RRUFF 4,named chemical,0
+Wheatstarch,4,RRUFF 4,named chemical,0
+Whelanite,4,RRUFF 4,named chemical,0
+Wherryite,8,RRUFF 8,named chemical,0
+Whewellite,29,RRUFF 29,named chemical,0
+Whiteite-(CaFeMg),8,RRUFF 8,named chemical,0
+Whiteite-(CaMnMg),4,RRUFF 4,named chemical,0
+Whiteite-(CaMnMn),2,ROD 2,named chemical,0
+Whitlockite,16,RRUFF 16,named chemical,0
+Whitmoreite,4,RRUFF 4,named chemical,0
+Wickenburgite,8,RRUFF 8,named chemical,0
+Wickmanite,4,RRUFF 4,named chemical,0
+Wicksite,4,RRUFF 4,named chemical,0
+Widenmannite,4,RRUFF 4,named chemical,0
+Wightmanite,4,RRUFF 4,named chemical,0
+Wilancookite,4,RRUFF 4,named chemical,0
+Wilhelmkleinite,4,RRUFF 4,named chemical,0
+Wilkinsonite,4,RRUFF 4,named chemical,0
+Willemite,13,"RRUFF 12, ROD 1",named chemical,0
+Willemseite,4,RRUFF 4,named chemical,0
+Willhendersonite,3,RRUFF 3,named chemical,0
+Wiluite,4,RRUFF 4,named chemical,0
+Winchite,4,RRUFF 4,named chemical,0
+Wiserite,4,RRUFF 4,named chemical,0
+Witherite,39,RRUFF 39,named chemical,0
+Wittichenite,5,RRUFF 5,named chemical,0
+Wodginite,4,RRUFF 4,named chemical,0
+Wohlerite,8,RRUFF 8,named chemical,0
+Wolfeite,12,RRUFF 12,named chemical,0
+Wollastonite,15,RRUFF 15,named chemical,0
+Wolsendorfite,4,RRUFF 4,named chemical,0
+Woodhouseite,4,RRUFF 4,named chemical,0
+Woodwardite,4,RRUFF 4,named chemical,0
+Wooldridgeite,4,RRUFF 4,named chemical,0
+Wulfenite,21,RRUFF 21,named chemical,0
+Wupatkiite,4,RRUFF 4,named chemical,0
+Wurtzite,7,RRUFF 7,named chemical,0
+WyartiteII,4,RRUFF 4,named chemical,0
+Xanthoconite,8,RRUFF 8,named chemical,0
+Xanthoxenite,1,RRUFF 1,named chemical,0
+Xenotime-(Gd),4,RRUFF 4,named chemical,0
+Xenotime-(Y),23,RRUFF 23,named chemical,0
+Xocomecatlite,3,RRUFF 3,named chemical,0
+Xonotlite,10,RRUFF 10,named chemical,0
+Xylanase,3,RamanBioLib 3,named chemical,0
+Xylazine,3,NIST_ECSERS 3,named chemical,0
+Xylitol,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Yangite,4,RRUFF 4,named chemical,0
+Yanomamite,1,RRUFF 1,named chemical,0
+Yarrowite,1,RRUFF 1,named chemical,0
+Yeatmanite,4,RRUFF 4,named chemical,0
+Yedlinite,1,RRUFF 1,named chemical,0
+Yellowcatite,2,RRUFF 2,named chemical,0
+Yingjiangite,4,RRUFF 4,named chemical,0
+Yoderite,4,RRUFF 4,named chemical,0
+Yofortierite,4,RRUFF 4,named chemical,0
+Yoshimuraite,5,RRUFF 5,named chemical,0
+Ytterbia,4,ROD 4,named chemical,0
+Yttriaite,2,ROD 2,named chemical,0
+Yttriumaluminumgarnet,14,RRUFF 14,named chemical,0
+Yttrotantalite-(Y),12,RRUFF 12,named chemical,0
+Yttrotungstite-(Y),4,RRUFF 4,named chemical,0
+Yuanfuliite,4,RRUFF 4,named chemical,0
+Yugawaralite,9,RRUFF 9,named chemical,0
+Yukonite,2,RRUFF 2,named chemical,0
+Yuksporite,4,RRUFF 4,named chemical,0
+Yuzuxiangite,1,RRUFF 1,named chemical,0
+Yvonite,4,RRUFF 4,named chemical,0
+Zabuyelite,4,RRUFF 4,named chemical,0
+Zaccagnaite,2,ROD 2,named chemical,0
+Zaccariniite,2,RRUFF 2,named chemical,0
+Zalesiite,8,RRUFF 8,named chemical,0
+Zanazziite,8,RRUFF 8,named chemical,0
+Zaratite,5,RRUFF 5,named chemical,0
+Zavaritskite,4,RRUFF 4,named chemical,0
+Zein,2,"Excipients_FT-Raman 1, Excipients_LF-785 1",named chemical,0
+Zektzerite,4,RRUFF 4,named chemical,0
+Zellerite,4,RRUFF 4,named chemical,0
+Zemannite,5,RRUFF 5,named chemical,0
+Zeophyllite,5,"RRUFF 4, ROD 1",named chemical,0
+Zhanghuifenite,8,RRUFF 8,named chemical,0
+Zharchikhite,4,RRUFF 4,named chemical,0
+Zhenruite,3,RRUFF 3,named chemical,0
+Zheshengite,2,RRUFF 2,named chemical,0
+Ziesite,4,RRUFF 4,named chemical,0
+Zigrasite,6,"RRUFF 4, ROD 2",named chemical,0
+Zinc,4,RRUFF 4,named chemical,106
+Zinc bromide,1,ROD 1,named chemical,0
+Zincite,13,"RRUFF 12, ROD 1",named chemical,0
+Zincobotryogen,2,ROD 2,named chemical,0
+Zincochenite,2,RRUFF 2,named chemical,0
+Zincocopiapite,2,RRUFF 2,named chemical,0
+Zincolibethenite,6,RRUFF 6,named chemical,0
+Zincolivenite,6,"RRUFF 4, ROD 2",named chemical,0
+Zincorietveldite,2,RRUFF 2,named chemical,0
+Zincorinmanite-(Zn),2,RRUFF 2,named chemical,0
+Zincroselite,6,"RRUFF 4, ROD 2",named chemical,0
+Zinkenite,9,"RRUFF 8, ROD 1",named chemical,0
+Zinnwaldite,4,RRUFF 4,named chemical,0
+Zircon,67,RRUFF 67,named chemical,0
+Zirconia,1,ROD 1,named chemical,0
+Zirconium oxide,3,ROD 3,named chemical,0
+Zirkelite,8,RRUFF 8,named chemical,0
+Zirsilite-(Ce),4,RRUFF 4,named chemical,0
+Znucalite,4,RRUFF 4,named chemical,0
+Zoisite,33,RRUFF 33,named chemical,0
+Zoisite-(Pb),2,RRUFF 2,named chemical,0
+Zorite,4,RRUFF 4,named chemical,0
+Zunyite,8,RRUFF 8,named chemical,0
+Zussmanite,4,RRUFF 4,named chemical,0
+Zwieselite,7,"RRUFF 5, ROD 2",named chemical,0
+Zykaite,4,RRUFF 4,named chemical,0
+Α-chymotrypsinogen a (type ii),3,RamanBioLib 3,named chemical,0
+Α-linolenic acid,1,RamanBioLib 1,named chemical,0
+Β-carotene,1,RamanBioLib 1,named chemical,0
+Β-d-glucose,1,RamanBioLib 1,named chemical,0

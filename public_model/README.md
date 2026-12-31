@@ -73,6 +73,7 @@ All commands:
 ```
 python train_public.py           # ~25 min (4 networks in parallel); first run also reads the public data (~6 min)
 python test_on_own_data.py       # test on all our sessions in raw_data/
+python training_chemicals.py     # list of trained chemicals and their spectra -> output/training_chemicals.csv
 python predict_public.py ../raw_data/08-12-2026            # predict a session (no labels needed)
 python predict_public.py ../raw_data/08-12-2026 --test-no 13
 ```
@@ -249,7 +250,8 @@ clean spectra.
 | `own_data.py` | reads our sessions (read only); skips duplicate folders |
 | `features.py` | model features, holder removal, augmentation |
 | `decision.py` | the final-answer / Unknown rule and its calibration |
-| `train_public.py` | trains → `output/public_model.joblib`, `model_summary.json`, `validation_public.csv`, `calibration_grid.csv`, `logs/` |
+| `train_public.py` | trains → `output/public_model.joblib`, `model_summary.json`, `validation_public.csv`, `calibration_grid.csv`, `training_chemicals.csv`, `logs/` |
+| `training_chemicals.py` | `output/training_chemicals.csv`: every trained chemical with its number of public spectra, their datasets, and how many of our scans it has (3,290 rows; open in Excel) |
 | `public_predictor.py` | `PublicRamanModel` class: predict any spectra on any axis |
 | `test_on_own_data.py` | test on our scans → `results/` (with comparison to `results/previous_v1/`) |
 | `predict_public.py` | predict a session folder or CSV without labels |
