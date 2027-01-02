@@ -1,0 +1,1146 @@
+chemical,session,scans_averaged,all_scans,snr,top1_correct,final_correct,answer,confidence
+Potassium Dichromate,08-12-2026,1,False,65.79888119646222,True,True,Potassium Dichromate,0.9441
+Potassium Dichromate,08-12-2026,1,False,82.62611079201372,True,True,Potassium Dichromate,0.965
+Potassium Dichromate,08-12-2026,1,False,69.2862708875375,True,True,Potassium Dichromate,0.9346
+Potassium Dichromate,08-12-2026,1,False,57.17463864796077,True,True,Potassium Dichromate,0.9659
+Potassium Dichromate,08-12-2026,1,False,60.91917271278971,True,True,Potassium Dichromate,0.959
+Potassium Dichromate,08-12-2026,1,False,59.72141505783553,True,True,Potassium Dichromate,0.9348
+Potassium Dichromate,08-12-2026,1,False,59.27247392608884,True,True,Potassium Dichromate,0.9111
+Potassium Dichromate,08-12-2026,1,False,59.72141505783553,True,True,Potassium Dichromate,0.9348
+Potassium Dichromate,08-12-2026,1,False,66.46366131677357,True,True,Potassium Dichromate,0.9452
+Potassium Dichromate,08-12-2026,1,False,72.48676700221525,True,True,Potassium Dichromate,0.9711
+Potassium Dichromate,08-12-2026,1,False,82.62611079201372,True,True,Potassium Dichromate,0.965
+Potassium Dichromate,08-12-2026,1,False,63.24626474691614,True,True,Potassium Dichromate,0.9247
+Potassium Dichromate,08-12-2026,1,False,69.2862708875375,True,True,Potassium Dichromate,0.9346
+Potassium Dichromate,08-12-2026,1,False,79.91245297554374,True,True,Potassium Dichromate,0.967
+Potassium Dichromate,08-12-2026,1,False,41.62770952919444,True,True,Potassium Dichromate,0.9173
+Potassium Dichromate,08-12-2026,1,False,66.44004036842104,True,True,Potassium Dichromate,0.9561
+Potassium Dichromate,08-12-2026,1,False,82.62611079201372,True,True,Potassium Dichromate,0.965
+Potassium Dichromate,08-12-2026,1,False,69.2862708875375,True,True,Potassium Dichromate,0.9346
+Potassium Dichromate,08-12-2026,2,False,91.62692272816483,True,True,Potassium Dichromate,0.9323
+Potassium Dichromate,08-12-2026,2,False,104.43677006411107,True,True,Potassium Dichromate,0.9456
+Potassium Dichromate,08-12-2026,2,False,85.98424717004978,True,True,Potassium Dichromate,0.9483
+Potassium Dichromate,08-12-2026,2,False,90.49964728853514,True,True,Potassium Dichromate,0.9477
+Potassium Dichromate,08-12-2026,2,False,88.94568679547818,True,True,Potassium Dichromate,0.9639
+Potassium Dichromate,08-12-2026,2,False,88.46343283639227,True,True,Potassium Dichromate,0.9594
+Potassium Dichromate,08-12-2026,2,False,82.922356768827,True,True,Potassium Dichromate,0.9431
+Potassium Dichromate,08-12-2026,2,False,91.93680458884896,True,True,Potassium Dichromate,0.9498
+Potassium Dichromate,08-12-2026,2,False,80.13351165661955,True,True,Potassium Dichromate,0.9318
+Potassium Dichromate,08-12-2026,2,False,101.08774214967112,True,True,Potassium Dichromate,0.9536
+Potassium Dichromate,08-12-2026,2,False,92.93262819908806,True,True,Potassium Dichromate,0.9651
+Potassium Dichromate,08-12-2026,2,False,111.2324067724313,True,True,Potassium Dichromate,0.9555
+Potassium Dichromate,08-12-2026,2,False,68.39836735464037,True,True,Potassium Dichromate,0.9475
+Potassium Dichromate,08-12-2026,2,False,84.1722752871092,True,True,Potassium Dichromate,0.9537
+Potassium Dichromate,08-12-2026,2,False,101.00127985310856,True,True,Potassium Dichromate,0.9536
+Potassium Dichromate,08-12-2026,2,False,85.98424717004978,True,True,Potassium Dichromate,0.9483
+Potassium Dichromate,08-12-2026,2,False,101.64789455190427,True,True,Potassium Dichromate,0.934
+Potassium Dichromate,08-12-2026,2,False,111.2324067724313,True,True,Potassium Dichromate,0.9555
+Potassium Dichromate,08-12-2026,4,False,138.8303323184607,True,True,Potassium Dichromate,0.9449
+Potassium Dichromate,08-12-2026,4,False,124.80773871533913,True,True,Potassium Dichromate,0.9602
+Potassium Dichromate,08-12-2026,4,False,121.32630234426468,True,True,Potassium Dichromate,0.9497
+Potassium Dichromate,08-12-2026,4,False,127.3939038775169,True,True,Potassium Dichromate,0.9587
+Potassium Dichromate,08-12-2026,4,False,118.3944180024338,True,True,Potassium Dichromate,0.9548
+Potassium Dichromate,08-12-2026,4,False,114.56528433229003,True,True,Potassium Dichromate,0.9551
+Potassium Dichromate,08-12-2026,4,False,126.48418267335043,True,True,Potassium Dichromate,0.9552
+Potassium Dichromate,08-12-2026,4,False,100.37722762139678,True,True,Potassium Dichromate,0.9453
+Potassium Dichromate,08-12-2026,4,False,124.11340129378188,True,True,Potassium Dichromate,0.9501
+Potassium Dichromate,08-12-2026,4,False,126.57077057287582,True,True,Potassium Dichromate,0.9593
+Potassium Dichromate,08-12-2026,4,False,140.0850686090262,True,True,Potassium Dichromate,0.9627
+Potassium Dichromate,08-12-2026,4,False,116.76830627623065,True,True,Potassium Dichromate,0.94
+Potassium Dichromate,08-12-2026,4,False,125.55747500718563,True,True,Potassium Dichromate,0.9467
+Potassium Dichromate,08-12-2026,4,False,153.84408261702504,True,True,Potassium Dichromate,0.9582
+Potassium Dichromate,08-12-2026,4,False,118.51237937967947,True,True,Potassium Dichromate,0.951
+Potassium Dichromate,08-12-2026,4,False,119.83445951509636,True,True,Potassium Dichromate,0.9285
+Potassium Dichromate,08-12-2026,4,False,108.49831431325921,True,True,Potassium Dichromate,0.9437
+Potassium Dichromate,08-12-2026,4,False,115.8443424127229,True,True,Potassium Dichromate,0.9551
+Potassium Dichromate,08-12-2026,8,False,136.0348559563563,True,True,Potassium Dichromate,0.95
+Potassium Dichromate,08-12-2026,8,False,174.06200857175995,True,True,Potassium Dichromate,0.9407
+Potassium Dichromate,08-12-2026,8,False,158.6444887032827,True,True,Potassium Dichromate,0.9499
+Potassium Dichromate,08-12-2026,8,False,156.87993838654842,True,True,Potassium Dichromate,0.9461
+Potassium Dichromate,08-12-2026,8,False,167.4184451087103,True,True,Potassium Dichromate,0.9531
+Potassium Dichromate,08-12-2026,8,False,175.68383461481028,True,True,Potassium Dichromate,0.9527
+Potassium Dichromate,08-12-2026,8,False,153.92230349098597,True,True,Potassium Dichromate,0.9508
+Potassium Dichromate,08-12-2026,8,False,163.25622091781463,True,True,Potassium Dichromate,0.9411
+Potassium Dichromate,08-12-2026,8,False,144.71768750768925,True,True,Potassium Dichromate,0.9545
+Potassium Dichromate,08-12-2026,8,False,150.44685432645667,True,True,Potassium Dichromate,0.9487
+Potassium Dichromate,08-12-2026,8,False,156.37167035621485,True,True,Potassium Dichromate,0.9548
+Potassium Dichromate,08-12-2026,8,False,168.92953333242966,True,True,Potassium Dichromate,0.9505
+Potassium Dichromate,08-12-2026,8,False,177.58500957346706,True,True,Potassium Dichromate,0.9492
+Potassium Dichromate,08-12-2026,8,False,166.52270797651786,True,True,Potassium Dichromate,0.9539
+Potassium Dichromate,08-12-2026,8,False,164.1384910823201,True,True,Potassium Dichromate,0.9517
+Potassium Dichromate,08-12-2026,8,False,165.75791809077975,True,True,Potassium Dichromate,0.9534
+Potassium Dichromate,08-12-2026,8,False,166.51429694210432,True,True,Potassium Dichromate,0.9462
+Potassium Dichromate,08-12-2026,8,False,143.50269173740003,True,True,Potassium Dichromate,0.9457
+Potassium Dichromate,08-12-2026,16,False,225.76499494190284,True,True,Potassium Dichromate,0.953
+Potassium Dichromate,08-12-2026,16,False,213.0574108773807,True,True,Potassium Dichromate,0.9498
+Potassium Dichromate,08-12-2026,16,False,202.65423882404357,True,True,Potassium Dichromate,0.9516
+Potassium Dichromate,08-12-2026,16,False,202.2702014266819,True,True,Potassium Dichromate,0.9513
+Potassium Dichromate,08-12-2026,16,False,209.252243676836,True,True,Potassium Dichromate,0.9514
+Potassium Dichromate,08-12-2026,16,False,202.27020142678936,True,True,Potassium Dichromate,0.9513
+Potassium Dichromate,08-12-2026,16,False,215.06231126846063,True,True,Potassium Dichromate,0.9518
+Potassium Dichromate,08-12-2026,16,False,219.59495642822446,True,True,Potassium Dichromate,0.9509
+Potassium Dichromate,08-12-2026,16,False,211.44380100174857,True,True,Potassium Dichromate,0.95
+Potassium Dichromate,08-12-2026,16,False,210.60255030533466,True,True,Potassium Dichromate,0.9514
+Potassium Dichromate,08-12-2026,16,False,211.28356072639863,True,True,Potassium Dichromate,0.9496
+Potassium Dichromate,08-12-2026,16,False,207.17800733726645,True,True,Potassium Dichromate,0.9512
+Potassium Dichromate,08-12-2026,16,False,212.9997445579197,True,True,Potassium Dichromate,0.9527
+Potassium Dichromate,08-12-2026,16,False,219.5949564282635,True,True,Potassium Dichromate,0.9509
+Potassium Dichromate,08-12-2026,16,False,204.4609625009133,True,True,Potassium Dichromate,0.9513
+Potassium Dichromate,08-12-2026,16,False,202.14670485251386,True,True,Potassium Dichromate,0.9498
+Potassium Dichromate,08-12-2026,16,False,210.50639775388817,True,True,Potassium Dichromate,0.9529
+Potassium Dichromate,08-12-2026,16,False,211.33051314229806,True,True,Potassium Dichromate,0.9494
+Potassium Dichromate,08-12-2026,18,True,223.00636307550533,True,True,Potassium Dichromate,0.9512
+Potassium Dichromate,2026-12-10,1,False,97.21185953676991,True,True,Potassium Dichromate,0.9274
+Potassium Dichromate,2026-12-10,1,False,180.31706234653447,True,True,Potassium Dichromate,0.9437
+Potassium Dichromate,2026-12-10,1,False,178.56986665659383,True,True,Potassium Dichromate,0.9605
+Potassium Dichromate,2026-12-10,1,False,126.29713581394043,True,True,Potassium Dichromate,0.942
+Potassium Dichromate,2026-12-10,1,False,98.24043495207987,True,True,Potassium Dichromate,0.9418
+Potassium Dichromate,2026-12-10,1,False,198.08555703159809,True,True,Potassium Dichromate,0.9417
+Potassium Dichromate,2026-12-10,1,False,163.59868242726023,True,True,Potassium Dichromate,0.9381
+Potassium Dichromate,2026-12-10,1,False,97.21185953676991,True,True,Potassium Dichromate,0.9274
+Potassium Dichromate,2026-12-10,1,False,171.71221945664738,True,True,Potassium Dichromate,0.9637
+Potassium Dichromate,2026-12-10,1,False,93.53409153836999,True,True,Potassium Dichromate,0.9296
+Potassium Dichromate,2026-12-10,1,False,163.59868242726023,True,True,Potassium Dichromate,0.9381
+Potassium Dichromate,2026-12-10,1,False,105.86720779545759,True,True,Potassium Dichromate,0.9447
+Potassium Dichromate,2026-12-10,1,False,121.34249705447226,True,True,Potassium Dichromate,0.9516
+Potassium Dichromate,2026-12-10,1,False,119.49426729167146,True,True,Potassium Dichromate,0.9319
+Potassium Dichromate,2026-12-10,1,False,108.53625282169861,True,True,Potassium Dichromate,0.9443
+Potassium Dichromate,2026-12-10,1,False,239.68091107198063,True,True,Potassium Dichromate,0.9443
+Potassium Dichromate,2026-12-10,1,False,170.34687328024185,True,True,Potassium Dichromate,0.9393
+Potassium Dichromate,2026-12-10,1,False,105.86720779545759,True,True,Potassium Dichromate,0.9447
+Potassium Dichromate,2026-12-10,1,False,123.01852959925256,True,True,Potassium Dichromate,0.9379
+Potassium Dichromate,2026-12-10,1,False,126.29713581394043,True,True,Potassium Dichromate,0.942
+Potassium Dichromate,2026-12-10,2,False,204.94700088342202,True,True,Potassium Dichromate,0.9411
+Potassium Dichromate,2026-12-10,2,False,119.96456888129974,True,True,Potassium Dichromate,0.9219
+Potassium Dichromate,2026-12-10,2,False,169.47490139020445,True,True,Potassium Dichromate,0.9412
+Potassium Dichromate,2026-12-10,2,False,214.49278677588407,True,True,Potassium Dichromate,0.9388
+Potassium Dichromate,2026-12-10,2,False,132.7411096605657,True,True,Potassium Dichromate,0.9473
+Potassium Dichromate,2026-12-10,2,False,188.4771036734241,True,True,Potassium Dichromate,0.935
+Potassium Dichromate,2026-12-10,2,False,266.0767590325242,True,True,Potassium Dichromate,0.9516
+Potassium Dichromate,2026-12-10,2,False,237.8856304493671,True,True,Potassium Dichromate,0.9506
+Potassium Dichromate,2026-12-10,2,False,117.17922344999661,True,True,Potassium Dichromate,0.9493
+Potassium Dichromate,2026-12-10,2,False,117.02138548171433,True,True,Potassium Dichromate,0.9486
+Potassium Dichromate,2026-12-10,2,False,212.99533847763396,True,True,Potassium Dichromate,0.9533
+Potassium Dichromate,2026-12-10,2,False,179.8985907240513,True,True,Potassium Dichromate,0.9253
+Potassium Dichromate,2026-12-10,2,False,229.16673553176142,True,True,Potassium Dichromate,0.9481
+Potassium Dichromate,2026-12-10,2,False,246.90852533510235,True,True,Potassium Dichromate,0.9521
+Potassium Dichromate,2026-12-10,2,False,209.48155649911902,True,True,Potassium Dichromate,0.9398
+Potassium Dichromate,2026-12-10,2,False,197.5357788017488,True,True,Potassium Dichromate,0.951
+Potassium Dichromate,2026-12-10,2,False,203.08778003475922,True,True,Potassium Dichromate,0.9408
+Potassium Dichromate,2026-12-10,2,False,209.69002552768174,True,True,Potassium Dichromate,0.9475
+Potassium Dichromate,2026-12-10,2,False,214.62263654883594,True,True,Potassium Dichromate,0.9501
+Potassium Dichromate,2026-12-10,2,False,173.0588227143212,True,True,Potassium Dichromate,0.9543
+Potassium Dichromate,2026-12-10,4,False,178.60191060552194,True,True,Potassium Dichromate,0.9337
+Potassium Dichromate,2026-12-10,4,False,197.86403564637118,True,True,Potassium Dichromate,0.9368
+Potassium Dichromate,2026-12-10,4,False,209.91000613146804,True,True,Potassium Dichromate,0.9346
+Potassium Dichromate,2026-12-10,4,False,228.1512674329205,True,True,Potassium Dichromate,0.9472
+Potassium Dichromate,2026-12-10,4,False,231.93301971324308,True,True,Potassium Dichromate,0.9521
+Potassium Dichromate,2026-12-10,4,False,221.84924176517129,True,True,Potassium Dichromate,0.9362
+Potassium Dichromate,2026-12-10,4,False,268.27842947337774,True,True,Potassium Dichromate,0.9481
+Potassium Dichromate,2026-12-10,4,False,236.99640638604848,True,True,Potassium Dichromate,0.9424
+Potassium Dichromate,2026-12-10,4,False,173.85164576935694,True,True,Potassium Dichromate,0.929
+Potassium Dichromate,2026-12-10,4,False,267.7810121592043,True,True,Potassium Dichromate,0.9445
+Potassium Dichromate,2026-12-10,4,False,173.71621246008058,True,True,Potassium Dichromate,0.9398
+Potassium Dichromate,2026-12-10,4,False,253.27384145084872,True,True,Potassium Dichromate,0.9424
+Potassium Dichromate,2026-12-10,4,False,222.5295954005133,True,True,Potassium Dichromate,0.9456
+Potassium Dichromate,2026-12-10,4,False,258.99921445164506,True,True,Potassium Dichromate,0.942
+Potassium Dichromate,2026-12-10,4,False,201.01256128158735,True,True,Potassium Dichromate,0.9331
+Potassium Dichromate,2026-12-10,4,False,151.1734298947079,True,True,Potassium Dichromate,0.9447
+Potassium Dichromate,2026-12-10,4,False,177.53084092838287,True,True,Potassium Dichromate,0.9241
+Potassium Dichromate,2026-12-10,4,False,211.48177709440742,True,True,Potassium Dichromate,0.9347
+Potassium Dichromate,2026-12-10,4,False,215.92547218547963,True,True,Potassium Dichromate,0.947
+Potassium Dichromate,2026-12-10,4,False,203.4321088827057,True,True,Potassium Dichromate,0.9362
+Potassium Dichromate,2026-12-10,8,False,312.45674222090275,True,True,Potassium Dichromate,0.9497
+Potassium Dichromate,2026-12-10,8,False,290.1624860502843,True,True,Potassium Dichromate,0.9343
+Potassium Dichromate,2026-12-10,8,False,322.97091723278766,True,True,Potassium Dichromate,0.9505
+Potassium Dichromate,2026-12-10,8,False,267.6225840524196,True,True,Potassium Dichromate,0.9343
+Potassium Dichromate,2026-12-10,8,False,324.3415882957662,True,True,Potassium Dichromate,0.9449
+Potassium Dichromate,2026-12-10,8,False,348.83110493120483,True,True,Potassium Dichromate,0.941
+Potassium Dichromate,2026-12-10,8,False,351.7083775297227,True,True,Potassium Dichromate,0.9437
+Potassium Dichromate,2026-12-10,8,False,320.5255524352915,True,True,Potassium Dichromate,0.9448
+Potassium Dichromate,2026-12-10,8,False,323.04577397261727,True,True,Potassium Dichromate,0.9472
+Potassium Dichromate,2026-12-10,8,False,335.0003334676406,True,True,Potassium Dichromate,0.936
+Potassium Dichromate,2026-12-10,8,False,334.69642133076167,True,True,Potassium Dichromate,0.9477
+Potassium Dichromate,2026-12-10,8,False,281.26376802493894,True,True,Potassium Dichromate,0.9423
+Potassium Dichromate,2026-12-10,8,False,289.8814678257118,True,True,Potassium Dichromate,0.9355
+Potassium Dichromate,2026-12-10,8,False,215.21826588815188,True,True,Potassium Dichromate,0.9365
+Potassium Dichromate,2026-12-10,8,False,371.38436159952465,True,True,Potassium Dichromate,0.9469
+Potassium Dichromate,2026-12-10,8,False,384.1681263730223,True,True,Potassium Dichromate,0.9452
+Potassium Dichromate,2026-12-10,8,False,374.5360966165217,True,True,Potassium Dichromate,0.9468
+Potassium Dichromate,2026-12-10,8,False,297.51605483680294,True,True,Potassium Dichromate,0.942
+Potassium Dichromate,2026-12-10,8,False,334.64787938796934,True,True,Potassium Dichromate,0.9423
+Potassium Dichromate,2026-12-10,8,False,274.5719945038791,True,True,Potassium Dichromate,0.9447
+Potassium Dichromate,2026-12-10,16,False,361.82796129990356,True,True,Potassium Dichromate,0.9405
+Potassium Dichromate,2026-12-10,16,False,368.57490315587336,True,True,Potassium Dichromate,0.9408
+Potassium Dichromate,2026-12-10,16,False,482.349961762082,True,True,Potassium Dichromate,0.9471
+Potassium Dichromate,2026-12-10,16,False,370.7386921984377,True,True,Potassium Dichromate,0.9376
+Potassium Dichromate,2026-12-10,16,False,422.1458232122948,True,True,Potassium Dichromate,0.9438
+Potassium Dichromate,2026-12-10,16,False,385.7190584941888,True,True,Potassium Dichromate,0.9421
+Potassium Dichromate,2026-12-10,16,False,443.2593444128426,True,True,Potassium Dichromate,0.9444
+Potassium Dichromate,2026-12-10,16,False,373.74514290273913,True,True,Potassium Dichromate,0.9431
+Potassium Dichromate,2026-12-10,16,False,393.1191035329304,True,True,Potassium Dichromate,0.9389
+Potassium Dichromate,2026-12-10,16,False,424.6501144264044,True,True,Potassium Dichromate,0.942
+Potassium Dichromate,2026-12-10,16,False,373.97533239032725,True,True,Potassium Dichromate,0.9423
+Potassium Dichromate,2026-12-10,16,False,412.03197782682736,True,True,Potassium Dichromate,0.943
+Potassium Dichromate,2026-12-10,16,False,368.8946186560541,True,True,Potassium Dichromate,0.9441
+Potassium Dichromate,2026-12-10,16,False,352.492722030857,True,True,Potassium Dichromate,0.9401
+Potassium Dichromate,2026-12-10,16,False,438.59444609364164,True,True,Potassium Dichromate,0.9431
+Potassium Dichromate,2026-12-10,16,False,413.4753678784969,True,True,Potassium Dichromate,0.9433
+Potassium Dichromate,2026-12-10,16,False,444.02631371293626,True,True,Potassium Dichromate,0.9486
+Potassium Dichromate,2026-12-10,16,False,386.09713618578917,True,True,Potassium Dichromate,0.943
+Potassium Dichromate,2026-12-10,16,False,380.5019441109492,True,True,Potassium Dichromate,0.941
+Potassium Dichromate,2026-12-10,16,False,387.2795312948309,True,True,Potassium Dichromate,0.9436
+Potassium Dichromate,2026-12-10,32,False,477.6447573334245,True,True,Potassium Dichromate,0.9413
+Potassium Dichromate,2026-12-10,32,False,458.9712892306533,True,True,Potassium Dichromate,0.9425
+Potassium Dichromate,2026-12-10,32,False,468.8685439167817,True,True,Potassium Dichromate,0.9418
+Potassium Dichromate,2026-12-10,32,False,444.6211815772604,True,True,Potassium Dichromate,0.9433
+Potassium Dichromate,2026-12-10,32,False,496.73721651186924,True,True,Potassium Dichromate,0.9442
+Potassium Dichromate,2026-12-10,32,False,493.78632132332234,True,True,Potassium Dichromate,0.9424
+Potassium Dichromate,2026-12-10,32,False,479.07364535907004,True,True,Potassium Dichromate,0.9421
+Potassium Dichromate,2026-12-10,32,False,470.0051187543017,True,True,Potassium Dichromate,0.9428
+Potassium Dichromate,2026-12-10,32,False,486.6638910700386,True,True,Potassium Dichromate,0.9428
+Potassium Dichromate,2026-12-10,32,False,558.8992177291461,True,True,Potassium Dichromate,0.9442
+Potassium Dichromate,2026-12-10,32,False,493.5646810876694,True,True,Potassium Dichromate,0.9415
+Potassium Dichromate,2026-12-10,32,False,480.00164218178804,True,True,Potassium Dichromate,0.9426
+Potassium Dichromate,2026-12-10,32,False,478.3722228974314,True,True,Potassium Dichromate,0.9426
+Potassium Dichromate,2026-12-10,32,False,487.35168729846066,True,True,Potassium Dichromate,0.9402
+Potassium Dichromate,2026-12-10,32,False,488.128120850826,True,True,Potassium Dichromate,0.9423
+Potassium Dichromate,2026-12-10,32,False,477.90407568888486,True,True,Potassium Dichromate,0.9439
+Potassium Dichromate,2026-12-10,32,False,465.6998286760514,True,True,Potassium Dichromate,0.9408
+Potassium Dichromate,2026-12-10,32,False,488.152426330694,True,True,Potassium Dichromate,0.9425
+Potassium Dichromate,2026-12-10,32,False,491.34265494140755,True,True,Potassium Dichromate,0.94
+Potassium Dichromate,2026-12-10,32,False,465.1217553416993,True,True,Potassium Dichromate,0.9416
+Potassium Dichromate,2026-12-10,50,True,527.8264620514411,True,True,Potassium Dichromate,0.9429
+Paracetamol,2026-11-05,1,False,11.54324477574441,True,True,Paracetamol,0.9999
+Paracetamol,2026-11-05,1,False,11.491539646766867,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,1,False,13.889542388721342,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,1,False,11.491539646766867,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,1,False,4.654398496627782,False,False,Unknown,0.1084
+Paracetamol,2026-11-05,1,False,11.54324477574441,True,True,Paracetamol,0.9999
+Paracetamol,2026-11-05,1,False,15.848372134430186,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,1,False,13.419809411239148,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,1,False,15.622972164552445,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,1,False,11.54324477574441,True,True,Paracetamol,0.9999
+Paracetamol,2026-11-05,1,False,13.889542388721342,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,1,False,11.54324477574441,True,True,Paracetamol,0.9999
+Paracetamol,2026-11-05,1,False,15.686504785217805,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,1,False,4.654398496627782,False,False,Unknown,0.1084
+Paracetamol,2026-11-05,1,False,10.263949152418318,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,1,False,9.737339080011077,True,True,Paracetamol,0.9999
+Paracetamol,2026-11-05,1,False,18.2258854507828,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,1,False,15.622972164552445,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,1,False,14.49709728362871,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,1,False,12.123304043196622,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,2,False,23.615983027939446,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,2,False,16.277345662876776,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,2,False,18.94345451416562,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,2,False,16.984488227484317,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,2,False,18.333130508709345,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,2,False,20.287593895249127,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,2,False,8.927416904985733,True,True,Paracetamol,0.9993
+Paracetamol,2026-11-05,2,False,17.069707985947915,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,2,False,17.14153725240561,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,2,False,16.805834605450666,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,2,False,15.217247586187339,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,2,False,19.276198961871422,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,2,False,18.150044769254542,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,2,False,16.675858334949933,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,2,False,17.920394377266025,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,2,False,14.285295694918814,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,2,False,18.405054675678894,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,2,False,17.820164017587636,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,2,False,19.530775941070484,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,2,False,16.91623396917066,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,4,False,27.317994215528604,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,4,False,22.436353184653715,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,4,False,18.652104935785026,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,4,False,27.382836563956076,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,4,False,23.882894735861285,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,4,False,22.447002675317894,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,4,False,27.24883403486057,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,4,False,26.37137181782563,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,4,False,23.056434567448488,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,4,False,26.58682982733634,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,4,False,24.766227412616377,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,4,False,24.8168562938089,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,4,False,23.90485934421952,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,4,False,20.695459912913314,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,4,False,23.291674418785608,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,4,False,24.51984222014211,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,4,False,20.90975399363527,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,4,False,22.00326786355248,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,4,False,26.70457074223752,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,4,False,22.66389309050626,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,8,False,32.35150563428795,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,8,False,28.090487145134034,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,8,False,35.173097023502486,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,8,False,32.78465856903148,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,8,False,28.303517684773837,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,8,False,25.114344579089575,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,8,False,27.822722042491602,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,8,False,29.92724870790824,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,8,False,30.906292980766274,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,8,False,24.515947535105546,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,8,False,34.00895271241467,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,8,False,26.722013296469353,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,8,False,28.028730673767868,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,8,False,28.360176605212597,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,8,False,35.041814777927605,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,8,False,30.49618090949387,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,8,False,24.346044611535437,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,8,False,29.788478933252314,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,8,False,31.45438876703699,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,8,False,27.29724422596685,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,16,False,37.120822955700305,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,16,False,37.43480139527896,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,16,False,38.288870449553976,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,16,False,42.51162923055737,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,16,False,34.64312509337142,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,16,False,40.701519687140554,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,16,False,41.63400835310267,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,16,False,40.60005325717311,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,16,False,40.57747975353992,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,16,False,42.06615386861326,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,16,False,40.25123542675593,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,16,False,40.76345858166464,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,16,False,38.99880367144349,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,16,False,35.96946238897326,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,16,False,36.231788705127535,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,16,False,39.6555912706724,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,16,False,39.86888302708845,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,16,False,39.070601995974656,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,16,False,40.26866194710929,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,16,False,39.338513442709214,True,True,Paracetamol,1.0
+Paracetamol,2026-11-05,23,True,45.21007771957377,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,1,False,7.602777326894705,True,True,Paracetamol,0.9973
+Paracetamol,2026-11-12,1,False,8.840102793075694,True,True,Paracetamol,0.9998
+Paracetamol,2026-11-12,1,False,7.677798340405087,True,True,Paracetamol,0.9996
+Paracetamol,2026-11-12,1,False,8.772194261124495,True,True,Paracetamol,0.9992
+Paracetamol,2026-11-12,1,False,8.772194261124495,True,True,Paracetamol,0.9992
+Paracetamol,2026-11-12,1,False,8.158642172639391,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,1,False,10.734408457705435,True,True,Paracetamol,0.996
+Paracetamol,2026-11-12,1,False,9.933038639689094,True,True,Paracetamol,0.9995
+Paracetamol,2026-11-12,1,False,4.545712218047669,False,False,Unknown,0.2742
+Paracetamol,2026-11-12,1,False,9.183752274354166,True,True,Paracetamol,0.9999
+Paracetamol,2026-11-12,1,False,11.244033251048263,True,True,Paracetamol,0.9995
+Paracetamol,2026-11-12,1,False,9.759601008310948,True,True,Paracetamol,0.9998
+Paracetamol,2026-11-12,1,False,8.939996954191196,True,True,Paracetamol,0.9999
+Paracetamol,2026-11-12,1,False,7.602777326894705,True,True,Paracetamol,0.9973
+Paracetamol,2026-11-12,1,False,8.840102793075694,True,True,Paracetamol,0.9998
+Paracetamol,2026-11-12,1,False,9.183752274354166,True,True,Paracetamol,0.9999
+Paracetamol,2026-11-12,1,False,7.643978846382312,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,1,False,8.939996954191196,True,True,Paracetamol,0.9999
+Paracetamol,2026-11-12,1,False,9.933038639689094,True,True,Paracetamol,0.9995
+Paracetamol,2026-11-12,1,False,4.545712218047669,False,False,Unknown,0.2742
+Paracetamol,2026-11-12,2,False,10.443219680594982,True,True,Paracetamol,0.9999
+Paracetamol,2026-11-12,2,False,10.233800359372438,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,2,False,12.52717940244054,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,2,False,11.079817018602302,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,2,False,11.711555711070389,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,2,False,10.46666397757069,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,2,False,9.038379107356384,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,2,False,7.937742127865111,True,True,Paracetamol,0.9138
+Paracetamol,2026-11-12,2,False,11.29367216672843,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,2,False,10.560126294014848,True,True,Paracetamol,0.9999
+Paracetamol,2026-11-12,2,False,11.35159714707653,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,2,False,10.66935210559862,True,True,Paracetamol,0.9999
+Paracetamol,2026-11-12,2,False,10.071731912586722,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,2,False,9.10489878193153,True,True,Paracetamol,0.9999
+Paracetamol,2026-11-12,2,False,10.46856000726417,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,2,False,12.392431491884109,True,True,Paracetamol,0.9999
+Paracetamol,2026-11-12,2,False,11.650548366231424,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,2,False,10.761963592263928,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,2,False,6.8085362754469205,True,False,Unknown,0.531
+Paracetamol,2026-11-12,2,False,12.52717940244054,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,4,False,13.817561809253345,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,4,False,13.083769258883846,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,4,False,14.181617310620517,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,4,False,15.053286206829648,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,4,False,12.951145274469079,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,4,False,13.556719894632442,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,4,False,13.597728506325932,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,4,False,11.878310030024632,True,True,Paracetamol,0.9999
+Paracetamol,2026-11-12,4,False,11.790935338871215,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,4,False,12.966835984568045,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,4,False,14.29567427908056,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,4,False,14.508709062885726,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,4,False,11.48660848388528,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,4,False,10.653790870091655,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,4,False,13.952740591823652,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,4,False,13.94284425300346,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,4,False,14.640378095599768,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,4,False,12.4926031291066,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,4,False,14.08507513504147,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,4,False,16.07665763856233,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,8,False,16.386658169407916,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,8,False,17.71766546619303,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,8,False,19.26839577873216,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,8,False,16.551095073205573,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,8,False,16.36564022201065,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,8,False,18.605132660762514,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,8,False,15.673468938896011,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,8,False,16.947155866245065,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,8,False,19.102281083876594,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,8,False,15.775731803538289,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,8,False,16.683190251277278,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,8,False,17.42599766727716,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,8,False,16.66653025409573,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,8,False,17.424353961482755,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,8,False,18.528615183229565,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,8,False,17.708075336962512,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,8,False,16.78392413718153,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,8,False,21.83718861797421,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,8,False,18.88694511845058,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,8,False,16.522001861580947,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,16,False,23.213318708998415,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,16,False,21.2871286628025,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,16,False,22.244378484618423,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,16,False,23.525369134099822,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,16,False,23.173416688591228,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,16,False,22.15928600941157,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,16,False,21.077202270792164,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,16,False,22.396518378419465,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,16,False,22.61391679613506,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,16,False,23.9054348709358,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,16,False,21.62540020767222,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,16,False,21.286126922238154,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,16,False,23.287180753573537,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,16,False,21.71251038415648,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,16,False,22.083253410166872,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,16,False,23.22709818347961,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,16,False,21.060820123389288,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,16,False,24.817266495570255,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,16,False,24.452000668106102,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,16,False,24.228563989302152,True,True,Paracetamol,1.0
+Paracetamol,2026-11-12,27,True,26.53125905969371,True,True,Paracetamol,1.0
+DMSO,08-12-2026,1,False,7.721516799712641,False,False,Unknown,0.2105
+DMSO,08-12-2026,1,False,8.8423304073509,False,False,Unknown,0.1491
+DMSO,08-12-2026,1,False,5.965751761963741,False,False,Unknown,0.0996
+DMSO,08-12-2026,1,False,5.202280236444189,False,False,Unknown,0.1129
+DMSO,08-12-2026,1,False,10.807519859318644,True,False,Unknown,0.5369
+DMSO,08-12-2026,1,False,11.030607571215425,True,False,Unknown,0.7993
+DMSO,08-12-2026,1,False,8.410813425547607,False,False,Unknown,0.6065
+DMSO,08-12-2026,1,False,8.410813425547607,False,False,Unknown,0.6065
+DMSO,08-12-2026,1,False,8.8423304073509,False,False,Unknown,0.1491
+DMSO,08-12-2026,1,False,8.316034162234898,False,False,Unknown,0.3697
+DMSO,08-12-2026,1,False,5.202280236444189,False,False,Unknown,0.1129
+DMSO,08-12-2026,1,False,11.394081219587763,True,False,Unknown,0.684
+DMSO,08-12-2026,1,False,8.538784312515931,True,False,Unknown,0.6962
+DMSO,08-12-2026,1,False,11.439616150773688,True,False,Unknown,0.3945
+DMSO,08-12-2026,1,False,5.805572873982215,False,False,Unknown,0.2303
+DMSO,08-12-2026,1,False,9.11377668864454,False,False,Unknown,0.6889
+DMSO,08-12-2026,1,False,12.544425106356604,True,False,Unknown,0.6013
+DMSO,08-12-2026,1,False,9.289277330930119,False,False,Unknown,0.3468
+DMSO,08-12-2026,1,False,8.538784312515931,True,False,Unknown,0.6962
+DMSO,08-12-2026,1,False,11.030607571215425,True,False,Unknown,0.7993
+DMSO,08-12-2026,2,False,12.482156793467716,True,False,Unknown,0.6424
+DMSO,08-12-2026,2,False,10.621568289816958,False,False,Unknown,0.3327
+DMSO,08-12-2026,2,False,9.613251731289184,True,False,Unknown,0.6983
+DMSO,08-12-2026,2,False,12.690331064600755,True,False,Unknown,0.7797
+DMSO,08-12-2026,2,False,10.290493146273986,True,False,Unknown,0.7023
+DMSO,08-12-2026,2,False,11.612280889989732,True,False,Unknown,0.4932
+DMSO,08-12-2026,2,False,9.474028519248218,True,False,Unknown,0.2662
+DMSO,08-12-2026,2,False,12.325060995196472,True,False,Unknown,0.793
+DMSO,08-12-2026,2,False,11.46512960702169,True,False,Unknown,0.8084
+DMSO,08-12-2026,2,False,11.636891933274411,False,False,Unknown,0.2348
+DMSO,08-12-2026,2,False,10.555244455458066,False,False,Unknown,0.5506
+DMSO,08-12-2026,2,False,10.637147940171905,True,False,Unknown,0.7591
+DMSO,08-12-2026,2,False,12.482156793467716,True,False,Unknown,0.6424
+DMSO,08-12-2026,2,False,12.927202236864456,True,False,Unknown,0.9259
+DMSO,08-12-2026,2,False,6.531532320049806,False,False,Unknown,0.1786
+DMSO,08-12-2026,2,False,11.740887154415587,True,False,Unknown,0.7919
+DMSO,08-12-2026,2,False,11.939045890126016,True,False,Unknown,0.8327
+DMSO,08-12-2026,2,False,10.548266262257558,True,False,Unknown,0.7451
+DMSO,08-12-2026,2,False,6.743455358265589,False,False,Unknown,0.4804
+DMSO,08-12-2026,2,False,13.441053450750521,False,False,Unknown,0.3487
+DMSO,08-12-2026,4,False,11.056364001693177,True,False,Unknown,0.8913
+DMSO,08-12-2026,4,False,12.183356296030952,False,False,Unknown,0.593
+DMSO,08-12-2026,4,False,12.795779025314754,True,False,Unknown,0.4826
+DMSO,08-12-2026,4,False,14.264349659093352,True,False,Unknown,0.6058
+DMSO,08-12-2026,4,False,14.162970507434471,True,False,Unknown,0.2905
+DMSO,08-12-2026,4,False,15.264196595848576,True,False,Unknown,0.9465
+DMSO,08-12-2026,4,False,14.553604796966095,True,False,Unknown,0.9257
+DMSO,08-12-2026,4,False,14.119882395416061,True,False,Unknown,0.5403
+DMSO,08-12-2026,4,False,16.9989901330884,True,False,Unknown,0.7715
+DMSO,08-12-2026,4,False,12.742495675716588,True,False,Unknown,0.6392
+DMSO,08-12-2026,4,False,13.417791149013699,True,False,Unknown,0.705
+DMSO,08-12-2026,4,False,14.61703784066106,True,False,Unknown,0.8687
+DMSO,08-12-2026,4,False,14.699755457540904,True,False,Unknown,0.2974
+DMSO,08-12-2026,4,False,15.46748912508253,True,False,Unknown,0.7641
+DMSO,08-12-2026,4,False,13.805567329632282,True,False,Unknown,0.7012
+DMSO,08-12-2026,4,False,15.3554518674467,True,False,Unknown,0.1979
+DMSO,08-12-2026,4,False,13.721949763759435,True,False,Unknown,0.8246
+DMSO,08-12-2026,4,False,12.96803100078886,True,False,Unknown,0.5894
+DMSO,08-12-2026,4,False,12.898731367409935,True,False,Unknown,0.719
+DMSO,08-12-2026,4,False,16.182542953797423,True,False,Unknown,0.9364
+DMSO,08-12-2026,8,False,19.77347470354997,True,True,DMSO,0.9829
+DMSO,08-12-2026,8,False,18.335039722012883,True,False,Unknown,0.9212
+DMSO,08-12-2026,8,False,18.117894982455685,True,True,DMSO,0.9812
+DMSO,08-12-2026,8,False,17.242350802507232,True,True,DMSO,0.9692
+DMSO,08-12-2026,8,False,15.155902504190035,True,False,Unknown,0.9234
+DMSO,08-12-2026,8,False,20.250716540351775,True,False,Unknown,0.802
+DMSO,08-12-2026,8,False,18.711695136515395,True,False,Unknown,0.8419
+DMSO,08-12-2026,8,False,19.613488560506724,True,False,Unknown,0.8455
+DMSO,08-12-2026,8,False,19.093789225119796,True,True,DMSO,0.9518
+DMSO,08-12-2026,8,False,19.81071471536801,True,False,Unknown,0.7187
+DMSO,08-12-2026,8,False,17.042549711324654,True,False,Unknown,0.9124
+DMSO,08-12-2026,8,False,19.20343947255413,True,False,Unknown,0.9306
+DMSO,08-12-2026,8,False,18.1264688452235,True,True,DMSO,0.9747
+DMSO,08-12-2026,8,False,16.31331814370638,True,False,Unknown,0.9422
+DMSO,08-12-2026,8,False,16.75921754836008,True,False,Unknown,0.7471
+DMSO,08-12-2026,8,False,18.636848187803807,True,True,DMSO,0.9765
+DMSO,08-12-2026,8,False,16.447545392890635,True,False,Unknown,0.8411
+DMSO,08-12-2026,8,False,17.000919133466876,True,True,DMSO,0.96
+DMSO,08-12-2026,8,False,16.780904282552356,True,False,Unknown,0.8134
+DMSO,08-12-2026,8,False,18.90612086350314,True,False,Unknown,0.9152
+DMSO,08-12-2026,16,False,21.712960813460644,True,False,Unknown,0.9144
+DMSO,08-12-2026,16,False,21.89148387558125,True,False,Unknown,0.9283
+DMSO,08-12-2026,16,False,21.762648067008175,True,False,Unknown,0.9389
+DMSO,08-12-2026,16,False,21.43554914007382,True,True,DMSO,0.9702
+DMSO,08-12-2026,16,False,24.08726744849948,True,True,DMSO,0.9665
+DMSO,08-12-2026,16,False,23.807358458250317,True,True,DMSO,0.9629
+DMSO,08-12-2026,16,False,22.7994336351243,True,False,Unknown,0.871
+DMSO,08-12-2026,16,False,21.501778218324137,True,False,Unknown,0.9221
+DMSO,08-12-2026,16,False,23.948394548799584,True,True,DMSO,0.9579
+DMSO,08-12-2026,16,False,23.74494615767689,True,True,DMSO,0.9679
+DMSO,08-12-2026,16,False,22.984754490939764,True,True,DMSO,0.9572
+DMSO,08-12-2026,16,False,24.557993049929266,True,False,Unknown,0.9479
+DMSO,08-12-2026,16,False,21.696133154047804,True,True,DMSO,0.952
+DMSO,08-12-2026,16,False,24.159468031016885,True,False,Unknown,0.9418
+DMSO,08-12-2026,16,False,24.492240096753342,True,False,Unknown,0.9372
+DMSO,08-12-2026,16,False,25.230063120209483,True,False,Unknown,0.9229
+DMSO,08-12-2026,16,False,21.679724014145812,True,False,Unknown,0.8922
+DMSO,08-12-2026,16,False,20.39827393813844,True,True,DMSO,0.9691
+DMSO,08-12-2026,16,False,22.00086655267673,True,True,DMSO,0.962
+DMSO,08-12-2026,16,False,22.894909392411158,True,False,Unknown,0.9458
+DMSO,08-12-2026,26,True,26.960920978751183,True,True,DMSO,0.9576
+DMSO,2026-12-10,1,False,9.562990190820377,True,True,DMSO,0.9755
+DMSO,2026-12-10,1,False,10.996326389001556,False,False,Unknown,0.658
+DMSO,2026-12-10,1,False,9.142924244979593,False,False,Unknown,0.2656
+DMSO,2026-12-10,1,False,11.65942307038219,True,False,Unknown,0.2619
+DMSO,2026-12-10,1,False,10.877505318959791,False,False,Unknown,0.2506
+DMSO,2026-12-10,1,False,9.821274084861006,True,False,Unknown,0.3511
+DMSO,2026-12-10,1,False,9.627582502633244,True,False,Unknown,0.843
+DMSO,2026-12-10,1,False,11.503208589188983,False,False,Unknown,0.2544
+DMSO,2026-12-10,1,False,8.477942569735871,False,False,Unknown,0.3496
+DMSO,2026-12-10,1,False,10.562017409289883,False,False,Unknown,0.5513
+DMSO,2026-12-10,1,False,10.613555782627438,True,False,Unknown,0.5258
+DMSO,2026-12-10,1,False,13.1212443640201,True,False,Unknown,0.1507
+DMSO,2026-12-10,1,False,11.286527855171178,True,False,Unknown,0.5732
+DMSO,2026-12-10,1,False,10.011050238786892,True,False,Unknown,0.2237
+DMSO,2026-12-10,1,False,9.6754222246808,False,False,Unknown,0.6892
+DMSO,2026-12-10,1,False,8.277533442317072,True,False,Unknown,0.5272
+DMSO,2026-12-10,1,False,10.688645319107026,True,False,Unknown,0.9033
+DMSO,2026-12-10,1,False,8.477942569735871,False,False,Unknown,0.3496
+DMSO,2026-12-10,1,False,11.207925822800435,True,False,Unknown,0.4518
+DMSO,2026-12-10,1,False,13.135057836410272,True,False,Unknown,0.8334
+DMSO,2026-12-10,2,False,14.91374368486516,True,False,Unknown,0.81
+DMSO,2026-12-10,2,False,12.4635966404956,False,False,Unknown,0.2592
+DMSO,2026-12-10,2,False,10.96438356499005,True,False,Unknown,0.8916
+DMSO,2026-12-10,2,False,13.473432173969936,True,False,Unknown,0.893
+DMSO,2026-12-10,2,False,12.579579988304515,True,True,DMSO,0.9776
+DMSO,2026-12-10,2,False,13.005760944138814,True,False,Unknown,0.6899
+DMSO,2026-12-10,2,False,12.234644971715971,True,False,Unknown,0.8336
+DMSO,2026-12-10,2,False,13.62909196003988,True,False,Unknown,0.846
+DMSO,2026-12-10,2,False,15.646268065322655,True,False,Unknown,0.6332
+DMSO,2026-12-10,2,False,11.93845097528332,True,False,Unknown,0.5578
+DMSO,2026-12-10,2,False,13.67871358739012,False,False,Unknown,0.3934
+DMSO,2026-12-10,2,False,13.276970551917875,True,False,Unknown,0.7684
+DMSO,2026-12-10,2,False,13.432598393227208,True,False,Unknown,0.5912
+DMSO,2026-12-10,2,False,12.81921097006102,True,False,Unknown,0.9002
+DMSO,2026-12-10,2,False,11.353784757012958,True,False,Unknown,0.7185
+DMSO,2026-12-10,2,False,14.070272674255369,True,True,DMSO,0.975
+DMSO,2026-12-10,2,False,12.35344397513514,True,False,Unknown,0.9296
+DMSO,2026-12-10,2,False,13.282485041921667,True,False,Unknown,0.6712
+DMSO,2026-12-10,2,False,13.017009403236399,True,False,Unknown,0.651
+DMSO,2026-12-10,2,False,14.936556354620391,True,False,Unknown,0.4148
+DMSO,2026-12-10,4,False,15.977036652245184,True,True,DMSO,0.9652
+DMSO,2026-12-10,4,False,16.584392479206084,True,False,Unknown,0.8461
+DMSO,2026-12-10,4,False,17.93418401510663,True,True,DMSO,0.9837
+DMSO,2026-12-10,4,False,15.565940881115692,True,True,DMSO,0.9853
+DMSO,2026-12-10,4,False,16.603948610294502,True,True,DMSO,0.9851
+DMSO,2026-12-10,4,False,14.491250306342087,True,False,Unknown,0.8217
+DMSO,2026-12-10,4,False,16.522173562089108,True,False,Unknown,0.9098
+DMSO,2026-12-10,4,False,17.064770763044013,False,False,Unknown,0.525
+DMSO,2026-12-10,4,False,17.807172666004135,True,True,DMSO,0.9626
+DMSO,2026-12-10,4,False,17.878013816501664,True,False,Unknown,0.5467
+DMSO,2026-12-10,4,False,17.389978496854358,True,True,DMSO,0.9861
+DMSO,2026-12-10,4,False,19.54313811810433,True,True,DMSO,0.962
+DMSO,2026-12-10,4,False,18.928548997259718,True,True,DMSO,0.9582
+DMSO,2026-12-10,4,False,19.337918539763194,True,False,Unknown,0.8177
+DMSO,2026-12-10,4,False,16.159257827376475,True,False,Unknown,0.871
+DMSO,2026-12-10,4,False,17.507743317822364,True,False,Unknown,0.7711
+DMSO,2026-12-10,4,False,16.4553816644964,True,False,Unknown,0.615
+DMSO,2026-12-10,4,False,17.296224522080333,True,False,Unknown,0.4593
+DMSO,2026-12-10,4,False,16.773861560972158,True,False,Unknown,0.752
+DMSO,2026-12-10,4,False,17.45795077983191,True,True,DMSO,0.9701
+DMSO,2026-12-10,8,False,21.143885172173647,True,False,Unknown,0.946
+DMSO,2026-12-10,8,False,23.3993418068281,True,False,Unknown,0.9445
+DMSO,2026-12-10,8,False,21.050819820150068,True,True,DMSO,0.9688
+DMSO,2026-12-10,8,False,20.06961882683989,True,True,DMSO,0.9881
+DMSO,2026-12-10,8,False,23.979827769837286,True,False,Unknown,0.8852
+DMSO,2026-12-10,8,False,20.97650376078265,True,True,DMSO,0.9758
+DMSO,2026-12-10,8,False,22.121784719735224,True,False,Unknown,0.8365
+DMSO,2026-12-10,8,False,19.640096531315002,True,False,Unknown,0.8462
+DMSO,2026-12-10,8,False,22.370118416460752,True,True,DMSO,0.9855
+DMSO,2026-12-10,8,False,21.743458030236624,True,False,Unknown,0.826
+DMSO,2026-12-10,8,False,20.28669783461451,True,False,Unknown,0.91
+DMSO,2026-12-10,8,False,22.68937650840627,True,True,DMSO,0.9881
+DMSO,2026-12-10,8,False,22.653757824658204,True,False,Unknown,0.9386
+DMSO,2026-12-10,8,False,23.82691253826073,True,False,Unknown,0.6878
+DMSO,2026-12-10,8,False,19.396974608321848,True,False,Unknown,0.9296
+DMSO,2026-12-10,8,False,24.71435766500432,True,False,Unknown,0.869
+DMSO,2026-12-10,8,False,21.752950079127974,True,False,Unknown,0.9373
+DMSO,2026-12-10,8,False,23.48627216205066,True,False,Unknown,0.8771
+DMSO,2026-12-10,8,False,23.766731697841387,True,False,Unknown,0.8922
+DMSO,2026-12-10,8,False,20.45525705703252,True,False,Unknown,0.8195
+DMSO,2026-12-10,16,False,30.184340999643236,True,True,DMSO,0.9589
+DMSO,2026-12-10,16,False,29.810989190644495,True,True,DMSO,0.9811
+DMSO,2026-12-10,16,False,28.01712875396256,True,False,Unknown,0.9166
+DMSO,2026-12-10,16,False,25.100287892423147,True,True,DMSO,0.9577
+DMSO,2026-12-10,16,False,27.969376880002272,True,True,DMSO,0.9679
+DMSO,2026-12-10,16,False,26.634908845146793,True,True,DMSO,0.9524
+DMSO,2026-12-10,16,False,31.5585200749929,True,True,DMSO,0.9511
+DMSO,2026-12-10,16,False,30.46931912988948,True,True,DMSO,0.978
+DMSO,2026-12-10,16,False,30.228891467704734,True,False,Unknown,0.9141
+DMSO,2026-12-10,16,False,29.26128019209519,True,False,Unknown,0.9243
+DMSO,2026-12-10,16,False,30.577927474405328,True,True,DMSO,0.9913
+DMSO,2026-12-10,16,False,27.725854373037503,True,True,DMSO,0.9811
+DMSO,2026-12-10,16,False,29.269556575434148,True,False,Unknown,0.9408
+DMSO,2026-12-10,16,False,28.90597231995729,True,True,DMSO,0.9604
+DMSO,2026-12-10,16,False,28.018253334408566,True,False,Unknown,0.9278
+DMSO,2026-12-10,16,False,29.36446626019206,True,True,DMSO,0.9675
+DMSO,2026-12-10,16,False,26.00595207329506,True,True,DMSO,0.9893
+DMSO,2026-12-10,16,False,28.410050265657908,True,True,DMSO,0.9845
+DMSO,2026-12-10,16,False,29.553935837064238,True,True,DMSO,0.9681
+DMSO,2026-12-10,16,False,28.57441092340815,True,False,Unknown,0.8157
+DMSO,2026-12-10,32,False,37.32644334650978,True,True,DMSO,0.9713
+DMSO,2026-12-10,32,False,38.20340715759765,True,True,DMSO,0.9819
+DMSO,2026-12-10,32,False,36.250858744967296,True,True,DMSO,0.9757
+DMSO,2026-12-10,32,False,36.45529016560957,True,True,DMSO,0.9683
+DMSO,2026-12-10,32,False,37.053491979473556,True,True,DMSO,0.9548
+DMSO,2026-12-10,32,False,36.648065435234386,True,True,DMSO,0.9643
+DMSO,2026-12-10,32,False,34.31038489623439,True,True,DMSO,0.9815
+DMSO,2026-12-10,32,False,36.638896195797614,True,True,DMSO,0.9863
+DMSO,2026-12-10,32,False,38.40879026490373,True,True,DMSO,0.9678
+DMSO,2026-12-10,32,False,35.089068573770724,True,True,DMSO,0.9777
+DMSO,2026-12-10,32,False,33.72523845919167,True,True,DMSO,0.9844
+DMSO,2026-12-10,32,False,33.295645628095656,True,True,DMSO,0.9574
+DMSO,2026-12-10,32,False,36.67366545541169,True,True,DMSO,0.9789
+DMSO,2026-12-10,32,False,35.404100026319945,True,True,DMSO,0.9779
+DMSO,2026-12-10,32,False,35.93692397771418,True,False,Unknown,0.9492
+DMSO,2026-12-10,32,False,40.4930573287821,True,True,DMSO,0.9852
+DMSO,2026-12-10,32,False,34.26269440298335,True,True,DMSO,0.9706
+DMSO,2026-12-10,32,False,32.77203097708832,True,True,DMSO,0.977
+DMSO,2026-12-10,32,False,38.65424232251808,True,True,DMSO,0.9682
+DMSO,2026-12-10,32,False,36.55186972973954,True,False,Unknown,0.9146
+DMSO,2026-12-10,59,True,43.9702825374545,True,True,DMSO,0.9742
+Potassium Nitrate,07-12-2026,1,False,26.53217038481032,False,False,Unknown,0.2764
+Potassium Nitrate,07-12-2026,1,False,26.65976233577369,True,False,Unknown,0.6089
+Potassium Nitrate,07-12-2026,1,False,25.808788216840796,True,False,Unknown,0.4686
+Potassium Nitrate,07-12-2026,1,False,27.11794154568998,True,False,Unknown,0.7275
+Potassium Nitrate,07-12-2026,1,False,26.191770004482922,True,False,Unknown,0.289
+Potassium Nitrate,07-12-2026,1,False,28.878386901537,True,False,Unknown,0.4604
+Potassium Nitrate,07-12-2026,1,False,26.53217038481032,False,False,Unknown,0.2764
+Potassium Nitrate,07-12-2026,1,False,26.65976233577369,True,False,Unknown,0.6089
+Potassium Nitrate,07-12-2026,1,False,27.11794154568998,True,False,Unknown,0.7275
+Potassium Nitrate,07-12-2026,1,False,29.265172689416502,True,False,Unknown,0.5537
+Potassium Nitrate,07-12-2026,1,False,14.041320171179025,True,False,Unknown,0.1982
+Potassium Nitrate,07-12-2026,1,False,14.290462737796673,True,False,Unknown,0.4764
+Potassium Nitrate,07-12-2026,1,False,13.911547878833566,False,False,Unknown,0.2034
+Potassium Nitrate,07-12-2026,1,False,26.325967924768527,True,False,Unknown,0.2888
+Potassium Nitrate,07-12-2026,1,False,13.911547878833566,False,False,Unknown,0.2034
+Potassium Nitrate,07-12-2026,1,False,13.14682526326773,False,False,Unknown,0.3183
+Potassium Nitrate,07-12-2026,1,False,25.808788216840796,True,False,Unknown,0.4686
+Potassium Nitrate,07-12-2026,1,False,21.61718005614923,True,False,Unknown,0.5159
+Potassium Nitrate,07-12-2026,1,False,14.041320171179025,True,False,Unknown,0.1982
+Potassium Nitrate,07-12-2026,1,False,26.325967924768527,True,False,Unknown,0.2888
+Potassium Nitrate,07-12-2026,2,False,28.177511309970683,True,False,Unknown,0.5334
+Potassium Nitrate,07-12-2026,2,False,36.23002560053468,False,False,Unknown,0.3794
+Potassium Nitrate,07-12-2026,2,False,36.045283287363894,True,False,Unknown,0.42
+Potassium Nitrate,07-12-2026,2,False,28.35648819603977,True,False,Unknown,0.3307
+Potassium Nitrate,07-12-2026,2,False,27.10236940992122,False,False,Unknown,0.3288
+Potassium Nitrate,07-12-2026,2,False,30.049523899231634,True,False,Unknown,0.7695
+Potassium Nitrate,07-12-2026,2,False,32.68594900825091,True,False,Unknown,0.5775
+Potassium Nitrate,07-12-2026,2,False,26.984687117637826,True,False,Unknown,0.6715
+Potassium Nitrate,07-12-2026,2,False,24.425084772714275,True,False,Unknown,0.5542
+Potassium Nitrate,07-12-2026,2,False,27.633975308215522,True,False,Unknown,0.3651
+Potassium Nitrate,07-12-2026,2,False,24.425084772714275,True,False,Unknown,0.5542
+Potassium Nitrate,07-12-2026,2,False,27.633975308215522,True,False,Unknown,0.3651
+Potassium Nitrate,07-12-2026,2,False,25.301350275766165,True,False,Unknown,0.408
+Potassium Nitrate,07-12-2026,2,False,26.895726907958075,True,False,Unknown,0.5237
+Potassium Nitrate,07-12-2026,2,False,29.30675079315828,True,False,Unknown,0.6519
+Potassium Nitrate,07-12-2026,2,False,18.943471385921256,True,False,Unknown,0.4229
+Potassium Nitrate,07-12-2026,2,False,25.083255036926605,True,False,Unknown,0.4831
+Potassium Nitrate,07-12-2026,2,False,25.15658821186195,False,False,Unknown,0.3969
+Potassium Nitrate,07-12-2026,2,False,31.90431092251407,True,False,Unknown,0.5375
+Potassium Nitrate,07-12-2026,2,False,16.891048326297867,True,False,Unknown,0.3634
+Potassium Nitrate,07-12-2026,4,False,27.983323503666064,True,False,Unknown,0.4048
+Potassium Nitrate,07-12-2026,4,False,26.216507834649487,True,False,Unknown,0.5205
+Potassium Nitrate,07-12-2026,4,False,37.52002956846803,True,False,Unknown,0.3604
+Potassium Nitrate,07-12-2026,4,False,42.74188890183153,True,False,Unknown,0.3921
+Potassium Nitrate,07-12-2026,4,False,31.44877935527624,True,False,Unknown,0.5273
+Potassium Nitrate,07-12-2026,4,False,36.87634730492107,True,False,Unknown,0.5941
+Potassium Nitrate,07-12-2026,4,False,32.88604829482676,True,False,Unknown,0.5983
+Potassium Nitrate,07-12-2026,4,False,37.21499802083405,True,False,Unknown,0.4671
+Potassium Nitrate,07-12-2026,4,False,44.26541930162584,True,False,Unknown,0.4283
+Potassium Nitrate,07-12-2026,4,False,38.203019869309685,True,False,Unknown,0.3673
+Potassium Nitrate,07-12-2026,4,False,39.39521870464584,True,False,Unknown,0.6942
+Potassium Nitrate,07-12-2026,4,False,36.01345701313488,True,False,Unknown,0.6032
+Potassium Nitrate,07-12-2026,4,False,39.097294554860156,True,False,Unknown,0.634
+Potassium Nitrate,07-12-2026,4,False,40.30617101061205,True,False,Unknown,0.3941
+Potassium Nitrate,07-12-2026,4,False,40.66649689995511,True,False,Unknown,0.4771
+Potassium Nitrate,07-12-2026,4,False,38.56503144266594,True,False,Unknown,0.422
+Potassium Nitrate,07-12-2026,4,False,31.956223315790393,True,False,Unknown,0.3982
+Potassium Nitrate,07-12-2026,4,False,42.006328122932864,True,False,Unknown,0.5754
+Potassium Nitrate,07-12-2026,4,False,44.402266944206204,True,False,Unknown,0.6798
+Potassium Nitrate,07-12-2026,4,False,31.15486757774929,True,False,Unknown,0.5218
+Potassium Nitrate,07-12-2026,8,False,41.54659421331253,True,False,Unknown,0.5894
+Potassium Nitrate,07-12-2026,8,False,43.152142628016335,True,False,Unknown,0.5394
+Potassium Nitrate,07-12-2026,8,False,53.614470970515534,True,False,Unknown,0.4862
+Potassium Nitrate,07-12-2026,8,False,55.347041114169855,True,False,Unknown,0.6166
+Potassium Nitrate,07-12-2026,8,False,53.28464696512264,True,False,Unknown,0.6141
+Potassium Nitrate,07-12-2026,8,False,45.635231980996856,True,False,Unknown,0.5512
+Potassium Nitrate,07-12-2026,8,False,52.80926584641814,True,False,Unknown,0.4772
+Potassium Nitrate,07-12-2026,8,False,54.137424130419255,True,False,Unknown,0.4829
+Potassium Nitrate,07-12-2026,8,False,46.72114559699393,True,False,Unknown,0.5351
+Potassium Nitrate,07-12-2026,8,False,49.641195358368435,True,False,Unknown,0.5315
+Potassium Nitrate,07-12-2026,8,False,41.42380002819933,True,False,Unknown,0.5991
+Potassium Nitrate,07-12-2026,8,False,58.89134035682675,True,False,Unknown,0.4906
+Potassium Nitrate,07-12-2026,8,False,45.46956415621703,True,False,Unknown,0.5971
+Potassium Nitrate,07-12-2026,8,False,50.76026658675505,True,False,Unknown,0.4414
+Potassium Nitrate,07-12-2026,8,False,46.479282146324806,True,False,Unknown,0.6384
+Potassium Nitrate,07-12-2026,8,False,52.30333491236776,True,False,Unknown,0.5626
+Potassium Nitrate,07-12-2026,8,False,50.30332987990209,True,False,Unknown,0.6384
+Potassium Nitrate,07-12-2026,8,False,54.58046476145937,True,False,Unknown,0.492
+Potassium Nitrate,07-12-2026,8,False,49.05891560244734,True,False,Unknown,0.6338
+Potassium Nitrate,07-12-2026,8,False,48.9238441854935,True,False,Unknown,0.6305
+Potassium Nitrate,07-12-2026,16,False,61.74105422589647,True,False,Unknown,0.6385
+Potassium Nitrate,07-12-2026,16,False,65.70929228988517,True,False,Unknown,0.4848
+Potassium Nitrate,07-12-2026,16,False,64.00589778915864,True,False,Unknown,0.577
+Potassium Nitrate,07-12-2026,16,False,73.1081892166392,True,False,Unknown,0.5838
+Potassium Nitrate,07-12-2026,16,False,66.7292367393562,True,False,Unknown,0.5841
+Potassium Nitrate,07-12-2026,16,False,66.70442867862847,True,False,Unknown,0.5687
+Potassium Nitrate,07-12-2026,16,False,59.99836587207539,True,False,Unknown,0.4927
+Potassium Nitrate,07-12-2026,16,False,61.912285491903624,True,False,Unknown,0.4753
+Potassium Nitrate,07-12-2026,16,False,66.89246296695629,True,False,Unknown,0.4789
+Potassium Nitrate,07-12-2026,16,False,73.12324550508046,True,False,Unknown,0.6193
+Potassium Nitrate,07-12-2026,16,False,67.46845188936312,True,False,Unknown,0.5813
+Potassium Nitrate,07-12-2026,16,False,60.21805702854064,True,False,Unknown,0.5993
+Potassium Nitrate,07-12-2026,16,False,71.0341573459391,True,False,Unknown,0.5994
+Potassium Nitrate,07-12-2026,16,False,73.05799214893328,True,False,Unknown,0.5715
+Potassium Nitrate,07-12-2026,16,False,63.15521064369347,True,False,Unknown,0.5342
+Potassium Nitrate,07-12-2026,16,False,67.8363528857926,True,False,Unknown,0.5478
+Potassium Nitrate,07-12-2026,16,False,62.61747729840482,True,False,Unknown,0.6361
+Potassium Nitrate,07-12-2026,16,False,69.04960226350583,True,False,Unknown,0.5287
+Potassium Nitrate,07-12-2026,16,False,67.07347224704381,True,False,Unknown,0.6193
+Potassium Nitrate,07-12-2026,16,False,71.65605354153688,True,False,Unknown,0.5154
+Potassium Nitrate,07-12-2026,24,True,77.2504100134916,True,False,Unknown,0.5685
+Potassium Nitrate,08-12-2026,1,False,17.45859748993348,True,False,Unknown,0.4463
+Potassium Nitrate,08-12-2026,1,False,17.108098952753625,True,False,Unknown,0.4306
+Potassium Nitrate,08-12-2026,1,False,23.152573442047686,True,False,Unknown,0.5338
+Potassium Nitrate,08-12-2026,1,False,26.631865286929287,True,False,Unknown,0.369
+Potassium Nitrate,08-12-2026,1,False,9.258150261584817,False,False,Unknown,0.1777
+Potassium Nitrate,08-12-2026,1,False,18.235746666240594,False,False,Unknown,0.2418
+Potassium Nitrate,08-12-2026,1,False,17.45859748993348,True,False,Unknown,0.4463
+Potassium Nitrate,08-12-2026,1,False,19.088690241173598,False,False,Unknown,0.2563
+Potassium Nitrate,08-12-2026,1,False,23.946062544533213,True,False,Unknown,0.4013
+Potassium Nitrate,08-12-2026,1,False,18.235746666240594,False,False,Unknown,0.2418
+Potassium Nitrate,08-12-2026,1,False,25.046436710637423,True,False,Unknown,0.4331
+Potassium Nitrate,08-12-2026,1,False,26.631865286929287,True,False,Unknown,0.369
+Potassium Nitrate,08-12-2026,1,False,24.71547476057054,True,False,Unknown,0.3709
+Potassium Nitrate,08-12-2026,1,False,21.90036026405269,True,False,Unknown,0.4235
+Potassium Nitrate,08-12-2026,1,False,15.623730817414131,False,False,Unknown,0.2137
+Potassium Nitrate,08-12-2026,1,False,21.740539522108357,True,False,Unknown,0.3974
+Potassium Nitrate,08-12-2026,1,False,28.208800094496997,True,False,Unknown,0.5877
+Potassium Nitrate,08-12-2026,1,False,22.08947709711049,True,False,Unknown,0.3857
+Potassium Nitrate,08-12-2026,1,False,14.267501633402096,False,False,Unknown,0.5078
+Potassium Nitrate,08-12-2026,1,False,9.258150261584817,False,False,Unknown,0.1777
+Potassium Nitrate,08-12-2026,2,False,26.23614274154494,True,False,Unknown,0.4389
+Potassium Nitrate,08-12-2026,2,False,25.75687940044473,True,False,Unknown,0.4397
+Potassium Nitrate,08-12-2026,2,False,20.61605322371845,True,False,Unknown,0.4254
+Potassium Nitrate,08-12-2026,2,False,24.91984707268897,True,False,Unknown,0.2638
+Potassium Nitrate,08-12-2026,2,False,26.660945190798888,True,False,Unknown,0.4324
+Potassium Nitrate,08-12-2026,2,False,27.430027735765677,True,False,Unknown,0.6727
+Potassium Nitrate,08-12-2026,2,False,23.668542663841144,True,False,Unknown,0.3287
+Potassium Nitrate,08-12-2026,2,False,12.99989464224874,True,False,Unknown,0.2205
+Potassium Nitrate,08-12-2026,2,False,19.172607066077678,False,False,Unknown,0.2773
+Potassium Nitrate,08-12-2026,2,False,25.7872343046341,True,False,Unknown,0.6327
+Potassium Nitrate,08-12-2026,2,False,24.24622225747775,True,False,Unknown,0.7623
+Potassium Nitrate,08-12-2026,2,False,16.96261948518493,False,False,Unknown,0.361
+Potassium Nitrate,08-12-2026,2,False,29.48842250933847,True,False,Unknown,0.5867
+Potassium Nitrate,08-12-2026,2,False,27.613590861907387,True,False,Unknown,0.5784
+Potassium Nitrate,08-12-2026,2,False,29.160229300112853,True,False,Unknown,0.3624
+Potassium Nitrate,08-12-2026,2,False,22.390980887273667,True,False,Unknown,0.6526
+Potassium Nitrate,08-12-2026,2,False,24.455414831479892,True,False,Unknown,0.4331
+Potassium Nitrate,08-12-2026,2,False,17.340123115809806,True,False,Unknown,0.3531
+Potassium Nitrate,08-12-2026,2,False,30.393360250416674,True,False,Unknown,0.324
+Potassium Nitrate,08-12-2026,2,False,27.467241602511113,True,False,Unknown,0.5171
+Potassium Nitrate,08-12-2026,4,False,35.19909212389868,True,False,Unknown,0.5352
+Potassium Nitrate,08-12-2026,4,False,34.305290301655695,True,False,Unknown,0.3632
+Potassium Nitrate,08-12-2026,4,False,34.202599622515045,True,False,Unknown,0.4108
+Potassium Nitrate,08-12-2026,4,False,29.02387599509059,True,False,Unknown,0.5348
+Potassium Nitrate,08-12-2026,4,False,36.929419457869734,True,False,Unknown,0.5289
+Potassium Nitrate,08-12-2026,4,False,34.66837263854038,True,False,Unknown,0.6391
+Potassium Nitrate,08-12-2026,4,False,35.6618307940676,True,False,Unknown,0.4401
+Potassium Nitrate,08-12-2026,4,False,33.715568776073496,True,False,Unknown,0.3307
+Potassium Nitrate,08-12-2026,4,False,34.70958782241201,True,False,Unknown,0.5536
+Potassium Nitrate,08-12-2026,4,False,37.573590737097206,True,False,Unknown,0.4752
+Potassium Nitrate,08-12-2026,4,False,37.61631651179592,True,False,Unknown,0.4078
+Potassium Nitrate,08-12-2026,4,False,30.510566710349032,False,False,Unknown,0.4501
+Potassium Nitrate,08-12-2026,4,False,34.18166674420684,True,False,Unknown,0.3972
+Potassium Nitrate,08-12-2026,4,False,35.946234394684105,True,False,Unknown,0.6589
+Potassium Nitrate,08-12-2026,4,False,31.74845171805711,True,False,Unknown,0.6325
+Potassium Nitrate,08-12-2026,4,False,36.71800885502011,True,False,Unknown,0.4241
+Potassium Nitrate,08-12-2026,4,False,32.82523676576306,True,False,Unknown,0.4798
+Potassium Nitrate,08-12-2026,4,False,39.51523642444855,True,False,Unknown,0.3473
+Potassium Nitrate,08-12-2026,4,False,31.216423933834005,True,False,Unknown,0.5895
+Potassium Nitrate,08-12-2026,4,False,30.632333579451135,True,False,Unknown,0.5606
+Potassium Nitrate,08-12-2026,8,False,35.847825569789165,True,False,Unknown,0.5526
+Potassium Nitrate,08-12-2026,8,False,37.22975536610135,True,False,Unknown,0.3888
+Potassium Nitrate,08-12-2026,8,False,39.86040805273123,True,False,Unknown,0.5777
+Potassium Nitrate,08-12-2026,8,False,52.06846911408445,True,False,Unknown,0.6378
+Potassium Nitrate,08-12-2026,8,False,42.91006321636874,True,False,Unknown,0.5363
+Potassium Nitrate,08-12-2026,8,False,44.36762310044047,True,False,Unknown,0.5344
+Potassium Nitrate,08-12-2026,8,False,44.209900891509506,True,False,Unknown,0.5885
+Potassium Nitrate,08-12-2026,8,False,48.71301231073133,True,False,Unknown,0.5391
+Potassium Nitrate,08-12-2026,8,False,36.107245858108875,True,False,Unknown,0.5911
+Potassium Nitrate,08-12-2026,8,False,42.62595025401398,True,False,Unknown,0.5252
+Potassium Nitrate,08-12-2026,8,False,49.08567195646387,True,False,Unknown,0.5689
+Potassium Nitrate,08-12-2026,8,False,44.40815498395309,True,False,Unknown,0.5706
+Potassium Nitrate,08-12-2026,8,False,38.15681943262696,True,False,Unknown,0.4186
+Potassium Nitrate,08-12-2026,8,False,43.02747591017998,True,False,Unknown,0.5297
+Potassium Nitrate,08-12-2026,8,False,39.871981556198826,True,False,Unknown,0.3967
+Potassium Nitrate,08-12-2026,8,False,40.0358045984327,True,False,Unknown,0.5291
+Potassium Nitrate,08-12-2026,8,False,42.28764083509275,True,False,Unknown,0.4965
+Potassium Nitrate,08-12-2026,8,False,39.592528163732545,True,False,Unknown,0.5096
+Potassium Nitrate,08-12-2026,8,False,39.97780026238162,True,False,Unknown,0.6146
+Potassium Nitrate,08-12-2026,8,False,41.459741106297614,True,False,Unknown,0.5328
+Potassium Nitrate,08-12-2026,16,False,56.120411568865144,True,False,Unknown,0.5685
+Potassium Nitrate,08-12-2026,16,False,55.03230367859164,True,False,Unknown,0.4088
+Potassium Nitrate,08-12-2026,16,False,62.752261252415956,True,False,Unknown,0.4744
+Potassium Nitrate,08-12-2026,16,False,66.99252555405597,True,False,Unknown,0.5681
+Potassium Nitrate,08-12-2026,16,False,53.48921326943212,True,False,Unknown,0.5114
+Potassium Nitrate,08-12-2026,16,False,50.34448681647065,True,False,Unknown,0.5025
+Potassium Nitrate,08-12-2026,16,False,58.21836775087711,True,False,Unknown,0.554
+Potassium Nitrate,08-12-2026,16,False,51.640441140034426,True,False,Unknown,0.5621
+Potassium Nitrate,08-12-2026,16,False,61.33542167875152,True,False,Unknown,0.5417
+Potassium Nitrate,08-12-2026,16,False,52.40136570706206,True,False,Unknown,0.5409
+Potassium Nitrate,08-12-2026,16,False,61.72061278046667,True,False,Unknown,0.6052
+Potassium Nitrate,08-12-2026,16,False,50.63307198495029,True,False,Unknown,0.4734
+Potassium Nitrate,08-12-2026,16,False,56.93588152758918,True,False,Unknown,0.5751
+Potassium Nitrate,08-12-2026,16,False,56.051394531235566,True,False,Unknown,0.6538
+Potassium Nitrate,08-12-2026,16,False,52.347996171658295,True,False,Unknown,0.5075
+Potassium Nitrate,08-12-2026,16,False,52.85705027014054,True,False,Unknown,0.5577
+Potassium Nitrate,08-12-2026,16,False,59.09423406531065,True,False,Unknown,0.5456
+Potassium Nitrate,08-12-2026,16,False,54.19932728005748,True,False,Unknown,0.5396
+Potassium Nitrate,08-12-2026,16,False,49.63004482418666,True,False,Unknown,0.5922
+Potassium Nitrate,08-12-2026,16,False,53.57326419313543,True,False,Unknown,0.5958
+Potassium Nitrate,08-12-2026,32,False,71.51073111147355,True,False,Unknown,0.53
+Potassium Nitrate,08-12-2026,32,False,63.80497430013135,True,False,Unknown,0.4907
+Potassium Nitrate,08-12-2026,32,False,68.2853373010651,True,False,Unknown,0.5514
+Potassium Nitrate,08-12-2026,32,False,72.80658869780508,True,False,Unknown,0.5424
+Potassium Nitrate,08-12-2026,32,False,68.82827178556245,True,False,Unknown,0.5414
+Potassium Nitrate,08-12-2026,32,False,72.1397416959422,True,False,Unknown,0.4926
+Potassium Nitrate,08-12-2026,32,False,69.31748484464076,True,False,Unknown,0.5629
+Potassium Nitrate,08-12-2026,32,False,69.06721196463518,True,False,Unknown,0.505
+Potassium Nitrate,08-12-2026,32,False,68.57631019700777,True,False,Unknown,0.5675
+Potassium Nitrate,08-12-2026,32,False,66.70540892420767,True,False,Unknown,0.5407
+Potassium Nitrate,08-12-2026,32,False,71.71396357677465,True,False,Unknown,0.5841
+Potassium Nitrate,08-12-2026,32,False,69.6221836761815,True,False,Unknown,0.5329
+Potassium Nitrate,08-12-2026,32,False,70.14757655762565,True,False,Unknown,0.5592
+Potassium Nitrate,08-12-2026,32,False,66.82938340341846,True,False,Unknown,0.5185
+Potassium Nitrate,08-12-2026,32,False,70.40491401200154,True,False,Unknown,0.5451
+Potassium Nitrate,08-12-2026,32,False,68.32070336306116,True,False,Unknown,0.565
+Potassium Nitrate,08-12-2026,32,False,66.32694118638359,True,False,Unknown,0.5269
+Potassium Nitrate,08-12-2026,32,False,65.83535056500406,True,False,Unknown,0.5141
+Potassium Nitrate,08-12-2026,32,False,65.47529037394385,True,False,Unknown,0.5334
+Potassium Nitrate,08-12-2026,32,False,70.74676458538019,True,False,Unknown,0.5626
+Potassium Nitrate,08-12-2026,50,True,73.84461332336367,True,False,Unknown,0.5437
+Sodium Nitrate,08-12-2026,1,False,6.942475065501176,False,False,Unknown,0.3191
+Sodium Nitrate,08-12-2026,1,False,7.6805140635502545,False,False,Unknown,0.2109
+Sodium Nitrate,08-12-2026,1,False,6.222311679478314,False,False,Unknown,0.5486
+Sodium Nitrate,08-12-2026,1,False,7.53790198458183,False,False,Unknown,0.0916
+Sodium Nitrate,08-12-2026,1,False,8.297603410295542,False,False,Unknown,0.4685
+Sodium Nitrate,08-12-2026,1,False,7.37034179704626,False,False,Unknown,0.1598
+Sodium Nitrate,08-12-2026,1,False,7.37034179704626,False,False,Unknown,0.1598
+Sodium Nitrate,08-12-2026,1,False,5.12360933740743,False,False,Unknown,0.1499
+Sodium Nitrate,08-12-2026,1,False,8.23875215836425,False,False,Unknown,0.3617
+Sodium Nitrate,08-12-2026,1,False,6.724573492074146,False,False,Unknown,0.1084
+Sodium Nitrate,08-12-2026,1,False,5.12360933740743,False,False,Unknown,0.1499
+Sodium Nitrate,08-12-2026,1,False,4.476286836947197,False,False,Unknown,0.0984
+Sodium Nitrate,08-12-2026,1,False,7.5544569916760365,False,False,Unknown,0.1999
+Sodium Nitrate,08-12-2026,1,False,8.399151892826776,False,False,Unknown,0.2093
+Sodium Nitrate,08-12-2026,1,False,7.4726052958309515,False,False,Unknown,0.1519
+Sodium Nitrate,08-12-2026,1,False,8.633593604171843,False,False,Unknown,0.0908
+Sodium Nitrate,08-12-2026,1,False,6.942475065501176,False,False,Unknown,0.3191
+Sodium Nitrate,08-12-2026,1,False,8.399151892826776,False,False,Unknown,0.2093
+Sodium Nitrate,08-12-2026,1,False,7.6805140635502545,False,False,Unknown,0.2109
+Sodium Nitrate,08-12-2026,1,False,7.4726052958309515,False,False,Unknown,0.1519
+Sodium Nitrate,08-12-2026,2,False,9.379266540589148,False,False,Unknown,0.2857
+Sodium Nitrate,08-12-2026,2,False,9.675736691124165,False,False,Unknown,0.0711
+Sodium Nitrate,08-12-2026,2,False,7.288367176572594,False,False,Unknown,0.1254
+Sodium Nitrate,08-12-2026,2,False,9.082474293303422,False,False,Unknown,0.1041
+Sodium Nitrate,08-12-2026,2,False,9.910157857226837,False,False,Unknown,0.2869
+Sodium Nitrate,08-12-2026,2,False,8.612915945462982,False,False,Unknown,0.1044
+Sodium Nitrate,08-12-2026,2,False,6.671076947072354,False,False,Unknown,0.3315
+Sodium Nitrate,08-12-2026,2,False,6.80792863531956,False,False,Unknown,0.0848
+Sodium Nitrate,08-12-2026,2,False,9.306602859882165,False,False,Unknown,0.7915
+Sodium Nitrate,08-12-2026,2,False,8.344758892768986,False,False,Unknown,0.0801
+Sodium Nitrate,08-12-2026,2,False,9.200299989994562,False,False,Unknown,0.277
+Sodium Nitrate,08-12-2026,2,False,10.280928847609703,False,False,Unknown,0.7005
+Sodium Nitrate,08-12-2026,2,False,7.919844487569843,False,False,Unknown,0.3086
+Sodium Nitrate,08-12-2026,2,False,7.37617844847382,False,False,Unknown,0.1342
+Sodium Nitrate,08-12-2026,2,False,7.774712757919248,False,False,Unknown,0.1435
+Sodium Nitrate,08-12-2026,2,False,7.053920335546063,False,False,Unknown,0.1224
+Sodium Nitrate,08-12-2026,2,False,8.999466859421657,False,False,Unknown,0.0828
+Sodium Nitrate,08-12-2026,2,False,8.983474625626716,False,False,Unknown,0.0926
+Sodium Nitrate,08-12-2026,2,False,8.151370344698226,False,False,Unknown,0.164
+Sodium Nitrate,08-12-2026,2,False,6.671076947072354,False,False,Unknown,0.3315
+Sodium Nitrate,08-12-2026,4,False,9.15475291584399,False,False,Unknown,0.3147
+Sodium Nitrate,08-12-2026,4,False,9.284996683732784,False,False,Unknown,0.487
+Sodium Nitrate,08-12-2026,4,False,8.872356278774927,False,False,Unknown,0.3087
+Sodium Nitrate,08-12-2026,4,False,9.096831071286617,False,False,Unknown,0.3997
+Sodium Nitrate,08-12-2026,4,False,7.7936270793020626,False,False,Unknown,0.195
+Sodium Nitrate,08-12-2026,4,False,10.69985902273915,False,False,Unknown,0.4042
+Sodium Nitrate,08-12-2026,4,False,8.7378819523544,False,False,Unknown,0.097
+Sodium Nitrate,08-12-2026,4,False,7.445818114744953,False,False,Unknown,0.185
+Sodium Nitrate,08-12-2026,4,False,10.645456844208427,False,False,Unknown,0.5831
+Sodium Nitrate,08-12-2026,4,False,10.640599822653032,False,False,Unknown,0.2529
+Sodium Nitrate,08-12-2026,4,False,9.356482126888984,False,False,Unknown,0.1096
+Sodium Nitrate,08-12-2026,4,False,11.090782554777576,False,False,Unknown,0.1675
+Sodium Nitrate,08-12-2026,4,False,8.534023532188318,False,False,Unknown,0.1261
+Sodium Nitrate,08-12-2026,4,False,9.7078402959948,False,False,Unknown,0.1988
+Sodium Nitrate,08-12-2026,4,False,7.951465594668591,False,False,Unknown,0.4472
+Sodium Nitrate,08-12-2026,4,False,10.002685592131693,False,False,Unknown,0.0817
+Sodium Nitrate,08-12-2026,4,False,10.68774136754245,False,False,Unknown,0.0735
+Sodium Nitrate,08-12-2026,4,False,12.051385445555818,False,False,Unknown,0.1465
+Sodium Nitrate,08-12-2026,4,False,11.270459904969748,False,False,Unknown,0.2894
+Sodium Nitrate,08-12-2026,4,False,8.570249235499585,False,False,Unknown,0.1133
+Sodium Nitrate,08-12-2026,8,False,13.292494704088638,False,False,Unknown,0.2678
+Sodium Nitrate,08-12-2026,8,False,12.237053072091625,False,False,Unknown,0.1249
+Sodium Nitrate,08-12-2026,8,False,13.144391604909895,False,False,Unknown,0.2596
+Sodium Nitrate,08-12-2026,8,False,12.958152849390357,False,False,Unknown,0.1617
+Sodium Nitrate,08-12-2026,8,False,12.023541736437393,False,False,Unknown,0.7065
+Sodium Nitrate,08-12-2026,8,False,12.524139262031325,False,False,Unknown,0.2003
+Sodium Nitrate,08-12-2026,8,False,12.873575620376132,False,False,Unknown,0.6444
+Sodium Nitrate,08-12-2026,8,False,12.779407476407284,False,False,Unknown,0.1362
+Sodium Nitrate,08-12-2026,8,False,13.322863110160403,False,False,Unknown,0.1319
+Sodium Nitrate,08-12-2026,8,False,13.38223439561827,False,False,Unknown,0.187
+Sodium Nitrate,08-12-2026,8,False,13.661711060819567,False,False,Unknown,0.1143
+Sodium Nitrate,08-12-2026,8,False,12.203335867439039,False,False,Unknown,0.4529
+Sodium Nitrate,08-12-2026,8,False,11.29027498827869,False,False,Unknown,0.7153
+Sodium Nitrate,08-12-2026,8,False,12.714718770831107,False,False,Unknown,0.1311
+Sodium Nitrate,08-12-2026,8,False,11.78366983538336,False,False,Unknown,0.4623
+Sodium Nitrate,08-12-2026,8,False,11.839525040935618,False,False,Unknown,0.383
+Sodium Nitrate,08-12-2026,8,False,12.563243569205312,False,False,Unknown,0.1348
+Sodium Nitrate,08-12-2026,8,False,11.072575332467183,False,False,Unknown,0.2537
+Sodium Nitrate,08-12-2026,8,False,15.5224104325866,False,False,Unknown,0.1398
+Sodium Nitrate,08-12-2026,8,False,13.314513717246564,False,False,Unknown,0.1636
+Sodium Nitrate,08-12-2026,16,False,16.787414755921734,False,False,Unknown,0.4901
+Sodium Nitrate,08-12-2026,16,False,16.896678691897396,False,False,Unknown,0.2796
+Sodium Nitrate,08-12-2026,16,False,15.352524906897575,False,False,Unknown,0.5874
+Sodium Nitrate,08-12-2026,16,False,16.17521291051746,False,False,Unknown,0.4846
+Sodium Nitrate,08-12-2026,16,False,15.506908896183344,False,False,Unknown,0.2339
+Sodium Nitrate,08-12-2026,16,False,16.47581961210752,False,False,Unknown,0.1893
+Sodium Nitrate,08-12-2026,16,False,16.503495098772596,False,False,Unknown,0.3235
+Sodium Nitrate,08-12-2026,16,False,15.996348875886689,False,False,Unknown,0.207
+Sodium Nitrate,08-12-2026,16,False,17.221299423769167,False,False,Unknown,0.34
+Sodium Nitrate,08-12-2026,16,False,15.576997804965645,False,False,Unknown,0.225
+Sodium Nitrate,08-12-2026,16,False,16.53843442255648,False,False,Unknown,0.2783
+Sodium Nitrate,08-12-2026,16,False,15.938470857882468,False,False,Unknown,0.2125
+Sodium Nitrate,08-12-2026,16,False,15.221601379602337,False,False,Unknown,0.2275
+Sodium Nitrate,08-12-2026,16,False,16.412879286706943,False,False,Unknown,0.4012
+Sodium Nitrate,08-12-2026,16,False,15.220242560167419,False,False,Unknown,0.4476
+Sodium Nitrate,08-12-2026,16,False,15.586356266591903,False,False,Unknown,0.2495
+Sodium Nitrate,08-12-2026,16,False,16.11687587541407,False,False,Unknown,0.485
+Sodium Nitrate,08-12-2026,16,False,14.766212484810236,False,False,Unknown,0.142
+Sodium Nitrate,08-12-2026,16,False,16.139176596799818,False,False,Unknown,0.2995
+Sodium Nitrate,08-12-2026,16,False,16.458323505047343,False,False,Unknown,0.3407
+Sodium Nitrate,08-12-2026,21,True,18.2256231827026,False,False,Unknown,0.2713
+Sodium Nitrate,2026-11-12,1,False,5.577331416516693,False,False,Unknown,0.4208
+Sodium Nitrate,2026-11-12,1,False,6.231123241725201,False,False,Unknown,0.1308
+Sodium Nitrate,2026-11-12,1,False,6.192303382202651,False,False,Unknown,0.0612
+Sodium Nitrate,2026-11-12,1,False,11.544504600558232,False,False,Unknown,0.1768
+Sodium Nitrate,2026-11-12,1,False,12.443435684664063,False,False,Unknown,0.2906
+Sodium Nitrate,2026-11-12,1,False,11.95783853108219,False,False,Unknown,0.2588
+Sodium Nitrate,2026-11-12,1,False,13.61129908642464,False,False,Unknown,0.2194
+Sodium Nitrate,2026-11-12,1,False,13.138219339509194,False,False,Unknown,0.2305
+Sodium Nitrate,2026-11-12,1,False,6.524734370542948,False,False,Unknown,0.088
+Sodium Nitrate,2026-11-12,1,False,12.993479221526956,False,False,Unknown,0.3007
+Sodium Nitrate,2026-11-12,1,False,4.132829420142159,False,False,Unknown,0.5203
+Sodium Nitrate,2026-11-12,1,False,13.138219339509194,False,False,Unknown,0.2305
+Sodium Nitrate,2026-11-12,1,False,5.9472961211113216,False,False,Unknown,0.3255
+Sodium Nitrate,2026-11-12,1,False,13.138219339509194,False,False,Unknown,0.2305
+Sodium Nitrate,2026-11-12,1,False,12.629364478747721,False,False,Unknown,0.3751
+Sodium Nitrate,2026-11-12,1,False,10.94166207987984,True,False,Unknown,0.1855
+Sodium Nitrate,2026-11-12,1,False,14.201825765774027,False,False,Unknown,0.3275
+Sodium Nitrate,2026-11-12,1,False,13.762728607810569,False,False,Unknown,0.2798
+Sodium Nitrate,2026-11-12,1,False,14.621532016197888,False,False,Unknown,0.2465
+Sodium Nitrate,2026-11-12,1,False,12.81554329136115,False,False,Unknown,0.7474
+Sodium Nitrate,2026-11-12,2,False,12.377402854210063,False,False,Unknown,0.7852
+Sodium Nitrate,2026-11-12,2,False,10.510130606578764,False,False,Unknown,0.281
+Sodium Nitrate,2026-11-12,2,False,10.061659128453257,False,False,Unknown,0.1199
+Sodium Nitrate,2026-11-12,2,False,17.953151703571375,False,False,Unknown,0.3229
+Sodium Nitrate,2026-11-12,2,False,11.10973703017685,False,False,Unknown,0.3121
+Sodium Nitrate,2026-11-12,2,False,10.568454215658452,False,False,Unknown,0.1768
+Sodium Nitrate,2026-11-12,2,False,18.035678286544798,False,False,Unknown,0.1896
+Sodium Nitrate,2026-11-12,2,False,13.837725058064693,False,False,Unknown,0.2831
+Sodium Nitrate,2026-11-12,2,False,10.478150148030828,False,False,Unknown,0.1359
+Sodium Nitrate,2026-11-12,2,False,10.003619940206196,False,False,Unknown,0.7338
+Sodium Nitrate,2026-11-12,2,False,18.20935810826254,False,False,Unknown,0.2987
+Sodium Nitrate,2026-11-12,2,False,7.490449693342489,False,False,Unknown,0.1896
+Sodium Nitrate,2026-11-12,2,False,11.866523696954625,False,False,Unknown,0.3326
+Sodium Nitrate,2026-11-12,2,False,9.682210716525287,False,False,Unknown,0.4614
+Sodium Nitrate,2026-11-12,2,False,9.944397012980117,False,False,Unknown,0.3708
+Sodium Nitrate,2026-11-12,2,False,6.638973781673061,False,False,Unknown,0.1482
+Sodium Nitrate,2026-11-12,2,False,7.74994569806169,False,False,Unknown,0.1458
+Sodium Nitrate,2026-11-12,2,False,5.64487572558997,False,False,Unknown,0.168
+Sodium Nitrate,2026-11-12,2,False,16.732978879119884,False,False,Unknown,0.6442
+Sodium Nitrate,2026-11-12,2,False,7.542310689760408,False,False,Unknown,0.1079
+Sodium Nitrate,2026-11-12,4,False,26.326370123412026,False,False,Unknown,0.4124
+Sodium Nitrate,2026-11-12,4,False,8.555228904994992,False,False,Unknown,0.2611
+Sodium Nitrate,2026-11-12,4,False,12.522054377363633,False,False,Unknown,0.3326
+Sodium Nitrate,2026-11-12,4,False,15.18196684622982,False,False,Unknown,0.6053
+Sodium Nitrate,2026-11-12,4,False,16.764928941395773,False,False,Unknown,0.5075
+Sodium Nitrate,2026-11-12,4,False,15.138179302022007,False,False,Unknown,0.3621
+Sodium Nitrate,2026-11-12,4,False,19.970252193458254,False,False,Unknown,0.4117
+Sodium Nitrate,2026-11-12,4,False,16.275489601249827,False,False,Unknown,0.1338
+Sodium Nitrate,2026-11-12,4,False,18.334586951212696,False,False,Unknown,0.3753
+Sodium Nitrate,2026-11-12,4,False,15.98441346672485,False,False,Unknown,0.6049
+Sodium Nitrate,2026-11-12,4,False,17.553837369460435,False,False,Unknown,0.3226
+Sodium Nitrate,2026-11-12,4,False,20.31716905822613,False,False,Unknown,0.3171
+Sodium Nitrate,2026-11-12,4,False,16.036391500581445,True,False,Unknown,0.2078
+Sodium Nitrate,2026-11-12,4,False,20.972654523700516,False,False,Unknown,0.2675
+Sodium Nitrate,2026-11-12,4,False,10.085912070023735,False,False,Unknown,0.7714
+Sodium Nitrate,2026-11-12,4,False,10.47823316528082,False,False,Unknown,0.1275
+Sodium Nitrate,2026-11-12,4,False,10.800050880734007,False,False,Unknown,0.3821
+Sodium Nitrate,2026-11-12,4,False,11.16153612177733,False,False,Unknown,0.2868
+Sodium Nitrate,2026-11-12,4,False,18.556109732449478,False,False,Unknown,0.2981
+Sodium Nitrate,2026-11-12,4,False,18.953039805374175,False,False,Unknown,0.6598
+Sodium Nitrate,2026-11-12,8,False,13.968278980275405,False,False,Unknown,0.5636
+Sodium Nitrate,2026-11-12,8,False,15.793950985011909,False,False,Unknown,0.4505
+Sodium Nitrate,2026-11-12,8,False,20.341091560269025,False,False,Unknown,0.5234
+Sodium Nitrate,2026-11-12,8,False,22.497794601451982,False,False,Unknown,0.3885
+Sodium Nitrate,2026-11-12,8,False,21.235302648204495,False,False,Unknown,0.5707
+Sodium Nitrate,2026-11-12,8,False,16.32642170966035,False,False,Unknown,0.3991
+Sodium Nitrate,2026-11-12,8,False,20.53581688634167,False,False,Unknown,0.2715
+Sodium Nitrate,2026-11-12,8,False,19.88919966659418,False,False,Unknown,0.5118
+Sodium Nitrate,2026-11-12,8,False,16.054966513960782,False,False,Unknown,0.9588
+Sodium Nitrate,2026-11-12,8,False,16.75754224011738,False,False,Unknown,0.6708
+Sodium Nitrate,2026-11-12,8,False,21.221024281450457,False,False,Unknown,0.2845
+Sodium Nitrate,2026-11-12,8,False,16.688921326292785,False,False,Unknown,0.3058
+Sodium Nitrate,2026-11-12,8,False,16.676120156417323,False,False,Unknown,0.5058
+Sodium Nitrate,2026-11-12,8,False,16.117925285978092,False,False,Unknown,0.3894
+Sodium Nitrate,2026-11-12,8,False,19.3054180709326,False,False,Unknown,0.4436
+Sodium Nitrate,2026-11-12,8,False,19.6266836259837,False,False,Unknown,0.8485
+Sodium Nitrate,2026-11-12,8,False,17.717635407415237,False,False,Unknown,0.3531
+Sodium Nitrate,2026-11-12,8,False,25.201966556428225,False,False,Unknown,0.6576
+Sodium Nitrate,2026-11-12,8,False,19.530042619862023,False,False,Unknown,0.5255
+Sodium Nitrate,2026-11-12,8,False,17.189639656656713,False,False,Unknown,0.3534
+Sodium Nitrate,2026-11-12,16,False,26.86597250527994,False,False,Unknown,0.3711
+Sodium Nitrate,2026-11-12,16,False,23.766502066755734,False,False,Unknown,0.5933
+Sodium Nitrate,2026-11-12,16,False,27.24475620711546,False,False,Unknown,0.1625
+Sodium Nitrate,2026-11-12,16,False,26.144380289589673,False,False,Unknown,0.4794
+Sodium Nitrate,2026-11-12,16,False,22.033753518193386,False,False,Unknown,0.5216
+Sodium Nitrate,2026-11-12,16,False,36.778732910007626,False,False,Unknown,0.3134
+Sodium Nitrate,2026-11-12,16,False,29.069908739144353,False,False,Unknown,0.5488
+Sodium Nitrate,2026-11-12,16,False,27.510476252180318,False,False,Unknown,0.3207
+Sodium Nitrate,2026-11-12,16,False,26.16009983363796,False,False,Unknown,0.4761
+Sodium Nitrate,2026-11-12,16,False,26.895707826546513,False,False,Unknown,0.2738
+Sodium Nitrate,2026-11-12,16,False,24.44876531013307,False,False,Unknown,0.476
+Sodium Nitrate,2026-11-12,16,False,31.95148052351519,False,False,Unknown,0.3213
+Sodium Nitrate,2026-11-12,16,False,25.4732523264881,False,False,Unknown,0.3775
+Sodium Nitrate,2026-11-12,16,False,23.288959849017036,False,False,Unknown,0.4906
+Sodium Nitrate,2026-11-12,16,False,23.361556142401664,False,False,Unknown,0.6447
+Sodium Nitrate,2026-11-12,16,False,23.737434668667987,False,False,Unknown,0.462
+Sodium Nitrate,2026-11-12,16,False,20.3674265550249,False,False,Unknown,0.4936
+Sodium Nitrate,2026-11-12,16,False,20.105235713706037,False,False,Unknown,0.4864
+Sodium Nitrate,2026-11-12,16,False,32.72783488032131,False,False,Unknown,0.7343
+Sodium Nitrate,2026-11-12,16,False,27.802129926548883,False,False,Unknown,0.5813
+Sodium Nitrate,2026-11-12,32,False,32.86606800273298,False,False,Unknown,0.615
+Sodium Nitrate,2026-11-12,32,False,33.89616224635216,False,False,Unknown,0.3652
+Sodium Nitrate,2026-11-12,32,False,33.84123053361473,False,False,Unknown,0.6485
+Sodium Nitrate,2026-11-12,32,False,36.3469082947602,False,False,Unknown,0.5837
+Sodium Nitrate,2026-11-12,32,False,35.01456417238731,False,False,Unknown,0.6352
+Sodium Nitrate,2026-11-12,32,False,34.367844609778594,False,False,Unknown,0.6666
+Sodium Nitrate,2026-11-12,32,False,34.771523002989646,False,False,Unknown,0.6681
+Sodium Nitrate,2026-11-12,32,False,30.429328817089583,False,False,Unknown,0.3532
+Sodium Nitrate,2026-11-12,32,False,37.79712537450289,False,False,Unknown,0.639
+Sodium Nitrate,2026-11-12,32,False,34.343781757308875,False,False,Unknown,0.4822
+Sodium Nitrate,2026-11-12,32,False,36.844316688555544,False,False,Unknown,0.4391
+Sodium Nitrate,2026-11-12,32,False,36.43403900880852,False,False,Unknown,0.4196
+Sodium Nitrate,2026-11-12,32,False,30.834187137031627,False,False,Unknown,0.7005
+Sodium Nitrate,2026-11-12,32,False,33.825720552640185,False,False,Unknown,0.5475
+Sodium Nitrate,2026-11-12,32,False,32.36756510984058,False,False,Unknown,0.5586
+Sodium Nitrate,2026-11-12,32,False,34.88516653476344,False,False,Unknown,0.5556
+Sodium Nitrate,2026-11-12,32,False,34.26996472913647,False,False,Unknown,0.4472
+Sodium Nitrate,2026-11-12,32,False,36.7650083668315,False,False,Unknown,0.4876
+Sodium Nitrate,2026-11-12,32,False,34.181568976482076,False,False,Unknown,0.6798
+Sodium Nitrate,2026-11-12,32,False,37.59656480064974,False,False,Unknown,0.5984
+Sodium Nitrate,2026-11-12,51,True,42.360137760079006,False,False,Unknown,0.5778
+Sodium Nitrate,2026-12-10,1,False,10.03137054199011,False,False,Unknown,0.1602
+Sodium Nitrate,2026-12-10,1,False,9.877716295476489,False,False,Unknown,0.4316
+Sodium Nitrate,2026-12-10,1,False,9.778893450401346,False,False,Unknown,0.4794
+Sodium Nitrate,2026-12-10,1,False,9.166166790209529,False,False,Unknown,0.0666
+Sodium Nitrate,2026-12-10,1,False,9.778893450401346,False,False,Unknown,0.4794
+Sodium Nitrate,2026-12-10,1,False,10.03137054199011,False,False,Unknown,0.1602
+Sodium Nitrate,2026-12-10,1,False,11.237976597716594,False,False,Unknown,0.1794
+Sodium Nitrate,2026-12-10,1,False,9.877716295476489,False,False,Unknown,0.4316
+Sodium Nitrate,2026-12-10,1,False,11.429965153504327,False,False,Unknown,0.2745
+Sodium Nitrate,2026-12-10,1,False,11.18675883436364,False,False,Unknown,0.1029
+Sodium Nitrate,2026-12-10,1,False,11.237976597716594,False,False,Unknown,0.1794
+Sodium Nitrate,2026-12-10,1,False,11.237976597716594,False,False,Unknown,0.1794
+Sodium Nitrate,2026-12-10,1,False,8.165478207380087,False,False,Unknown,0.1123
+Sodium Nitrate,2026-12-10,1,False,10.122719335683081,False,False,Unknown,0.1143
+Sodium Nitrate,2026-12-10,1,False,8.165478207380087,False,False,Unknown,0.1123
+Sodium Nitrate,2026-12-10,1,False,8.188050439086316,False,False,Unknown,0.1125
+Sodium Nitrate,2026-12-10,2,False,12.220541954184228,False,False,Unknown,0.1115
+Sodium Nitrate,2026-12-10,2,False,12.23675586958682,False,False,Unknown,0.2402
+Sodium Nitrate,2026-12-10,2,False,12.615904569332232,False,False,Unknown,0.1373
+Sodium Nitrate,2026-12-10,2,False,13.187346428028098,False,False,Unknown,0.1335
+Sodium Nitrate,2026-12-10,2,False,12.410808354484429,False,False,Unknown,0.2233
+Sodium Nitrate,2026-12-10,2,False,12.504138423652554,False,False,Unknown,0.2309
+Sodium Nitrate,2026-12-10,2,False,10.495597796543763,False,False,Unknown,0.3254
+Sodium Nitrate,2026-12-10,2,False,14.242968657013984,False,False,Unknown,0.1748
+Sodium Nitrate,2026-12-10,2,False,12.632124239283717,False,False,Unknown,0.3234
+Sodium Nitrate,2026-12-10,2,False,10.60366078958241,False,False,Unknown,0.1673
+Sodium Nitrate,2026-12-10,2,False,12.615904569332232,False,False,Unknown,0.1373
+Sodium Nitrate,2026-12-10,2,False,13.828790199241489,False,False,Unknown,0.2663
+Sodium Nitrate,2026-12-10,2,False,12.913586420938685,False,False,Unknown,0.2219
+Sodium Nitrate,2026-12-10,2,False,11.81499047622266,False,False,Unknown,0.3939
+Sodium Nitrate,2026-12-10,2,False,12.751178478311742,False,False,Unknown,0.2336
+Sodium Nitrate,2026-12-10,2,False,11.015429367584021,False,False,Unknown,0.1725
+Sodium Nitrate,2026-12-10,4,False,15.51176523750252,False,False,Unknown,0.2131
+Sodium Nitrate,2026-12-10,4,False,13.544294812262297,False,False,Unknown,0.1677
+Sodium Nitrate,2026-12-10,4,False,16.650830943229543,False,False,Unknown,0.2244
+Sodium Nitrate,2026-12-10,4,False,14.26647634788317,False,False,Unknown,0.2315
+Sodium Nitrate,2026-12-10,4,False,15.53743561530452,False,False,Unknown,0.3524
+Sodium Nitrate,2026-12-10,4,False,16.060036462275093,False,False,Unknown,0.1635
+Sodium Nitrate,2026-12-10,4,False,17.931699184430464,False,False,Unknown,0.3591
+Sodium Nitrate,2026-12-10,4,False,15.64707442957616,False,False,Unknown,0.534
+Sodium Nitrate,2026-12-10,4,False,13.694247533207625,False,False,Unknown,0.4359
+Sodium Nitrate,2026-12-10,4,False,18.199355063996574,False,False,Unknown,0.1327
+Sodium Nitrate,2026-12-10,4,False,13.92242367958944,False,False,Unknown,0.2848
+Sodium Nitrate,2026-12-10,4,False,14.136604841370465,False,False,Unknown,0.3502
+Sodium Nitrate,2026-12-10,4,False,15.33651278811498,False,False,Unknown,0.2839
+Sodium Nitrate,2026-12-10,4,False,16.143445891173517,False,False,Unknown,0.1995
+Sodium Nitrate,2026-12-10,4,False,14.861389676303132,False,False,Unknown,0.1835
+Sodium Nitrate,2026-12-10,4,False,14.266476347883243,False,False,Unknown,0.2315
+Sodium Nitrate,2026-12-10,8,False,18.605279186543758,False,False,Unknown,0.1489
+Sodium Nitrate,2026-12-10,8,False,18.281999000344808,False,False,Unknown,0.334
+Sodium Nitrate,2026-12-10,8,False,19.42934066269264,False,False,Unknown,0.5256
+Sodium Nitrate,2026-12-10,8,False,19.882242008353032,False,False,Unknown,0.2497
+Sodium Nitrate,2026-12-10,8,False,20.23506846122767,False,False,Unknown,0.1467
+Sodium Nitrate,2026-12-10,8,False,18.817304247143923,False,False,Unknown,0.3433
+Sodium Nitrate,2026-12-10,8,False,20.446193094361796,False,False,Unknown,0.2336
+Sodium Nitrate,2026-12-10,8,False,20.89698912857786,False,False,Unknown,0.3264
+Sodium Nitrate,2026-12-10,8,False,20.38644170901603,False,False,Unknown,0.262
+Sodium Nitrate,2026-12-10,8,False,19.48905936442364,False,False,Unknown,0.2696
+Sodium Nitrate,2026-12-10,8,False,19.858798068562407,False,False,Unknown,0.2099
+Sodium Nitrate,2026-12-10,8,False,20.677593612008643,False,False,Unknown,0.4247
+Sodium Nitrate,2026-12-10,8,False,19.523964282951628,False,False,Unknown,0.1425
+Sodium Nitrate,2026-12-10,8,False,20.024797877498305,False,False,Unknown,0.247
+Sodium Nitrate,2026-12-10,8,False,19.26454946089849,False,False,Unknown,0.2877
+Sodium Nitrate,2026-12-10,8,False,20.833023599211355,False,False,Unknown,0.2787
+Sodium Nitrate,2026-12-10,16,True,25.24157389673952,False,False,Unknown,0.2186

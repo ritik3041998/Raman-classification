@@ -1,0 +1,30 @@
+chemical,scans_averaged,draws,median_snr,top1_correct_pct,final_correct_pct
+DMSO,1,40,9.7,50.0,2.5
+DMSO,2,40,12.4,80.0,5.0
+DMSO,4,40,15.8,95.0,22.5
+DMSO,8,40,19.8,100.0,30.0
+DMSO,16,40,25.2,100.0,57.5
+DMSO,32,20,36.5,100.0,90.0
+Paracetamol,1,40,9.9,90.0,90.0
+Paracetamol,2,40,12.5,100.0,97.5
+Paracetamol,4,40,17.4,100.0,100.0
+Paracetamol,8,40,23.1,100.0,100.0
+Paracetamol,16,40,29.7,100.0,100.0
+Potassium Dichromate,1,38,95.4,100.0,100.0
+Potassium Dichromate,2,38,117.1,100.0,100.0
+Potassium Dichromate,4,38,163.8,100.0,100.0
+Potassium Dichromate,8,38,241.4,100.0,100.0
+Potassium Dichromate,16,38,357.2,100.0,100.0
+Potassium Dichromate,32,20,479.5,100.0,100.0
+Potassium Nitrate,1,40,22.6,70.0,0.0
+Potassium Nitrate,2,40,26.4,87.5,0.0
+Potassium Nitrate,4,40,35.8,97.5,0.0
+Potassium Nitrate,8,40,44.9,100.0,0.0
+Potassium Nitrate,16,40,61.7,100.0,0.0
+Potassium Nitrate,32,20,68.9,100.0,0.0
+Sodium Nitrate,1,56,8.5,1.8,0.0
+Sodium Nitrate,2,56,10.2,0.0,0.0
+Sodium Nitrate,4,56,13.8,1.8,0.0
+Sodium Nitrate,8,56,17.0,0.0,0.0
+Sodium Nitrate,16,40,18.7,0.0,0.0
+Sodium Nitrate,32,20,34.4,0.0,0.0

@@ -1,0 +1,87 @@
+1. detector budget
+2. signal quality
+3. spectral shape
+4. SNR vs result
+5. averaging test (predicting averaged scans)
+figures
+  figure 1_detector_budget.png
+  figure 2_spectra_ours_vs_public.png
+  figure 3_snr_ours_vs_public.png
+  figure 4_result_by_snr.png
+  figure 5_averaging_test.png
+
+DETECTOR BUDGET (all 1452 scans)
+  laser line saturated in 100% of scans; saturation reaches 300-700 cm-1 in 2%
+  Raman window 480-1750 cm-1: ambient/dark level 307 counts, highest sample reading 841 counts (median) = 5.1 % of the 16383-count range
+  empty holder: strongest holder feature 42 counts, noise 6.6 counts
+
+OURS vs PUBLIC, by chemical
+                                                                                         0                                       1                        2                                        3                                       4
+chemical                                                              Potassium Dichromate                             Paracetamol                     DMSO                        Potassium Nitrate                          Sodium Nitrate
+our_scans                                                                               68                                      50                       85                                       74                                      88
+public_spectra                                                                           4                                       4                      105                                        7                                      13
+main_peak_cm1                                                                        910.0                                   858.0                    670.0                                   1050.0                                  1068.0
+our_median_snr                                                                       102.6                                     9.8                      9.8                                     18.9                                     8.2
+public_median_snr                                                                   2458.1                                   390.7                   1829.4                                   3873.2                                  5551.0
+our_median_peak_counts                                                               951.1                                    78.2                     67.0                                    136.0                                    60.2
+our_median_noise_counts                                                               8.91                                    8.22                     6.71                                     7.04                                     6.1
+our_median_peak_to_background                                                        3.502                                   0.224                    1.181                                    0.973                                   0.451
+public_median_peak_to_background                                                    42.395                                  28.447                    6.811                                   72.888                                  71.382
+our_median_detector_fill_pct                                                          10.6                                    12.8                      4.1                                      5.5                                     4.2
+shape_similarity_avg_vs_public                                                       0.949                                   0.651                    0.589                                     0.52                                   0.299
+feature_similarity_avg_vs_public                                                     0.974                                   0.871                      0.8                                    0.871                                   0.417
+peak_shift_cm1                                                                         0.8                                     0.4                      2.9                                      0.1                                    -0.9
+fwhm_ours_cm1                                                                          9.7                                    11.7                     20.2                                      7.7                                    34.7
+fwhm_public_cm1                                                                       10.7                                    10.7                     13.0                                      8.7                                     7.1
+holder_share_public                                                                  0.005                                   0.003                    0.019                                    0.014                                   0.002
+holder_share_ours                                                                    0.002                                   0.048                    0.046                                    0.218                                   0.117
+top1_correct_pct                                                                     100.0                                    94.0                     58.8                                     64.9                                     2.3
+final_correct_pct                                                                     98.5                                    94.0                      3.5                                      0.0                                     0.0
+average_of_all_scans_predicted_as  Potassium Dichromate (top 1 Potassium Dichromate, 94 %)  Paracetamol (top 1 Paracetamol, 100 %)  DMSO (top 1 DMSO, 97 %)  Unknown (top 1 Potassium Nitrate, 56 %)  Unknown (top 1 DTU organic #116, 70 %)
+
+Relative peak heights (to the main peak):
+  Potassium Dichromate: 944: ours 0.28 / public 0.24
+  Paracetamol: 1238: ours 0.51 / public 0.82; 1170: ours 0.52 / public 0.63; 798: ours 0.71 / public 0.59
+  DMSO: 698: ours 0.76 / public 0.31; 1044: ours 0.44 / public 0.15; 1420: ours 0.32 / public 0.14
+  Potassium Nitrate: 716: ours 0.32 / public 0.10
+  Sodium Nitrate: 724: ours 0.39 / public 0.08
+
+PUBLIC MODEL RESULT BY SNR (our scans of the 5 common chemicals)
+         scans  top1_correct_pct  final_correct_pct
+snr_bin                                            
+< 5          6               0.0                0.0
+5-10       125              37.6               20.0
+10-20      133              51.9               18.8
+20-40       34              94.1                0.0
+> 40        67             100.0              100.0
+
+AVERAGING TEST (top-1 / final correct %, by number of averaged scans)
+scans_averaged           1      2      4      8      16     32
+chemical                                                      
+DMSO                   50.0   80.0   95.0  100.0  100.0  100.0
+Paracetamol            90.0  100.0  100.0  100.0  100.0    NaN
+Potassium Dichromate  100.0  100.0  100.0  100.0  100.0  100.0
+Potassium Nitrate      70.0   87.5   97.5  100.0  100.0  100.0
+Sodium Nitrate          1.8    0.0    1.8    0.0    0.0    0.0
+scans_averaged           1      2      4      8      16     32
+chemical                                                      
+DMSO                    2.5    5.0   22.5   30.0   57.5   90.0
+Paracetamol            90.0   97.5  100.0  100.0  100.0    NaN
+Potassium Dichromate  100.0  100.0  100.0  100.0  100.0  100.0
+Potassium Nitrate       0.0    0.0    0.0    0.0    0.0    0.0
+Sodium Nitrate          0.0    0.0    0.0    0.0    0.0    0.0
+
+All scans of a session averaged:
+  Potassium Dichromate   08-12-2026:  18 scans, SNR 223 -> Potassium Dichromate (conf 0.95)
+  Potassium Dichromate   2026-12-10:  50 scans, SNR 528 -> Potassium Dichromate (conf 0.94)
+  Paracetamol            2026-11-05:  23 scans, SNR 45 -> Paracetamol (conf 1.00)
+  Paracetamol            2026-11-12:  27 scans, SNR 27 -> Paracetamol (conf 1.00)
+  DMSO                   08-12-2026:  26 scans, SNR 27 -> DMSO (conf 0.96)
+  DMSO                   2026-12-10:  59 scans, SNR 44 -> DMSO (conf 0.97)
+  Potassium Nitrate      07-12-2026:  24 scans, SNR 77 -> Unknown (conf 0.57)
+  Potassium Nitrate      08-12-2026:  50 scans, SNR 74 -> Unknown (conf 0.54)
+  Sodium Nitrate         08-12-2026:  21 scans, SNR 18 -> Unknown (conf 0.27)
+  Sodium Nitrate         2026-11-12:  51 scans, SNR 42 -> Unknown (conf 0.58)
+  Sodium Nitrate         2026-12-10:  16 scans, SNR 25 -> Unknown (conf 0.22)
+
+Saved tables in C:\Users\Ritik Madhasia\OneDrive\Desktop\Raman_classification\signal_analysis\results and figures in C:\Users\Ritik Madhasia\OneDrive\Desktop\Raman_classification\signal_analysis\figures
